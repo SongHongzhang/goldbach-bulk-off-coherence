@@ -1,6 +1,6 @@
 # 哥德巴赫猜想的次弧余项下界
 
-[English summary](#english-summary) · [官方命题](https://www.goldbach.tech/?lemma=L-goldbach-bulk-off-coherence) · [核验状态](https://www.goldbach.tech/api/v1/tasks/L-goldbach-bulk-off-coherence) · [研究日志](./notes/000-baseline.md)
+[English summary](#english-summary) · [官方命题](https://www.goldbach.tech/?lemma=L-goldbach-bulk-off-coherence) · [核验状态](https://www.goldbach.tech/api/v1/tasks/L-goldbach-bulk-off-coherence) · [研究日志](#研究日志)
 
 **2026-12-14 开题。原命题未证。** 本仓库公开追踪 `L-goldbach-bulk-off-coherence`。目标是对每个充分大的偶数控制一个带符号的积分。欢迎在 [Issues](https://github.com/SongHongzhang/goldbach-bulk-off-coherence/issues) 中提出估计、复核计算或指出反例。
 
@@ -32,7 +32,10 @@ K_n(t)=\frac{1}{L_n}\sum_{j=1}^{L_n}\cos(2\pi 2^j t).
 
 使用正部表示的依据见[已验收的逐点恒等式](https://www.goldbach.tech/api/v1/tasks/L-goldbach-cut-ec12cb4558cf34f866ffdd89)。平方保留相位，取模平方会改变目标。
 
-## 怎样阅读进展
+## 研究日志
+
+- [001 · 原命题对 6 的倍数意味着什么](./notes/001-multiples-of-six.md)　纸面推导。若目标成立，每个充分大的 6 的倍数都有至少 $n/(4\log^2 n)$ 个有序素数表示。附[常数核算脚本](./scripts/order_bound.py)。
+- [000 · 开题时的证据与缺口](./notes/000-baseline.md)　已验收的归约、缺少的估计和勘误来源。
 
 每份研究记录标明假设、证据、未证步骤和下一项检验。纸面推导、有限样本、本地 Lean 核验与平台正式验收分别注明。计算记录应附参数与复现方法。错误更正会保留原记录的链接。
 
