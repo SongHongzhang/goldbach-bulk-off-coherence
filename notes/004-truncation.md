@@ -93,7 +93,7 @@ M(n)/n-\mathfrak S(n)\le KE-CU+o(1).
 3. 反过来先对 $`p`$ 求外和，同一 $`\log d`$ 部分至多为 $`\sum_{p\mid n,\ p\le Q}(\log p)F(Q/p)/(p-1)`$。由 003 的阶乘估计，对任意固定 $`0<a<1`$ 有
 
 ```math
-E\ll 1/\log Q+a+\sum_{p\mid n,\ Q^a<p\le Q}\frac1{p-1},
+E\ll \frac{1}{\log Q}+a+\sum_{p\mid n,\ p>Q^a,\ p\le Q}\frac{1}{p-1}.
 ```
 
 隐常数与 $`a`$ 无关。
