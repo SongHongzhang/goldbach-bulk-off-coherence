@@ -1,0 +1,38 @@
+# 哥德巴赫猜想的次弧余项下界
+
+[English summary](#english-summary) · [官方命题](https://www.goldbach.tech/?lemma=L-goldbach-bulk-off-coherence) · [核验状态](https://www.goldbach.tech/api/v1/tasks/L-goldbach-bulk-off-coherence) · [研究日志](./notes/000-baseline.md)
+
+**2026-12-14 开题。原命题未证。** 本仓库公开追踪 `L-goldbach-bulk-off-coherence`。目标是对每个充分大的偶数控制一个带符号的积分。欢迎在 [Issues](https://github.com/SongHongzhang/goldbach-bulk-off-coherence/issues) 中提出估计、复核计算或指出反例。
+
+## 要证明什么
+
+令 $e(x)=\exp(2\pi i x)$，对每个偶数 $n\ge 4$ 定义
+
+$$
+S_n(t)=\sum_{\substack{p\le n,\ p\ \mathrm{prime}\\p^3>n}}(\log p)e(pt),\qquad
+L_n=\max(1,\lfloor\log_2(n)/2\rfloor).
+$$
+
+令 $Q_n=\lfloor\log_2(n+2)\rfloor^2$。从 $[0,1]$ 去掉所有以既约分数 $a/q$ 为中心、半径 $Q_n/(qn)$ 的闭区间，得到次弧 $\mathfrak m_n$。这里 $1\le q\le Q_n$ 且 $0\le a\le q$。
+
+$$
+K_n(t)=\frac{1}{L_n}\sum_{j=1}^{L_n}\cos(2\pi 2^j t),\qquad
+\tau_n=\frac{1}{2304(1+\log^2 n)},\qquad
+W_n(t)=\max(0,1-K_n(t)-\tau_n).
+$$
+
+目标是找到一个阈值 $N$，使每个偶数 $n\ge N$ 都满足
+
+$$
+\operatorname{Re}\int_{\mathfrak m_n} W_n(t)S_n(t)^2 e(-nt)\,dt\ \ge\ -\frac{n}{1152}.
+$$
+
+使用正部表示的依据见[已验收的逐点恒等式](https://www.goldbach.tech/api/v1/tasks/L-goldbach-cut-ec12cb4558cf34f866ffdd89)。平方保留相位，取模平方会改变目标。
+
+## 怎样阅读进展
+
+每份研究记录标明假设、证据、未证步骤和下一项检验。纸面推导、有限样本、本地 Lean 核验与平台正式验收分别注明。计算记录应附参数与复现方法。错误更正会保留原记录的链接。
+
+## English summary
+
+This project studies a one-sided bound for a signed minor-arc coefficient in the binary Goldbach problem. The bound must hold separately for every sufficiently large even target. We track reductions, unsuccessful approaches, reproducible experiments and Lean verification. The full statement remains open at the time of the initial entry. The work is AI-assisted.
