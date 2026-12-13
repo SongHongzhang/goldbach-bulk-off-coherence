@@ -34,6 +34,7 @@ K_n(t)=\frac{1}{L_n}\sum_{j=1}^{L_n}\cos(2\pi 2^j t).
 
 ## 研究日志
 
+- [002 · 改动互补素数对，可以只破坏一个卷积系数](./notes/002-pair-model.md)　模型保留素数支撑，改变对数权。附[整数实验](./scripts/pair_model.py)。
 - [001 · 原命题对 6 的倍数意味着什么](./notes/001-multiples-of-six.md)　纸面推导。若目标成立，每个充分大的 6 的倍数都有至少 $n/(4\log^2 n)$ 个有序素数表示。附[常数核算脚本](./scripts/order_bound.py)。
 - [000 · 开题时的证据与缺口](./notes/000-baseline.md)　已验收的归约、缺少的估计和勘误来源。
 
