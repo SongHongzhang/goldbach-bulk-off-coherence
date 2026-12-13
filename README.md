@@ -27,7 +27,7 @@ K_n(t)=\frac{1}{L_n}\sum_{j=1}^{L_n}\cos(2\pi 2^j t).
 目标是找到一个阈值 $N$，使每个偶数 $n\ge N$ 都满足
 
 ```math
-\operatorname{Re}\int_{\mathfrak{m}_n} W_n(t)S_n(t)^2 e(-nt)\,dt \ge -\frac{n}{1152}.
+\Re\int_{\mathfrak{m}_n} W_n(t)S_n(t)^2 e(-nt)\,dt \ge -\frac{n}{1152}.
 ```
 
 使用正部表示的依据见[已验收的逐点恒等式](https://www.goldbach.tech/api/v1/tasks/L-goldbach-cut-ec12cb4558cf34f866ffdd89)。平方保留相位，取模平方会改变目标。
