@@ -6,26 +6,29 @@
 
 ## 要证明什么
 
-令 $e(x)=\exp(2\pi i x)$，对每个偶数 $n\ge 4$ 定义
+设 $e(x)=\exp(2\pi i x)$。对每个偶数 $n\ge 4$，令 $P_n$ 为满足 $p\le n$ 且 $p^3>n$ 的所有素数 $p$ 组成的集合。定义
 
-$$
-S_n(t)=\sum_{\substack{p\le n,\ p\ \mathrm{prime}\\p^3>n}}(\log p)e(pt),\qquad
-L_n=\max(1,\lfloor\log_2(n)/2\rfloor).
-$$
+```math
+S_n(t)=\sum_{p\in P_n}(\log p)e(pt).
+```
 
-令 $Q_n=\lfloor\log_2(n+2)\rfloor^2$。从 $[0,1]$ 去掉所有以既约分数 $a/q$ 为中心、半径 $Q_n/(qn)$ 的闭区间，得到次弧 $\mathfrak m_n$。这里 $1\le q\le Q_n$ 且 $0\le a\le q$。
+令 $Q_n=\lfloor\log_2(n+2)\rfloor^2$。从 $[0,1]$ 去掉所有以既约分数 $a/q$ 为中心、半径 $Q_n/(qn)$ 的闭区间，得到次弧 $\mathfrak{m}_n$。这里 $1\le q\le Q_n$ 且 $0\le a\le q$。
 
-$$
-K_n(t)=\frac{1}{L_n}\sum_{j=1}^{L_n}\cos(2\pi 2^j t),\qquad
-\tau_n=\frac{1}{2304(1+\log^2 n)},\qquad
-W_n(t)=\max(0,1-K_n(t)-\tau_n).
-$$
+二次幂移位的个数为 $L_n=\max(1,\lfloor\log_2(n)/2\rfloor)$。用它定义余弦平均与截断后的权重。
+
+```math
+K_n(t)=\frac{1}{L_n}\sum_{j=1}^{L_n}\cos(2\pi 2^j t).
+```
+
+```math
+\tau_n=\frac{1}{2304(1+\log^2 n)},\qquad W_n(t)=\max(0,1-K_n(t)-\tau_n).
+```
 
 目标是找到一个阈值 $N$，使每个偶数 $n\ge N$ 都满足
 
-$$
-\operatorname{Re}\int_{\mathfrak m_n} W_n(t)S_n(t)^2 e(-nt)\,dt\ \ge\ -\frac{n}{1152}.
-$$
+```math
+\operatorname{Re}\int_{\mathfrak{m}_n} W_n(t)S_n(t)^2 e(-nt)\,dt \ge -\frac{n}{1152}.
+```
 
 使用正部表示的依据见[已验收的逐点恒等式](https://www.goldbach.tech/api/v1/tasks/L-goldbach-cut-ec12cb4558cf34f866ffdd89)。平方保留相位，取模平方会改变目标。
 
