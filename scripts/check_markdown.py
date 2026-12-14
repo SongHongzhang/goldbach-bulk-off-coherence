@@ -54,7 +54,8 @@ def check(path):
 
 
 if __name__ == "__main__":
-    paths = [ROOT / "README.md", *sorted((ROOT / "notes").glob("*.md"))]
+    paths = [ROOT / "README.md", ROOT / "plans" / "proof-plan.md",
+             *sorted((ROOT / "notes").glob("*.md"))]
     unknown = set(sys.argv[1:]) - {p.name for p in paths}
     if unknown:
         sys.exit(f"Unknown file names: {unknown}")

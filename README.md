@@ -1,6 +1,6 @@
 # 哥德巴赫猜想的次弧余项下界
 
-[English summary](#english-summary) · [官方命题](https://www.goldbach.tech/?lemma=L-goldbach-bulk-off-coherence) · [核验状态](https://www.goldbach.tech/api/v1/tasks/L-goldbach-bulk-off-coherence) · [证明计划与修订记录](./notes/proof-plan.md) · [研究日志](#研究日志)
+[English summary](#english-summary) · [官方命题](https://www.goldbach.tech/?lemma=L-goldbach-bulk-off-coherence) · [核验状态](https://www.goldbach.tech/api/v1/tasks/L-goldbach-bulk-off-coherence) · [证明路线图与重大变更](./plans/proof-plan.md) · [研究日志](#研究日志)
 
 **2026-12-14 开题。原命题未证。** 本仓库公开追踪 `L-goldbach-bulk-off-coherence`。目标是对每个充分大的偶数控制一个带符号的积分。欢迎在 [Issues](https://github.com/SongHongzhang/goldbach-bulk-off-coherence/issues) 中提出估计、复核计算或指出反例。
 
@@ -34,6 +34,7 @@ K_n(t)=\frac{1}{L_n}\sum_{j=1}^{L_n}\cos(2\pi 2^j t).
 
 ## 研究日志
 
+- [171 · 同一误差预算下，中心减移位能升降多少](./notes/171-swing.md)　计算同支撑模平方能造成的最大升幅和降幅。移位平均的影响趋于零，中心配对可出现单边和三点路径。
 - [170 · 从模平方的误差恢复素数幂系数](./notes/170-anchor.md)　用三个互不相交的素数组恢复统一相位，得到系数距离的锐常数。保住指定配对值所容许的表误差可以随尺度增长。
 - [169 · 素数幂支撑上的低秩约束](./notes/169-rank-mask.md)　恢复素数幂支撑后，单个配对内积的变化受矩阵秩和表的二范数控制。两个模平方之差无法实现上一节的单点微扰。
 - [168 · 真实模平方表附近能改变多少配对值](./notes/168-flat-slice.md)　对真实零点模平方表做同时受相对和绝对大小限制的扰动。能指定邻域内每个内积，并给出所需改动的最优幂次。
