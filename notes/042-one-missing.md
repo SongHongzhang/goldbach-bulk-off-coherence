@@ -40,7 +40,7 @@
  \liminf\ \mathfrak S(n)
  \left(1-\frac{e^{-2\lambda}}{p-2}-\frac{M(n)}{n\mathfrak S(n)}\right)
  \ge -\frac1{1152}.
- \tag{1}
+ \qquad (1)
 ```
 
 由 [Mertens 公式，定理 6.3.1](https://zteitler.github.io/analytic-number-theory-notes/sec-mertens.html)，
@@ -58,7 +58,7 @@
 ```math
  \frac{M(n)}{n\mathfrak S(n)}
  \ge F_{B_L}(L^u)-o(1).
- \tag{2}
+ \qquad (2)
 ```
 
 确实，题面上限 $`Q=\lfloor\log_2(n+2)\rfloor^2\sim L^{2r}/(\log 2)^2`$ 最终超过 $`L^u`$。删掉 $`p`$ 只会使概率增加，补入大于 $`L`$ 的素数至多损失上述倒数和。这里仅需 008 的相对误差。
@@ -75,7 +75,7 @@
 
 ```math
  e^{-\gamma}(2u-1-u\log u)>1-\frac{e^{-2\varepsilon}}{p-2}.
- \tag{3}
+ \qquad (3)
 ```
 
 若成立，(1) 左边为负无穷。这个结论由整列上的严格差距推出，无需知道 (2) 的误差趋零速率。

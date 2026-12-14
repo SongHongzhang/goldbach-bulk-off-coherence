@@ -10,7 +10,7 @@
 
 ```math
  P_n=\mathfrak S(n)+K_n-\frac{M(n)}n ,
- \tag{1}
+ \qquad (1)
 ```
 
 本篇的 $`P_n`$ 是实数。$`K_n`$ 取 039 式 (1)，即 [036](036-arc-list.md) 的表有导子 $`d\le Y`$ 的本原特征 $`\xi`$ 时，写其实零点为 $`\beta=1-\lambda/H`$，置
@@ -36,7 +36,7 @@
  W_n\frac{\sum_{m\in\mathcal A}J(m)}{\sum_{m\in\mathcal A}m}
  -o(1),\qquad
  W_n=\frac{\mathfrak S(n)}{\mathfrak S_D(n)}=1+o(1),}
- \tag{2}
+ \qquad (2)
 ```
 
 其中正数 $`\mathfrak S_D`$ 在下一节定义。**每个 $`J(m)`$ 都用和数 $`m`$ 自己的弧、素数范围、移位长度和截断。**
@@ -45,7 +45,7 @@
 
 ```math
  \liminf_{n\to\infty} P_n\ \ge\ \liminf_{n\to\infty} J(n)/n .
- \tag{3}
+ \qquad (3)
 ```
 
 若冻结命题成立，左边必定至少为 $`-1/1152`$。若对某个固定 $`\delta>0`$ 有 $`P_n\le-1/1152-\delta`$，则对充分大的每个这样的 $`n`$，$`\mathcal A`$ 中至少有比例 $`\gg\delta/h`$ 的和数违反冻结不等式。没有断言这样的 $`n`$ 必定存在。
@@ -58,7 +58,7 @@
  \mathfrak S_D(t)=\prod_{p\mid D}\left(1+\frac{c_p(t)}{(p-1)^2}\right)
  =\frac D{\varphi(D)^2}
   \#\{a\bmod D:(a,D)=(t-a,D)=1\}.
- \tag{4}
+ \qquad (4)
 ```
 
 这里 $`c_p(t)`$ 是 Ramanujan 和。第二式由中国剩余定理得到，模素数的可选数为 $`p-1`$ 或 $`p-2`$，提升到 $`p^j`$ 时再乘 $`p^{j-1}`$。有 $`\mathfrak S_D(t)\ll h`$，因为 $`D/\varphi(D)\ll h`$。令 $`\mathbb E_t`$ 为在 (4) 所数的类上的均匀平均。当 $`d>1`$ 时，把 $`\xi`$ 拉回到这些类，得到
@@ -66,7 +66,7 @@
 ```math
  \mathbb E_t\xi(a)=O(H^{-10}),\qquad
  \mathbb E_t[\xi(a)\xi(t-a)]=\theta_d(t).
- \tag{5}
+ \qquad (5)
 ```
 
 对奇素数 $`p\mid d`$，导子中其指数为 1。若 $`p\mid t`$，一阶平均为零，乘积恒为 $`\xi_p(-1)`$。若 $`p\nmid t`$，记局部特征为 $`\eta=\xi_p`$，则
@@ -91,7 +91,7 @@
  =\frac{x}{\varphi(D)}(1-\xi(a)e^{-\lambda})
  +O\left(\frac{n H^{-1/2}}{\varphi(D)}\right)
  \qquad(0\le x\le3n),
- \tag{6}
+ \qquad (6)
 ```
 
 当 $`d=1`$ 时括号内取 1。这里 $`p`$ 为素数。
@@ -118,7 +118,7 @@
 ```math
  \frac1B\sum_{m\in\mathcal A}R(m+l)
  =\mathfrak S_D(t)\left(1+e^{-2\lambda}\theta_d(t)\right)+o(1).
- \tag{7}
+ \qquad (7)
 ```
 
 对一对可配的单位类 $`a,t-a`$，素数所在区域是 $`x,y>0`$、$`n+l\le x+y\le2n+l`$。对 $`y`$ 用 (6) 的两端差，然后对 $`x`$ 分部求和。截线长度作为 $`x`$ 的函数上界与总变差都是 $`O(n)`$，开闭端点改变一个素数至多损失 $`O(H)`$。于是这对类贡献
@@ -136,7 +136,7 @@
 ```math
  \frac1B\sum_{m\in\mathcal A} v\mathfrak S(v)
  =\mathfrak S_D(t)+o(1).
- \tag{8}
+ \qquad (8)
 ```
 
 在 $`D`$ 之外，由对数相加和两个乘积均为 $`O(h)`$，有
@@ -154,7 +154,7 @@
  J(m)=R(m)-M(m)
  -\frac1{2L_n}\sum_{i=1}^{L_n}\sum_{\pm}
  \left(R(m\pm2^i)-(m\pm2^i)\mathfrak S(m\pm2^i)\right)+o(n).
- \tag{9}
+ \qquad (9)
 ```
 
 这里由 [030 式 (1)、(4)](030-exponential.md) 的单位圆估计有 $`R(v)/v\ll h`$。$`L_m=L_n+O(1)`$，因此把移位长度换成 $`L_n`$ 的代价为 $`O(nh/H)`$。
@@ -180,7 +180,7 @@
 
 ```math
  \frac1B\sum_{m\in\mathcal A}M(m)=C_D(Q)+o(1).
- \tag{10}
+ \qquad (10)
 ```
 
 先用 001 第 2 节的公式。由 $`Q_m=Q+O(H)`$，在原有分母上改变积分限，只需用 $`\sup_{u>0}u|T'(u)|\ll1`$ 和 [033 第 5 节](033-rational-twist.md) 的绝对系数和 $`O(h)`$。新增的 $`O(H)`$ 个分母每个至多贡献 $`1/\varphi(q)\ll h/H^2`$。故可一致改用 $`Q`$。对每个既约分子，$`e(-am/q)`$ 在步长 $`D`$ 上的周期和为零，除非 $`q\mid D`$。即使带 $`m`$ 权，零均值部分的和也只有 $`O(nq)`$，由分部求和得到。在 $`q\le Q`$ 上求和，除以 $`B`$，这部分为 $`o(1)`$。其余分母的和恒取 $`c_q(n)`$，即得 (10)。
@@ -191,7 +191,7 @@
  \boxed{\displaystyle
  \frac{\sum_{m\in\mathcal A}J(m)}B=
  \mathfrak S_D(n)\left(1+e^{-2\lambda}\theta_d(n)\right)-C_D(Q)+o(1).}
- \tag{11}
+ \qquad (11)
 ```
 
 ## 6. 比较省略素数前后的主弧
@@ -202,7 +202,7 @@
 
 ```math
  C_D(x)\le C_D(Q)+O(1).
- \tag{12}
+ \qquad (12)
 ```
 
 令 $`w(g)=\mu(g)^2/\varphi(g)`$。照 [004 第 2 节](004-truncation.md) 将平方自由分母写成 $`gb`$，$`g\mid(D,n)`$、$`b\mid D`$、$`(b,n)=1`$。对 $`u\ge1`$，
