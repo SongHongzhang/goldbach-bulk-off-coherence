@@ -26,7 +26,7 @@
 ```math
  \boxed{\displaystyle
  \sum_{k\le Q,\ n_k\ge Z}|I_k|\ll H^9 Z^{-1/2}.}
- \tag{1}
+ \qquad (1)
 ```
 
 每个分母上先求完分子才取模。同一个 $`E_k`$ 用于该分母所有分子。弧互不相交，$`dt`$ 已经包括 033 归一化中的 $`m`$。
@@ -53,7 +53,7 @@
 
 ```math
  \sum_{k\le Q}\phi_k M_{a,k}^2\ll H^8.
- \tag{2}
+ \qquad (2)
 ```
 
 要看它如何推出 (1)，将任意群特征 $`\eta`$ 延为模 $`k`$ 上非单位处取零的函数。其加法傅里叶和在 $`m`$ 处的模，沿 $`mG_k`$ 恒定。这个轨道有 $`\varphi(n_k)`$ 个元素，因为模 $`k`$ 的单位群满射到模 $`n_k`$ 的单位群，后者可由中国剩余定理逐素数幂提升。由有限 Parseval
@@ -62,7 +62,7 @@
  \left|\sum_{c\in G_k}\eta(c)e(-mc/k)\right|
  \le\sqrt{\frac{k\phi_k}{\varphi(n_k)}}
  \ll \frac{H\phi_k}{\sqrt{n_k}} .
- \tag{3}
+ \qquad (3)
 ```
 
 最后只用了 $`j/\varphi(j)\ll 1+\log j`$。对两列反演，取 $`\eta`$ 为两个特征的乘积，积分用 Cauchy 得
@@ -91,7 +91,7 @@ $`|I_k|\ll H\phi_k M_{a,k} M_{b,k}/\sqrt{n_k}`$。对 $`k`$ 再用一次 Cauchy 
  \sum_{k\le Q}\phi_k\sum_\chi\int_{-L}^L|U_{k,\chi}(v)|^2dv
  &\ll U(U+Q^2L).
 \end{aligned}
-\tag{4}
+\qquad (4)
 ```
 
 给出证明。对 $`N\le j<2N`$ 上的任意复系数，先用长度 $`1/L`$ 的区间在对数轴上截短，
@@ -114,7 +114,7 @@ $`|I_k|\ll H\phi_k M_{a,k} M_{b,k}/\sqrt{n_k}`$。对 $`k`$ 再用一次 Cauchy 
   \left(\sum_\chi\int_{-L}^L |P_{k,\chi}(v)U_{k,\chi}(v)|\,dv\right)^2
  \right)^{1/2}
  \ll PU\sqrt{(1+QL/P)(1+Q^2L/U)} .
- \tag{5}
+ \qquad (5)
 ```
 
 正是先取素数列在单个模数上的上界，才使另一列能直接对所有分母使用加法大筛。
@@ -143,7 +143,7 @@ $`|I_k|\ll H\phi_k M_{a,k} M_{b,k}/\sqrt{n_k}`$。对 $`k`$ 再用一次 Cauchy 
  \sqrt Q/|v| & |v|\ge C Q,\\[3pt]
  \sqrt Q\,m^3/|v|^3 & |v|\ge m^3 .
  \end{cases}
- \tag{6}
+ \qquad (6)
 ```
 
 第一行把 $`ye^w`$ 作为新变量，导数在支撑上与 $`y`$ 同阶，直接用 Plancherel。第二行取 $`C`$ 足够大，相位导数 $`2\pi tye^w-v`$ 单调且模长至少 $`|v|/2`$，振幅总变差有固定上界，分部积分一次即可。第三行对 $`f(w)e(tye^w)`$ 求三次导数，积分绝对值至多 $`O(m^3)`$。

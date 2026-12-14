@@ -80,7 +80,7 @@ U_0\le X\exp(-L^\eta).
 \sum_{\substack{l\le Q_0\\(l,X)=1}}
 \left|\sum_{\substack{t\in J\\t\equiv X\bmod l}}F(t)\right|
 \ll X L^{-A}.
-\tag{1}
+\qquad (1)
 ```
 
 隐常数也可依赖 $`C,\eta`$。区间、系数列及上限可以任意选取。下面逐步证明。
@@ -93,7 +93,7 @@ U_0\le X\exp(-L^\eta).
 \sum_{l\le\sqrt T/(\log T)^{B_1}}
 \max_{(b,l)=1}\left|\sum_{s\le T,\ s\equiv b\bmod l}\lambda(s)\right|
 \ll_{A_1} T(\log T)^{-A_1},
-\tag{2}
+\qquad (2)
 ```
 
 其中 $`A_1`$ 任意固定，$`B_1`$ 足够大。说明所用定理的范围。由 $`\lambda(s)=\sum_{r^2v=s}\mu(v)`$ 以及 [Möbius 函数的 Siegel–Walfisz 估计](https://math.dartmouth.edu/~stevefan/papers/The%20Davenport-Halberstam%20Theorem%20for%20Mobius%20Function.pdf#page=3)，对固定 $`K,N`$、$`l\le(\log T)^K`$ 的单位类，内和为 $`O_{K,N}(T(\log T)^{-N})`$。对 $`r\le T^{1/4}`$ 直接应用该估计，对更大的 $`r`$ 平凡求和。大于足够高次对数幂的模数可用长度除以模数加一及 $`1/\varphi(l)\ll \log(2l)/l`$ 检查 Siegel–Walfisz 准则。
@@ -111,7 +111,7 @@ U_0\le X\exp(-L^\eta).
 
 ```math
 \sum_{t\text{ 被删}}\tau(t)^{C+1}\tau(X-t)\ll X L^{-K/2+O_C(1)}.
-\tag{3}
+\qquad (3)
 ```
 
 这是将 $`l`$ 的求和放到内部，用 Cauchy 和固定阶除数矩。本文所用 $`\sum_{t\le X}\tau(t)^j\ll_j X L^{O_j(1)}`$ 可直接用 $`X/t`$ 放大后乘 Euler 因子。取 $`K`$ 足够大。再对 $`u\le L^M`$，若 $`(u,l)>1`$ 就无贡献，否则 $`s`$ 在模 $`l`$ 的一个单位类中。两个端点均至少是 $`X/L^{K+M}`$ 的常数倍，用 (2) 相减。对 $`u`$ 求和只损失固定对数幂。这里 $`M`$ 可稍后选定，$`B`$ 最后选取。

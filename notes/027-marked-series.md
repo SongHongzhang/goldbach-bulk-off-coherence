@@ -38,7 +38,7 @@ D_{A,z}g=\sum_{n\ge0}\frac{z^n}{n!}
 ```math
 G(z,w)=\int z^n w^r K\,d\nu\,d\nu'
 =D_{A,z}^{(u)}D_{B,w}^{(v)} f ,
-\tag{1}
+\qquad (1)
 ```
 
 其中 $`r+1`$ 是右侧坐标个数。两侧第零项在 (1) 中都不贡献。
@@ -76,7 +76,7 @@ G(z,w)=\int z^n w^r K\,d\nu\,d\nu'
 ```math
 \boxed{H_z(A,s)=\sum_{j\ge0}
    \left(\prod_{i=0}^{j-1}(i-z)\right)\frac{(As)^j}{(j!)^2}.}
-\tag{2}
+\qquad (2)
 ```
 
 若改用实际收入的坐标和作指数测试 $`e^{-s(1-u)}`$ 且删去第零层，结果是 $`e^{-s}(H_z(A,s)-1)`$。
@@ -93,7 +93,7 @@ D_{A,1}g=g(0)-Ag'(0),\qquad D_{A,-1}g=g(A).
 
 ```math
 \boxed{\int K\,dM_\theta=G(1,1)+\theta G(-1,-1)=\theta .}
-\tag{3}
+\qquad (3)
 ```
 
 模型的素数对质量为 $`1+\theta`$。特别地，$`\theta=-1`$ 时 (3) 与 026 式 (1) 所需的归一化偏差完全一致。
@@ -108,7 +108,7 @@ c_j(-l)=\binom{j+l-1}{l-1}.
 
 ```math
 G(a,b)=\mathbf1_{a<0}\mathbf1_{b<0}\qquad(a,b\in\mathbb Z).
-\tag{4}
+\qquad (4)
 ```
 
 这些取值只断言**模型内**的带权和。给真实整数权再乘层数的幂或指数，026 的等式不保证继续成立。
@@ -141,7 +141,7 @@ D_{A,z}g=\mathbb E g(AY_z).
 &=-\partial_wG(-1,-1)
 =\mathbb E\log\frac{1-\beta}{\kappa-\alpha-\beta}.
 \end{aligned}}
-\tag{5}
+\qquad (5)
 ```
 
 两式相减消去截点分布。相比只代入 $`\pm1`$ 的结果，这给出可以与不同截点、不同标记阈值对照的预测。没有用它估计整数和。

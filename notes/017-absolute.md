@@ -18,7 +18,7 @@
 \boxed{\sum_{x+y=m}
  \frac{\rho^{\omega(x)+\omega(y)}|W(x)W(y)|}
  {(v_*(x)v_*(y))^\beta}\ll_{\rho,\beta}m\mathfrak S(m).}
-\tag{1}
+\qquad (1)
 ```
 
 例如可取 $`\rho=51/50`$、$`\beta=1/40`$。$`P,E`$ 支撑不交，所以任一端可独立换成 $`P`$ 或 $`E`$。此外只取 $`(x,y)>1`$ 的和为 $`o(m)`$。证明结合 [012](012-tails.md) 的逐级提取、[015](015-endpoint.md) 的带权二次矩和 [016 式 (4)](016-paired.md) 的两列系数估计。重要变化是在不同的频率范围内使用不同的素因子权。
@@ -36,7 +36,7 @@ f(t)=2t_+\chi(t),\qquad F_a(t)=\sum_{b\mid a}\mu(b) f(t-v_b),
 
 ```math
 W(x)/H=\sum_{d\mid x/a}\mu(d) F_a(v_x/2-v_d).
-\tag{2}
+\qquad (2)
 ```
 
 因为每个 $`bd\mid x`$，所用自变量在 $`[-1,1]`$ 内。事实上 $`d>\sqrt x`$ 时整项为零。
@@ -53,7 +53,7 @@ D_g(a)=\rho^{\omega(a)}v_*(ga)^{-\beta}L(a)a^{Bu/H}.
 ```math
 \boxed{\sum_b\frac{D_g(b)}b N_{gb}
 \ll_B 2^{\omega(g)}v_*(g)^{\gamma-\beta},}
-\tag{3}
+\qquad (3)
 ```
 
 其中 $`b`$ 取与 $`g`$ 互素且素因子均不超过 $`z`$ 的平方自由数，可以不限制大小。隐常数还依赖 $`\rho,\beta,\gamma`$。这里 $`g`$ 用来保留两端共享的素因子。
@@ -156,7 +156,7 @@ u>u_0\ \Longrightarrow\ lk>m^\epsilon .
 \sum_{\substack{d_0\le\sqrt m\\d_0\ {\rm rough}}}\frac{A(d_0)}{d_0}
 \ll u N_a+\mathbf1_{a=1}+
  \mathbf1_{\omega(a)=1}v_*(a).
-\tag{4}
+\qquad (4)
 ```
 
 先看 $`d_0=1`$。因 $`v_x\ge0.8`$，$`v_{d_1a}\le2\epsilon`$，所有平移都在斜坡的线性段。两次或更多差分为零，一次差分为 $`2v_*(a)`$，空集情形有界。
@@ -167,7 +167,7 @@ u>u_0\ \Longrightarrow\ lk>m^\epsilon .
 
 ```math
 \sum_b D_g(b)M_{gb}/b\ll_B u\,2^{\omega(g)}v_*(g)^{\gamma-\beta}.
-\tag{5}
+\qquad (5)
 ```
 
 额外两项只需检查 $`gb=1`$ 或素数。若 $`g=1`$，用 $`\sum_{p\le z}v_p^{1-\beta}/p\ll1`$；若 $`g`$ 为素数，则只可能 $`b=1`$，用 $`v_*(g)^{1-\beta}\le v_*(g)^{\gamma-\beta}`$。
@@ -180,7 +180,7 @@ u>u_0\ \Longrightarrow\ lk>m^\epsilon .
 \ll \frac{|I|g}{lk}
 \frac{u^2\mathfrak S(m)}{H^2}\,
 L(lk)M_a M_c .
-\tag{6}
+\qquad (6)
 ```
 
 对 $`p\le z`$、$`p\nmid lk`$，实际对必须避开 $`x\equiv0,m\bmod p`$。记坏类数为 $`\nu_p`$，重合只算一次。令
@@ -226,7 +226,7 @@ O(m^{1-1/10000+10\epsilon+o(1)})=o(m).
  \sum_{a,c,a',c'}\frac{g L(lk)}{lk}
  \frac{\rho^{\omega(a)+\omega(c)}M_a M_c}
  {(v_*(a)v_*(c))^\beta}.
-\tag{7}
+\qquad (7)
 ```
 
 取 $`B=8/\epsilon`$。因 $`lk>m^\epsilon`$ 在 $`u>u_0`$ 时成立，插入 $`e^{-8u}(lk)^{Bu/H}`$ 只会增大这些项，首个尺度另补一个固定常数即可。新提取的 $`a',c'`$ 各可放开到 $`(z,z^2]`$ 素数的全部平方自由乘积，费用均为

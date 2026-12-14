@@ -18,7 +18,7 @@ C_\kappa(m)=\sum_{x+y=m}\mu(x)\mu(y)
 
 ```math
 \boxed{C_1(m)-C_\kappa(m)\ll_{\kappa,A} m H^{-A}.}
-\tag{1}
+\qquad (1)
 ```
 
 甚至可以把第一层求和限制到任意共同区间 $`x\in I\subset(0,m)`$，估计对区间一致。
@@ -28,7 +28,7 @@ C_\kappa(m)=\sum_{x+y=m}\mu(x)\mu(y)
 ```math
 C_\kappa(m)=\sum_{p+p'=m}\log p\log p'-m\mathfrak S(m)
  +O_\kappa(mH^{-0.08}).
-\tag{2}
+\qquad (2)
 ```
 
 这里使用 (1) 并没有改善 (2) 中原有的误差指数。用 [004](004-truncation.md) 和 [007](007-clip.md)，在 $`n`$ 的各次移位上也使用相应和数自己的乘积截点，得
@@ -37,7 +37,7 @@ C_\kappa(m)=\sum_{p+p'=m}\log p\log p'-m\mathfrak S(m)
 J(n)=C_\kappa(n)-\frac1{2L_n}\sum_{j=1}^{L_n}
  \left(C_\kappa(n-2^j)+C_\kappa(n+2^j)\right)
  +n\mathfrak S(n)-M(n)+o(n).
-\tag{3}
+\qquad (3)
 ```
 
 取不同素数端点的代价见 [022 第 4 节](022-cyclic-split.md)。平移后 $`\mathfrak S(n+s)`$ 前的因子从 $`n+s`$ 换成 $`n`$ 的代价至多 $`O(\sqrt n\log\log n)`$。公式 (3) 仍需估计保留下来的带符号差。
@@ -56,7 +56,7 @@ J(n)=C_\kappa(n)-\frac1{2L_n}\sum_{j=1}^{L_n}
 \sum_{\substack{x+y=m\\ x\in I}}\mu^2(x)\mu^2(y)
  \sum_{\substack{a\mid x,\ b\mid y\\ x\le a^2,\ y\le b^2\\ xy>m^\kappa ab}}
  \mu(a)\mu(b)\log(a/\sqrt x)\log(b/\sqrt y).
-\tag{4}
+\qquad (4)
 ```
 
 因 $`d,e\le\sqrt m`$ 且 $`de>m^\kappa`$，有
@@ -64,7 +64,7 @@ J(n)=C_\kappa(n)-\frac1{2L_n}\sum_{j=1}^{L_n}
 ```math
 a,b>m^{\kappa-1/2},\qquad
 ab< m^{2-\kappa},\qquad \max(a,b)< m^{3/2-\kappa}.
-\tag{5}
+\qquad (5)
 ```
 
 下界用 $`a\ge d,\ b\ge e`$，上界用 $`a=x/d,\ b=y/e`$。在新变量中，外面的两个符号都变成平方自由要求。接下来的关键是让 $`a,b`$ **同时**超过平方根时仍能控制取整。
@@ -91,7 +91,7 @@ D_0Q_0\le m^{2-\kappa}H^{O(1)},\qquad
 ```math
 \left|\sum_{D,Q}\alpha_D\beta_Q\Delta(D,Q;J)\right|
 \ll m^{1-\sigma}.
-\tag{6}
+\qquad (6)
 ```
 
 ### 3.1 保留第三个求和指标
@@ -125,7 +125,7 @@ D_0Q_0\le m^{2-\kappa}H^{O(1)},\qquad
        +(UVZ)^{3/8}(Z(U+V))^{1/8}\right)
  m^{O(\eta)+o(1)}
 \end{aligned}
-\tag{7}
+\qquad (7)
 ```
 
 作为每块上界。这里取三列的二范数，第三列为区间指示。为恢复光滑权，用三次分部求和，定理同样适用于任意子长方体，因为可以在各列上截断。在三个尺度分别归一化后，$`UV/(uv)`$ 与其混合偏导有界，变换的自变量及相应混合偏导为 $`O(m^{2\eta})`$，$`\widehat w`$ 及前三阶导数由支撑和 $`|w|\le1`$ 一致控制。总损失至多 $`O(m^{6\eta})`$。定理中的任意小幂可预先取得小于 $`\eta`$。

@@ -11,7 +11,7 @@
 ```math
  \boxed{\quad L(\beta,\chi)\ne0\quad
    (1-\varepsilon_p/\log q\le\beta<1,\quad\beta\in\mathbb R).\quad}
- \tag{1}
+ \qquad (1)
 ```
 
 | $`p`$ | 2 | 3 | 5 | 7 | 11 |
@@ -49,7 +49,7 @@
  n\in\mathcal N_p\setminus\mathcal F
  \quad\Longrightarrow\quad
  R(n)\ge 0.905\, n \frac{k}{r}\frac d{\varphi(d)} .
- \tag{2}
+ \qquad (2)
 ```
 
 这里移位主弧和允许的负误差均为 $`O(n)`$。常数有严格余量，$`e^{-\gamma}(3-2\log2)>0.905`$。例如 $`\gamma\le\sum_{j=1}^{1024}1/j-10\log2<0.578`$，再用 $`0.69314<\log2<0.6932`$ 和 $`e^{-0.578}`$ 的五次泰勒下界即可。对数界可由 $`\log2=2\sum_{j\ge0}3^{-2j-1}/(2j+1)`$ 取前六项并用几何级数界余尾。
@@ -61,7 +61,7 @@
 ```math
  j=(k-1)/2\quad\text{个同号伙伴},\qquad
  k-j=(k+1)/2\quad\text{个异号伙伴}.
- \tag{3}
+ \qquad (3)
 ```
 
 符号由从模 $`q`$ 拉回的 $`\chi`$ 决定。
@@ -94,7 +94,7 @@
 ```math
  \frac{\varphi(d)}{X^2}\sum_{a\to b}w_aw_b
  \ge 0.905\,k(1-F_q(u))-o(1).
- \tag{4}
+ \qquad (4)
 ```
 
 一端为 $`d`$ 的素因子时，其对数权总和至多 $`\log d`$，另一端的素数权总和为 $`O(X)`$，乘 $`\varphi(d)/X^2`$ 后为 $`o(1)`$。因此 (4) 包含从全体素数到单位类的误差。
@@ -104,7 +104,7 @@
 ```math
  0.905\,k(1-1/u)(1-F_q(u))
  \le k-1+(k+1)B_q(u)+o(1).
- \tag{5}
+ \qquad (5)
 ```
 
 这里 $`B_q(u)`$ 非负且有界，各项误差只要求对每个固定 $`u>1`$ 趋于零。$`k-1`$ 正是同号边的代价。
@@ -116,7 +116,7 @@
 ```math
  \int_{\mathbb R}c e^{-cu}B_q(u)\,du
  \le\frac c2+\frac{\varepsilon_p}{c+\varepsilon_p}+o(1).
- \tag{6}
+ \qquad (6)
 ```
 
 对偶实特征，令 $`\sigma=1+c/\log q`$，[完备函数的 Hadamard 乘积](https://people.math.harvard.edu/~elkies/M229.22/pnt_q.pdf#page=1) 中的伽马因子改为 $`\Gamma(\sigma/2)`$，其对数导数仍有界。以 $`1/2`$ 为中心把相反的零点配对，函数方程消去一次指数项，中心若有零点则单独保留。对数导数取实部，每个零点给出非负的 $`\Re(1/(\sigma-\rho))`$。只取 $`\beta`$ 得 $`-L'/L(\sigma,\chi)\le\tfrac12\log q-1/(\sigma-\beta)+O(1)`$。再用 $`X=q^u`$ 换元，将素数幂的非负项补入，就得到 (6)。
@@ -149,7 +149,7 @@
 
 ```math
  \liminf_{q\to\infty}\int_t^{15t} c e^{-cu}F_q(u)\,du>\frac1{2500}.
- \tag{7}
+ \qquad (7)
 ```
 
 同样，这与冻结命题矛盾，证明了 (1)。更具体地，若有这样的零点序列，则对其中每个充分大的导子，至少有一个 $`q^t\le X\le q^{15t}`$ 使 $`\mathcal N_p`$ 内失败和数的归一化指数权质量超过 $`1/2500`$。

@@ -38,14 +38,14 @@
  Q_F(\mathcal M)=L_a(s)L_b(s)
  \sum_{k\le K}\frac{\mu(k)^2 c_k(m)}{\varphi(k)^2}J(T_k)
  +O_A(H^{-1/3}).}
-\tag{1}
+\qquad (1)
 ```
 
 因为 $`0\le L_a(s)\le\alpha^{-1}e^{-(1-a)s}`$，有
 
 ```math
  |Q_F(\mathcal M)|\ll_A h e^{-(2-a-b)s}+H^{-1/3}.
- \tag{2}
+ \qquad (2)
 ```
 
 特别地，即使取 $`T_k=K`$，乘回 032 的 $`e^{(1-a-b)s}`$，主项也只有 $`O(h e^{-s})`$。因此在 032 式 (1) 中允许只检验 $`Q_B(\mathcal M^c)`$，右边仍取 $`h^4`$。该文后面的插值只用到这个界的常数倍。弧随和数变化，三角不等式和移位系数的总绝对值上界 2 足够。这里的弧属于四变量和，未改变冻结题面的弧。
@@ -63,7 +63,7 @@
 ```math
  \sum_{u\le X} W(u)e(cu/k)
  =C_k\frac{X^{1-\delta}}{1-\delta}+O_{A,N}(XH^{-N}).
- \tag{3}
+ \qquad (3)
 ```
 
 对 $`d\le D`$，在 $`j\le X/d`$ 上先求相位 $`e(cdj/k)`$。模 $`k`$ 一个周期的均值为 $`\mathbf1_{k\mid d}`$，任意前缀去掉均值后的和至多 $`k`$。乘上单调权 $`j^{-\delta}`$，再以积分代替常数项的和，每个 $`d`$ 误差 $`O(k)`$，合计 $`O(kD)`$。
@@ -84,7 +84,7 @@
 ```math
  H C_k=-s\frac{\mu(k)}{\varphi(k)}
        +O_A(H^{-2/3}/k).
- \tag{4}
+ \qquad (4)
 ```
 
 不能把 $`C_k`$ 直接延长成实部小于 1 的无穷狄利克雷级数。取 $`Y=\exp(H^{1/10})`$，对 $`Y< d\le D`$ 用
@@ -158,7 +158,7 @@
 
 ```math
  T_a(c/k+t/m)=H C_k^F\widehat V_a(t)+O_{A,N}(H^{-N}).
- \tag{5}
+ \qquad (5)
 ```
 
 若下端为整数，单点误差至多 1。相位变差至多 $`2\pi K`$，外层只付出 $`H\sum_{p\in\mathcal P_a}1/p\ll H`$，均可提高 (3) 的精度吸收。主项已经与分子无关。弧两两不交，在乘积中应用 (5) 后先对分子求和。以 $`N>3A+5`$ 计算，总误差 $`O_A(H^{-1})`$，留下
@@ -166,7 +166,7 @@
 ```math
  \sum_{k\le K} c_k(m)(H C_k^F)^2
  \int_{-T_k}^{T_k}\widehat V_a(t)\widehat V_b(t)e(-t)\,dt .
- \tag{6}
+ \qquad (6)
 ```
 
 用素数倒数和的 Mertens 估计与分部求和，在 $`H^{-4}\le y\le1`$ 上有

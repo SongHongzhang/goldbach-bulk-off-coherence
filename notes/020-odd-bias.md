@@ -17,7 +17,7 @@
 ```math
 \boxed{L(\beta,\chi)\ne 0\qquad
   \left(1-\frac{1}{30\log q}\le\beta<1,\quad\beta\in\mathbb R\right).}
-\tag{1}
+\qquad (1)
 ```
 
 还能定位假如存在这些实零点，冻结不等式会在哪里失败。沿任何 $`q\to\infty`$ 且出现 (1) 所排除零点的序列，令
@@ -31,7 +31,7 @@ d=\mathrm{lcm}\left(q,\prod_{p\le\sqrt{\log q}}p\right).
 ```math
 \boxed{\#\{n\in I:d\mid n,\ n\in\mathcal F\}
 \ \ge\ \frac1{100}\#\{n\in I:d\mid n\}.}
-\tag{2}
+\qquad (2)
 ```
 
 比例只在这些倍数中计算。没有假设或证明这样的零点实际存在。本文也没有证明反向蕴含或给出有效的起始导子。
@@ -62,7 +62,7 @@ R(n)\ge J(n)+M(n)-AM-o(n).
 ```math
 d\mid n,\quad n\notin\mathcal F\quad\Longrightarrow\quad
 R(n)\ge 0.89\, n\,d/\varphi(d)
-\tag{3}
+\qquad (3)
 ```
 
 对充分大的 $`q`$ 成立。补上小素数后这条结论不要求 $`q`$ 本身有很多小素因子。
@@ -82,7 +82,7 @@ B_q(u)=\frac1X\sum_{p}(1+\chi(p))\log p\,e^{-p/X}.
 ```math
 \frac{\varphi(d)}{X^2}\sum_a r_a r_{-a}
 \ge 0.89(1-F_q(u))-o(1).
-\tag{4}
+\qquad (4)
 ```
 
 实际相加的素数若有一端整除 $`d`$，另一端也只能是同一个素数，所有这类项合计至多 $`O(\log^2 d)`$。余项便是所有 $`d\mid n`$ 的 $`R(n)e^{-n/X}`$ 之和去掉这些例外。
@@ -91,7 +91,7 @@ B_q(u)=\frac1X\sum_{p}(1+\chi(p))\log p\,e^{-p/X}.
 
 ```math
 \max_a r_a\le\left(\frac{2}{1-1/u}+o(1)\right)\frac X{\varphi(d)} .
-\tag{5}
+\qquad (5)
 ```
 
 确实，令 $`\theta_a(t)=\sum_{p\le t,\ p\equiv a\bmod d}\log p`$，则 $`r_a=\int_0^\infty\theta_a(Xv)e^{-v}dv`$。在 $`t\ge X/(\log X)^3`$ 上用 $`\theta_a(t)\le 2t\log t/(\varphi(d)\log(t/d))`$，对数比随 $`t`$ 递减。其余用 $`(t/d+1)\log X`$，积分为 $`o(X/\varphi(d))`$。
@@ -107,7 +107,7 @@ B_q(u)=\frac1X\sum_{p}(1+\chi(p))\log p\,e^{-p/X}.
 
 ```math
 B_q(u)\ge\frac{89}{200}(1-1/u)(1-F_q(u))-o(1).
-\tag{6}
+\qquad (6)
 ```
 
 同一推导也适用于换成负号的 $`1-\chi(p)`$。上述误差只需对每个固定 $`u>1`$ 趋于零。
@@ -138,7 +138,7 @@ B_q(u)\ge\frac{89}{200}(1-1/u)(1-F_q(u))-o(1).
 ```math
 \int_{\mathbb R}c e^{-cu}B_q(u)\,du
 \le \frac c2+\frac{1/30}{c+1/30}+o(1)=\frac14+o(1).
-\tag{7}
+\qquad (7)
 ```
 
 ## 5. 从平滑权返回有限区间

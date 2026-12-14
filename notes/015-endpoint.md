@@ -19,7 +19,7 @@
 \boxed{\sum_{x+y=m}P(x)
  \left|\sum_{\substack{d\mid y\\D< d\le D e^r}}\mu(d)\right|
  \ll m h^{O(1)} H^{-\delta}(1+r)^{\alpha/2}.}
-\tag{1}
+\qquad (1)
 ```
 
 **应用。** 取 $`0<T\le Z`$、$`D=\sqrt m\,e^{-T}`$。在 [014 第 5.2 节](014-parity.md) 的权 $`W=P+E`$ 中，只保留 $`d>D`$ 的项，记为
@@ -34,7 +34,7 @@
 ```math
 \boxed{(P*|\Delta|)(m)
 \ll m h^{O(1)}H^{-\delta} T(1+T)^{\alpha/2}.}
-\tag{2}
+\qquad (2)
 ```
 
 事实上将正部写成从 0 到 $`T`$ 的积分，内层是 (1) 中的除数和乘以 $`2\mathbf1_{D^2 e^{2r}\le y}`$。在取绝对值后可以去掉这个共同的条件和 $`\mu^2(y)`$。因此 (1) 蕴含 (2)。当 $`T=B h`$、$`B>0`$ 固定时，右端为 $`O_B(mH^{-0.08})`$。即使 $`T=H^{0.08}`$ 仍是 $`o(m)`$。这里的绝对值在每一个 $`y`$ 上，保留了同一个整数内的除数符号。
@@ -101,7 +101,7 @@ F_a(t,r)=\sum_{\substack{b\mid a\\t< \log b\le t+r}}\mu(b).
 \ll m H^{-10}+
 \frac{m h^2}{Z^2}\sum_{a\in\mathcal A}\frac1a
 \int_{\mathbb R}|F_a(t,r)|\,dt ,
-\tag{3}
+\qquad (3)
 ```
 
 其中 $`\mathcal A`$ 是不超过 $`U`$ 且所有素因子不超过 $`z`$ 的正整数集合。
@@ -123,7 +123,7 @@ S_2=\sum_{a\in\mathcal A}\frac{w^{\omega(a)}}a
 S_0\ll (1+r)^\alpha(h Z)^{1-\alpha}
   \prod_{p\le z}\left(1+\frac{2^\alpha}{w(p-1)}\right)
 \ll (1+r)^\alpha h Z^{1-\alpha+2^\alpha/w}.
-\tag{4}
+\qquad (4)
 ```
 
 后者保留符号。记 $`K_r(\xi)=\int_0^r e^{i\xi t}\,dt`$。Plancherel 后去掉 $`a\le U`$ 限制，每个素数的正次幂给出同一组平方自由除数，故
@@ -147,7 +147,7 @@ S_2\le\frac1{2\pi}\int_{\mathbb R}|K_r(\xi)|^2
 
 ```math
 \int_{\mathbb R}|K_r(\xi)|^2|\zeta(\sigma+i\xi)|^{-2w}\,d\xi\ll1.
-\tag{5}
+\qquad (5)
 ```
 
 令 $`M(t)=\sum_{n\le t}\mu(n)`$。这里用到 $`M(t)\ll t/\log^2(2t)`$，例如可由[这个更强的无条件估计](https://arxiv.org/abs/2208.06141)推出。将实函数 $`\mathbf1_{u\ge0}e^{-\sigma u}M(e^u)`$ 作傅里叶变换，对 $`\sigma>1`$ 逐项积分，恰得 $`1/((\sigma+i\xi)\zeta(\sigma+i\xi))`$。因此

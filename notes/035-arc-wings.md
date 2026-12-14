@@ -11,14 +11,14 @@
 ```math
  \boxed{\displaystyle
  \sum_{k\le Q,\ n_k\ge Z}|I_k|\ll\frac{H^9}{\sqrt{ZT}}.}
- \tag{1}
+ \qquad (1)
 ```
 
 特别地，取 $`X=H^{26}`$，在所有 $`k\le Q`$ 的弧中，可以删掉
 
 ```math
  |t|\le Q,\qquad n_k(1+|t|)\ge X
- \tag{2}
+ \qquad (2)
 ```
 
 的部分，误差 $`O(H^{-3})`$。这里点的实际坐标为 $`c/k+t/m`$。在 $`|t|\le1`$ 上用 034 式 (1) 取 $`Z=X/2`$，其余按正负及二进尺度分段，在每段用 (1) 取 $`Z=\max(1,X/(3T))`$。若所要求的分母超过 $`Q`$ 就没有贡献。总共 $`O(H)`$ 段，且 (2) 在每段截出一个区间。这也允许在每个分母上再截掉一段中心区间。
@@ -37,7 +37,7 @@
 ```math
  yz\left|\int_E K_y(t,v)K_z(t,w)e(-t)\,dt\right|
  \ll \frac{\log(2T)}{\sqrt T}.
- \tag{3}
+ \qquad (3)
 ```
 
 将核中的变量从 $`u`$ 换为 $`x=ye^u`$，

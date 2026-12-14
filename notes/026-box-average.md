@@ -36,7 +36,7 @@ B^*(x,y)=\sum_{p,q}|K_{p,q}(x,y)|.
 ```math
 H^2\sum_{\substack{x+y=m,\ x\in I\\ (x,y)=1}}B(x,y)
 =R_I(m)-|I|\mathfrak S(m)+O_A(mH^{-A}).
-\tag{1}
+\qquad (1)
 ```
 
 该文的估计在上述闭区间内一致。第 3 节可统一按 $`\kappa_0`$ 选取取整估计和分区参数，涉及 $`1-\kappa`$ 的节省按 $`\kappa_1`$ 选取。这里保持 $`R_I`$ 中原有的对数权。
@@ -56,7 +56,7 @@ H^2\sum_{\substack{x+y=m\\ (x,y)=1}}
  \prod_{\ell\mid xy,\ \ell\ {\rm prime}} v_\ell^{-b}
 \ll m\mathfrak S(m).
 }
-\tag{2}
+\qquad (2)
 ```
 
 隐常数可依赖所有固定参数。**取绝对值的位置很重要。** 式 (2) 中已经对截点平均，且先做完一个标记内的除数和。这里没有对单个尖锐截点给出同样的绝对界。
@@ -105,7 +105,7 @@ S_n=\sum_{\substack{x+y=m,\ (x,y)=1\\ \omega(xy)=n}}
 
 ```math
 \ll \frac{m\mathfrak S(m)}{D(\log Z)^2}\,3^{\omega(D)} .
-\tag{3}
+\qquad (3)
 ```
 
 事实上，指定的整除条件给出模 $`D`$ 的一个类。若还要求两端互素，遇到 $`(D,m)>1`$ 即为空。在这个类上对等差参数使用 [003 第 2 节的大筛](003-energy.md)，分母上限 $`\sqrt{m/D}`$。每个可筛素数的禁类数 $`\nu_p`$ 在 $`p\mid m`$ 时为 1，其余为 2。完整分母权下 $`\log d`$ 的期望至多 $`4\log Z`$，因此可用分母至少保留一半质量。去除每个 $`p\mid D`$ 的筛选损失至多 $`(1-\nu_p/p)^{-1}\le3`$，这里用到 $`m`$ 为偶数。余下由
@@ -150,7 +150,7 @@ t_r^{-2}\le\prod_{i\le R}t_i^{-2/R}.
 t_r^{-2}t_1^{-g}\prod_{i=1}^n t_i^{1-b}
 \le \left(\frac{2}{n-1}\right)^{(1-b-\eta)(n-1)}
  \prod_{i\le r} t_i^{\eta/2}.
-\tag{4}
+\qquad (4)
 ```
 
 未提取的 $`t_i^\eta`$ 均至多为 1。对固定的前 $`r`$ 个素数，(4) 消除了对其余素数的依赖。将 (3) 用于这批素数，计入 $`2^r`$ 种左右归属后，剩余求和至多为
@@ -166,7 +166,7 @@ t_r^{-2}t_1^{-g}\prod_{i=1}^n t_i^{1-b}
 ```math
 S_n\ll\frac{m\mathfrak S(m)}{H^2}
  \frac{C^n}{(n!)^{1-b-\eta+\theta}}.
-\tag{5}
+\qquad (5)
 ```
 
 例如 $`\log(r!)=\theta n\log n+O_\theta(n)`$，所以取整不影响指数。
@@ -186,7 +186,7 @@ S_n\ll\frac{m\mathfrak S(m)}{H^2}
  P\ge h^{-3},\qquad
  n\le \frac{3\log h}{\log\log h}.
 }
-\tag{6}
+\qquad (6)
 ```
 
 实际上 $`\mathfrak S(m)\ll h`$。先在 (2) 分别单用 $`g=3/4`$、$`b=2/5`$、$`a=2/5`$，其余指数取零，$`L=1`$。违反后三项的代价依次至多

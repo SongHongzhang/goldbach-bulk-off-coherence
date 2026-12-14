@@ -43,7 +43,7 @@ s_j=\frac{U+\ell}2+\frac{U-\ell}2\cos\frac{(2j-1)\pi}{2N}
 \max_{1\le j\le N} e^{s_j}|\mathcal B_n C(s_j)|\le h^4
 \quad\Longrightarrow\quad
 |\mathcal B_n D|\ll h^{-1/5}.}
-\tag{1}
+\qquad (1)
 ```
 
 系数较大，但检验个数仅为 $`O(\log\log\log n)`$。第二节会说明 $`\lambda`$ 也可以换成莫比乌斯函数。若采用移位差，则由 [004](004-truncation.md)、[007](007-clip.md) 与 [023 式 (3)](023-hyperbola.md) 中相同的端点处理，冻结积分的实部满足
@@ -51,7 +51,7 @@ s_j=\frac{U+\ell}2+\frac{U-\ell}2\cos\frac{(2j-1)\pi}{2N}
 ```math
 J(n)/n=\mathfrak S(n)-M(n)/n+\mathcal B_n D+o(1),
 \qquad M(n)/n\le \mathfrak S(n)+o(1).
-\tag{2}
+\qquad (2)
 ```
 
 这里 $`M(n)`$ 为中心主弧项。于是每一个充分大的失败偶数，都必定有某个 $`s_j`$ 使 (1) 左边的上界失效。如果只采用中心项，(1) 直接检验完整的素数对渐近式。并没有证明任一版本的左侧不等式对所有充分大的偶数成立。
@@ -80,7 +80,7 @@ F_m(z)=\mathcal T_m\big(\chi(w)e^{-zw}\big).
 F_m(s)&=C_m(s)+O\left(h(1+s)^8e^{-3s/2}+H^{-1/3}\right)
 \quad(0\le s\le U).
 \end{aligned}
-\tag{3}
+\qquad (3)
 ```
 
 第二行中 $`A`$ 可任取固定正数。
@@ -96,7 +96,7 @@ F_m(s)&=C_m(s)+O\left(h(1+s)^8e^{-3s/2}+H^{-1/3}\right)
 ```math
 \sum_{a\mid x}\mu(a)e^{-s(1-v_a)}
 =e^{-s(1-v_x)}\lambda(x)A_{s,m}(x),\qquad v_a=\frac{\log a}{H_m}.
-\tag{4}
+\qquad (4)
 ```
 
 对一般 $`x`$，左边的绝对值仍不超过 $`A_{s,m}(x)`$。事实上写 $`b_x=\prod_{p\mid x}p`$，左边正好为 $`(-1)^{\omega(x)}e^{-s(1-v_{b_x})}A_{s,m}(x)`$。因此只须在非负乘积权下控制例外。
@@ -123,7 +123,7 @@ G(z)=\frac{F(z)-F(0)-zF'(0)}{z^2},
 ```math
 |G(z)|\ll h(1+|z|)^8 e^{\kappa\max(0,-\Re z)},\qquad
 G(0)=\mathcal B_n D+O(H^{-1}).
-\tag{5}
+\qquad (5)
 ```
 
 假设 (1) 左侧成立。因为 $`e^U=h^{262144}=H^{o(1)}`$，(3) 允许在每个节点乘 $`e^{s_j}`$。于是 $`P(z)=e^zG(z)`$ 在这些节点的模至多 $`O(h^4)`$。这里短权项乘后还保留 $`e^{-s_j/2}`$，而且 $`\ell`$ 最终大于 1。
@@ -150,7 +150,7 @@ b(z)=2U\,\Im\frac{z^2}{U^2-z^2}.
 
 ```math
 \log |G(z)|\le\log B-\Re z+b(z).
-\tag{6}
+\qquad (6)
 ```
 
 具体可对 $`G(z)\exp(z+2iU z^2/(U^2-z^2))`$ 用最大模原理。极点所在的边界点 $`z=U`$ 从内部取上极限，由 $`b\ge0`$ 及 $`|G(U)|\le Be^{-U}`$ 可知仍不超过 $`B`$。其余边界直接满足要求。第四象限由共轭对称得到同一界。
@@ -169,7 +169,7 @@ b(z)=\frac{2r^2}{U}\frac{\sin(2\theta)}
 \log|G(0)|
 \le\log B-\frac r\pi
 \left(1-\kappa-\frac{2}{256(1-1/256^2)^2}\right).
-\tag{7}
+\qquad (7)
 ```
 
 若 $`G(0)=0`$，结论直接成立。括号内大于 $`1/60`$，所以减去的量大于 $`1024\ell/(60\pi)`$。用 $`\pi<4`$ 已有 $`1024/(60\pi)>4+1/5`$，而 $`\log B=4\ell+O(\log(1+\ell))`$。于是 (5) 给出 (1)。

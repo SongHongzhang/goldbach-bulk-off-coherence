@@ -20,7 +20,7 @@
 
 ```math
  d_0/(d_0,m)\ge X_m
- \tag{1}
+ \qquad (1)
 ```
 
 的移位，记这些带符号的下标 $`(i,\sigma)`$ 构成的集合为 $`\mathcal G`$，其中 $`m=n+\sigma2^i`$。若无此特征，全部保留。对 [032](032-four-factors.md) 的参数及节点，置
@@ -28,7 +28,7 @@
 ```math
  Z_n(s;a,b)=O_n(s;a,b)+C_n(s;a,b)
  -\frac1{2L_n}\sum_{(i,\sigma)\in\mathcal G}\frac mn O_m(s;a,b).
- \tag{2}
+ \qquad (2)
 ```
 
 这里 $`L_n`$ 为原题的移位长度。若对所有充分大的偶数有
@@ -36,7 +36,7 @@
 ```math
  \boxed{\displaystyle
  \max_j\sup_{a+b <1} e^{(1-a-b)s_j}|Z_n(s_j;a,b)|\ll h^4,}
- \tag{3}
+ \qquad (3)
 ```
 
 则冻结命题成立。仍须控制弧外积分与中心特征配对的和。(1) 完全由同一张素数偏差表和整数运算决定，无需判断例外零点实际是否存在。
@@ -47,7 +47,7 @@
 
 ```math
  \Re\rho\ge 1-4\eta,\qquad |\Im\rho|\le 2T .
- \tag{4}
+ \qquad (4)
 ```
 
 反设这个矩形内无零点。对 $`|t|\le T`$，在以 $`1+2\eta+it`$ 为中心、半径 $`5\eta`$ 的圆盘上取 $`\log L(s,\xi)`$，中心值由欧拉乘积确定，模长至多 $`\log\zeta(1+2\eta)\ll h`$。非主特征的整数前缀和至多为导子 $`d`$，由分部求和，圆盘内 $`|L(s,\xi)|\ll d(T+1)`$，故对数实部上界为 $`O(H)`$。由 Borel–Carathéodory 不等式在半径 $`4\eta`$ 上界定对数，再用 Cauchy 导数估计，得到
@@ -85,7 +85,7 @@
  \min\left\{\frac1{\log P^+(d)},\quad
   \frac{\log R}{R\log(2K)},\quad
   \frac1{(\log(3dT))^{9/10}}\right\}.
- \tag{5}
+ \qquad (5)
 ```
 
 此处只对非实特征使用。若 $`P^+(d)\le Y`$，第一项至少为 $`h/(c_0 H)`$。第三项 $`\gg H^{-9/10}`$。在第二项中，$`R\ge\log 3>1`$。若 $`R\le\sqrt H`$，第二项 $`\gg1/(\sqrt H h)`$。若 $`R>\sqrt H`$，则
@@ -121,7 +121,7 @@
 
 ```math
  \mathcal B_n D-\mathcal B'_nD=o(1).
- \tag{6}
+ \qquad (6)
 ```
 
 只需考虑 $`\xi_0`$ 存在的情形。由 036 第 2 节，对每个固定 $`A`$，最终都有 $`d_0>H^A`$。又因 $`\xi_0`$ 为实特征，故 $`\log (d_0)_{\rm odd}/h\to\infty`$，极限沿存在该特征的和数理解。被删除的同号移位满足 037 第 5 节的间距条件，任意两次的指数差至少为
@@ -154,7 +154,7 @@
  \frac{\mu(r)^2 c_k(n)}{\varphi(k)^2}
  \int_{-T_k}^{T_k} F_a(t)F_b(t)e(-t)\,dt ,
  \qquad T_k=X_n/n_k-1 .
- \tag{7}
+ \qquad (7)
 ```
 
 这里 $`n_k=k/(k,n)`$，且本篇 $`Q_n=n^{1/300}`$ 只用于四变量分弧。因为 $`\xi_0`$ 在单位上取值为 $`\pm1`$，分子和就是 Ramanujan 和。由 Gauss 和取共轭及其模长，$`\tau(\xi_0)^2=\xi_0(-1)d_0`$，得到 (7)。特别是 $`d_0\mid n`$ 时也不能去掉 $`\xi_0(-1)`$。这里没有断定整个积分的符号。

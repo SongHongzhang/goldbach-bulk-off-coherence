@@ -30,7 +30,7 @@ R_I(m)-|I|\mathfrak S(m)
   C\left(uv,\frac{m^\kappa}{pq}\right)
   +O(mH^{-A}).
 \end{aligned}}
-\tag{1}
+\qquad (1)
 ```
 
 $`p,q`$ 为素数，$`u,v`$ 为正整数。参数可取 $`\kappa=0.999,\ \alpha=\beta=0.012`$。还可加上 $`pu,qv\ge m^{1-\delta}`$，其中 $`0<\delta<1-\kappa`$ 固定。于是
@@ -67,7 +67,7 @@ F(d)=\sum_{k\mid d} A_k,\qquad G(e)=\sum_{l\mid e} B_l.
 \mathcal B(\log,G)&\ll mH^{-A},\\[3pt]
 \mathcal B(\log,\log)&=R_I(m)-|I|\mathfrak S(m)+O(mH^{-A}).
 \end{aligned}
-\tag{2}
+\qquad (2)
 ```
 
 这里第一行分别对三项取绝对值。允许 $`A_k,B_l`$ 依赖 $`m,I`$。证明需要分离两列，不能直接换成任意的 $`A_{k,l}`$。

@@ -25,6 +25,8 @@ def check(path):
     assert md.count(FENCE) % 2 == 0, "unbalanced fences"
     assert r"\operatorname" not in md, "macro rejected by GitHub"
     for display, _ in SOURCE.findall(md):
+        # GitHub can turn a numbered display into a narrow vertical column.
+        assert not re.search(r"\\tag\b", display), r"use \qquad (1) instead of \tag{1}"
         assert not re.search(r"<[A-Za-z]", display), "possible HTML tag in display math"
     links = re.findall(r"\]\(([^)]+)\)", md)
     for link in links:

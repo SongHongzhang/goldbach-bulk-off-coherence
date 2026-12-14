@@ -31,7 +31,7 @@ Tf(v)=\sum_A(-1)^{|A|}f(t_A).
 \int Tf\,Tg\,d\nu&=\int_0^1 f'(t)g'(t)\,dt,\\[3pt]
 \int\varepsilon Tf\,Tg\,d\nu&=-\int_0^1 f'(t)g'(1-t)\,dt .
 \end{aligned}}
-\tag{1}
+\qquad (1)
 ```
 
 只需证第一式。先取 $`f(t)=e^{-at}`$、$`g(t)=e^{-bt}`$，$`a,b>0`$。暂把坐标总和改成 $`u>0`$，记相应积分为 $`M(u)`$，末坐标为 $`u-\sum_{i<k}v_i`$。两次差分相乘给出 $`\prod_i(1-e^{-av_i})(1-e^{-bv_i})`$。在 $`u`$ 的紧区间内，积分级数连续且局部一致收敛，因为每个除以 $`v_i`$ 的因子至多为 $`abv_i`$，再用单纯形体积即可。
@@ -64,7 +64,7 @@ Tf(v)=\sum_A(-1)^{|A|}f(t_A).
 
 ```math
 \boxed{\int \rho^k v_*^{-\beta}|Tf|\,d\nu<\infty .}
-\tag{2}
+\qquad (2)
 ```
 
 ### 3.1 选一个在子集内的坐标，再选一个在外的
@@ -122,7 +122,7 @@ Cauchy 给出
 ```math
 \boxed{\int Tf\,d\nu=-f'(0+),\qquad
  \int\varepsilon Tf\,d\nu=f'(1-).}
-\tag{3}
+\qquad (3)
 ```
 
 先取 $`f(t)=e^{-at}`$，$`a>0`$。同第 2 节，单差分积分随坐标总和 $`u`$ 的拉普拉斯变换为 $`(s+a)/s-1=a/s`$，故在 $`u=1`$ 时积分为 $`a`$。此式对复数 $`a`$ 仍成立，因为在任意紧集内 $`|1-e^{-av_i}|\le C v_i`$，约掉分母以后级数局部一致收敛。对 $`a`$ 求两次导数并线性组合得
@@ -147,7 +147,7 @@ dM_\kappa(v,z)=\big(1+\kappa\,\varepsilon(v)\varepsilon(z)\big)d\nu(v)d\nu(z).
 
 ```math
 \int A(v)w_j(z)\,dM_\kappa=2j\int A\,d\nu,\qquad j=1,2 .
-\tag{4}
+\qquad (4)
 ```
 
 这些等式甚至逐行成立，即固定 $`v`$ 后对第二端积分也得到 $`2j`$。同理把 $`w_j`$ 换成 $`Tf`$，只需 $`f'(1-)=0`$ 就看不到 $`\kappa`$。按 (1)，还可把第二端换成 $`Tf\,Tg`$，只要 $`f',g'`$ 分别支撑在 $`[0,a]`$、$`[0,b]`$ 且 $`a+b\le1`$。这时其积分为 $`\int_0^1 f'g'`$。例如

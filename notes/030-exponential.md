@@ -22,7 +22,7 @@ M_m(s,t)&=\frac{H^2}{m\mathfrak S(m)}
 ```math
 \partial_s\partial_t M_m(0,0)
 =\frac{R(m)}{m\mathfrak S(m)}+O(m^{-1/2}H^3).
-\tag{1}
+\qquad (1)
 ```
 
 高次素数幂只涉及 $`O(\sqrt m H)`$ 个点，不互素的素数对至多一个。
@@ -34,7 +34,7 @@ M_m(s,t)&=\frac{H^2}{m\mathfrak S(m)}
 |M(s,t)-st|\ll
 (1+s)^{4/\pi}(1+t)^{4/\pi}
 \exp\left(-\frac{s+t}{2}-\frac{\min(s,t)}{38}\right).}
-\tag{2}
+\qquad (2)
 ```
 
 常数独立于所取子列。特别地，先对偶数取上极限，有
@@ -55,7 +55,7 @@ M_m(s,t)&=\frac{H^2}{m\mathfrak S(m)}
 \sum_{\substack{x+y=m,\ x,y>1\\(x,y)=1}}
 \prod_{p\mid x} f(p)\prod_{p\mid y} g(p)
 \ll\exp\left(\sum_{p\le m}\frac{f(p)+g(p)}p\right).
-\tag{3}
+\qquad (3)
 ```
 
 下文乘积中的 $`p`$ 只取素数。这里需要右边指数里精确的系数 1。为此在 [026 式 (3)](026-box-average.md) 的证明中，保留指定素数的实际代价 $`\prod_{p\mid D}(1-2/p)^{-1}`$，不放宽成 $`3^{\omega(D)}`$。指定素数都不整除 $`m`$，故均为奇素数。
@@ -89,7 +89,7 @@ M_m(s,t)&=\frac{H^2}{m\mathfrak S(m)}
 
 ```math
 |M_m(s,t)|\ll e^{c_s+c_t}(1+|s|)^2(1+|t|)^2 .
-\tag{4}
+\qquad (4)
 ```
 
 这也给出正规性。对固定实 $`\xi`$，直接用 $`f(p)=|1-e^{-i\xi v_p}|`$ 有
@@ -104,7 +104,7 @@ M_m(s,t)&=\frac{H^2}{m\mathfrak S(m)}
 
 ```math
 |M(i\xi,i\eta)|\ll (1+|\xi|)^{4/\pi}(1+|\eta|)^{4/\pi}.
-\tag{5}
+\qquad (5)
 ```
 
 ## 3. 误差可以出现在哪里
@@ -120,7 +120,7 @@ M_m(s,t)&=\frac{H^2}{m\mathfrak S(m)}
 
 ```math
 T_m(F)=T_m(\Psi F)+O_{F,A}(H^{-A}).
-\tag{6}
+\qquad (6)
 ```
 
 以下证明中，固定支撑及与该集合的正距离后，误差常数只需乘 $`F`$ 的有限阶导数范数。用有限个开矩形与光滑分割处理 $`(1-\Psi)F`$ 在单位方块上的支撑。该支撑离原点有固定距离。
@@ -135,7 +135,7 @@ T_m(F)=T_m(\Psi F)+O_{F,A}(H^{-A}).
 ```math
 \sum_{\substack{a\ge X\\(a,k)=1}}\frac{\mu(a)}a
 \ll_{c,N} H^{-N},\qquad X\ge m^c,\quad k\le m^3 .
-\tag{7}
+\qquad (7)
 ```
 
 由[莫比乌斯部分和界](https://arxiv.org/abs/2208.06141)分部求和，再按 [016 式 (5)](016-paired.md) 卷积去除 $`p\mid k`$。具体地，卷积系数为支撑在这些素数生成的半群上的 $`1/l`$，其 $`l^{1/\log H}`$ 加权和至多为固定对数幂。按 $`l\le\sqrt X`$ 与否分开即得。这里正幂下限可以任意固定，不必固定成 016 的 $`1/5`$。
@@ -165,7 +165,7 @@ D_m(s,t)=\frac{H^2}{\mathfrak S(m)}
 
 ```math
 T_m(\Psi E_{s,t})=D_m(s,t)+O_{A,B}(H^{-A}).
-\tag{8}
+\qquad (8)
 ```
 
 用两小模数的密度。先在 $`a`$ 上去掉 $`\psi`$ 并延到无穷，由 (7) 及分部求和，外层只损失 $`O(H)`$。然后对 $`a\le m`$ 在 $`b`$ 上同样处理。对 $`a>m`$ 的部分改为先在 $`a`$ 上用 (7)，另一侧绝对求和至多 $`1+H/t`$。于是可以对整个无穷双和取欧拉乘积。
@@ -174,7 +174,7 @@ T_m(\Psi E_{s,t})=D_m(s,t)+O_{A,B}(H^{-A}).
 
 ```math
 D_m(s,t)=st\left(1+O\left(\frac{(s+t)\log H}{H}\right)\right).
-\tag{9}
+\qquad (9)
 ```
 
 取任意固定 $`0<\epsilon<1/4`$，记
@@ -191,7 +191,7 @@ h(s,t)=(s+t)/2+\min(s,t)/38 .
 \boxed{
 |M_m(s,t)-D_m(s,t)|\ll_{\epsilon,A,B}
  e^{-h(s,t)+\epsilon(s+t)}+H^{-A}.}
-\tag{10}
+\qquad (10)
 ```
 
 例如取 $`s=t=2\log H`$，$`\epsilon=1/8`$，由 (9)、(10) 及 $`\mathfrak S(m)\ll\log H`$ 得
@@ -199,7 +199,7 @@ h(s,t)=(s+t)/2+\min(s,t)/38 .
 ```math
 H^2\sum_{\substack{x+y=m,\ x,y>1\\(x,y)=1}} A_s(x)A_s(y)
 = m\mathfrak S(m)s^2+O\left(m\frac{(\log H)^5}{H}\right).
-\tag{11}
+\qquad (11)
 ```
 
 这里的误差已经是 $`o(m)`$，但左边含有合数。

@@ -38,7 +38,7 @@ s_j=\frac{U+\ell}2+\frac{U-\ell}2
  e^{(1-a-b)s_j}|\mathcal B_n Q(s_j;a,b)|\le h^4
 \quad\Longrightarrow\quad
 |\mathcal B_n D|\ll h^{-1}.}
-\tag{1}
+\qquad (1)
 ```
 
 因此由 031 式 (2)，原题如有充分大的失败偶数，它必定在一对素数区间和某个节点上违反上述检验。**只要求两个上端指数之和小于 1。** 上端之和越接近 1，所需的指数衰减越弱。检验左边仍未得到所需上界。若能在这些参数上一致地证明 $`|\mathcal B_n Q|\ll H^{-c}`$，其中 $`c>0`$ 为任意固定数，就已足够，因为 $`e^U=H^{o(1)}`$。
@@ -62,7 +62,7 @@ k_0=497/500,\qquad k_1=199/200,\qquad \delta=2^{-25}.
 
 ```math
 \mathcal L_m(\mathbf1_{w\le k})=D_m+O_A(H^{-A}).
-\tag{2}
+\qquad (2)
 ```
 
 这里 $`A`$ 任意固定，参数区间两端都严格留有余量。取光滑非增函数 $`\chi`$，在 $`w\le k_0`$ 为 1，在 $`w\ge k_1`$ 为零。设
@@ -79,7 +79,7 @@ F_m(z)=\mathcal L_m(\chi(w)e^{-zw}).
 
 ```math
 |\mathcal L_m(e^{i\xi w})|\ll h(1+|\xi|)^4 .
-\tag{3}
+\qquad (3)
 ```
 
 事实上写 $`c=u/c'`$，则一端的除数和是
@@ -94,7 +94,7 @@ e^{i\xi v_u}\prod_{l\mid u,\ l\ {\rm prime}}(1-e^{-i\xi v_l}).
 
 ```math
 |F_m(z)|\ll h(1+|z|)^6 e^{k_1\max(0,-\Re z)}.
-\tag{4}
+\qquad (4)
 ```
 
 下面只考虑 $`0\le s\le U`$。另取光滑非增函数 $`\psi`$，在 $`w\le1-2\delta`$ 为 1，在 $`w\ge1-\delta`$ 为零。对 $`(\psi-\chi)e^{-sw}`$ 使用 (2) 分部积分。此函数的两个端点值都为零，常数 $`D_m`$ 恰好消失，代价至多 $`O_A((1+s)H^{-A})`$。对 $`(1-\psi)e^{-sw}`$，只需用 (3) 的反演界，因为支撑在 $`w\ge1-2\delta`$，且实际 $`w\le2`$。于是
@@ -102,7 +102,7 @@ e^{i\xi v_u}\prod_{l\mid u,\ l\ {\rm prime}}(1-e^{-i\xi v_l}).
 ```math
 F_m(s)=\mathcal L_m(e^{-sw})+
  O\left(h(1+s)^6 e^{-(1-2\delta)s}+H^{-1}\right).
-\tag{5}
+\qquad (5)
 ```
 
 这里 $`2\delta U=\ell/2`$。乘上 $`e^s`$ 后误差仍为 $`O(h^{3/2}(1+U)^6)`$。
@@ -135,7 +135,7 @@ P_m(s)=\frac{H_m^2}m
 ```math
 \mathcal L_m(e^{-sw})=P_m(s)+
  O\left(h(1+s)^2e^{-(1-\delta)s}+H^{-1/3}\right).
-\tag{6}
+\qquad (6)
 ```
 
 **平方因子和互素。** 未截断时左侧精确分成两个 $`W_s`$ 和两个素数权。按 $`x=pu,y=qv`$ 归并。和第 3 节类似，对小素数用 $`\min(1,sv_l)`$，大素数用 1。用 [031 第 2 节](031-parity-transfer.md) 中去掉互素要求的上筛，得到即使去掉 $`v_pv_q e^{-s(v_p+v_q)}`$，总绝对质量仍至多为 $`O_\alpha(h(1+s)^2)`$。若 $`x`$ 或 $`y`$ 有不超过 $`H_m^8`$ 的素因子，它必然在相应余因子中，按该节的平方根估计总代价为 $`H^{-1/2+o(1)}`$。更大素数的平方整除一端或同时整除两端，仍按该节点数界处理。至多 $`1/\alpha^2`$ 的重数只增加固定常数。因此可去掉互素限制并把两端的 $`W_s`$ 换成 $`B_{s,m}`$。
@@ -162,7 +162,7 @@ P_m(s)=\iint Q_m(s;a,b)\,d\nu_s(a)d\nu_s(b).
 e^s|\mathcal B_n P(s)|\le
  \left(\int e^{sa}\,d\nu_s(a)\right)^2
  \sup_{a,b} e^{(1-a-b)s}|\mathcal B_n Q(s;a,b)|.
-\tag{7}
+\qquad (7)
 ```
 
 括号内至多为 $`1+s`$，因为连续部分的密度乘 $`e^{sa}`$ 后为 $`sa-1`$，端点贡献为 $`1-\alpha`$。若只用 $`\nu_s`$ 的总质量，所有区间都要按最小的上端 $`\alpha`$ 要求消去。保留 $`a,b`$ 后，当 $`a+b\ge1`$ 时，(7) 中相应的上确界由第 4 节的绝对质量界直接控制在 $`O(h(1+s)^2)`$。

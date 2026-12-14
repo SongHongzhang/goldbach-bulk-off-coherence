@@ -19,7 +19,7 @@ D_t(m;I)=\frac12\sum_{\substack{z\le m^\kappa\\ (z,m)=1}}
 
 ```math
 \boxed{D_t(m;I)=R_I(m)-|I|\mathfrak S(m)+O_{\kappa,A}(m H^{-A}).}
-\tag{1}
+\qquad (1)
 ```
 
 这里 $`|I|`$ 是实长度，$`\mathfrak S`$ 是 [013](013-layers.md) 的完整奇异级数。允许 $`z`$ 含平方因子，也允许它与商有公因子。取 $`t=0`$，系数自动删去 $`z=1`$。分别取 $`t=0,\pm1`$ 相减，还得到
@@ -27,7 +27,7 @@ D_t(m;I)=\frac12\sum_{\substack{z\le m^\kappa\\ (z,m)=1}}
 ```math
 \sum_{\substack{z\le m^\kappa\\ (z,m)=1}}(\log z)^j B_z(m;I)
 \ll_{\kappa,A}mH^{-A},\qquad j=0,1 .
-\tag{2}
+\qquad (2)
 ```
 
 两个低阶矩有任意对数节省。二阶矩正是未知量。这里的误差改进针对 (1) 的新表达式，不改变 [023 式 (2)](023-hyperbola.md) 的误差声明。
@@ -39,7 +39,7 @@ D_t(m;I)=\frac12\sum_{\substack{z\le m^\kappa\\ (z,m)=1}}
 ```math
 \frac12\sum_{a\mid x,\ b\mid y}\mu(a)\mu(b)
   (\log(de)-t)^2=\Lambda(x)\Lambda(y).
-\tag{3}
+\qquad (3)
 ```
 
 把平方写为 $`(\log(xy)-t-\log a-\log b)^2`$，只依赖一侧的项在另一侧求和后消掉。余下用 $`\sum_{a\mid x}\mu(a)\log a=-\Lambda(x)`$。若 $`(x,y)=1`$，对 $`z\mid xy`$，唯一的拆法是 $`d=(z,x),\ e=(z,y)`$，且 $`\mu(a)\mu(b)=\mu(xy/z)`$。此时 $`(z,m)=1`$。反过来，若 $`(z,m)=1`$ 而某个素数同时整除 $`x,y`$，它的平方必整除商，莫比乌斯函数为零。
@@ -51,7 +51,7 @@ D_t(m;I)=\frac12\sum_{\substack{z\le m^\kappa\\ (z,m)=1}}
 \ \sum_{\substack{ad=x,\ be=y\\ de>m^\kappa}}
 \mu(a)\mu(b)(\log(de)-t)^2
 =|I|\mathfrak S(m)+O_{\kappa,A}(mH^{-A}).
-\tag{4}
+\qquad (4)
 ```
 
 以下给出细节。

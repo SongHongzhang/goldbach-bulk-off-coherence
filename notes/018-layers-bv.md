@@ -21,21 +21,21 @@ $`W_1`$ 即 [016](016-paired.md) 中的 $`W`$。$`\mathfrak S(m)`$ 是 [013](013
  \left|\sum_{p\in\mathcal P_c}
        \big(W_j(m-cp)-2j\mathfrak S(m)\big)\right|
  \ll_\lambda m H^{-0.08}.}
-\tag{1}
+\qquad (1)
 ```
 
 选定 $`k\ge2`$ 个互不重叠的素因子区间，每个区间取一个素数相乘，令 $`U_B`$ 是所得乘积在 $`I`$ 中的指示函数乘 $`H`$。先取前 $`k-1`$ 个的乘积为 $`c`$，最后一个区间作 $`J`$。唯一分解和 (1) 给出
 
 ```math
 (U_B*W_j)(m)=2j\mathfrak S(m)\sum_x U_B(x)+O_\lambda(m H^{-0.08}).
-\tag{2}
+\qquad (2)
 ```
 
 (1) 还允许看过误差后再挑选任意一批 $`c`$。例如令 $`Z=W_2-W_1`$。若 $`\sum_c\#\mathcal P_c\gg m/H`$，则除去按 $`\#\mathcal P_c`$ 加权的 $`O_\lambda(H^{-0.08})`$ 比例（常数也可依赖质量下界），每个剩下的非空组都有
 
 ```math
 \sum_{p\in\mathcal P_c}Z(m-cp)\ge\mathfrak S(m)\#\mathcal P_c .
-\tag{3}
+\qquad (3)
 ```
 
 因为坏组在两式作差后每单位质量至少损失 $`\mathfrak S(m)\gg1`$。而 $`Z`$ 在素数、1 和非平方自由数上全为零。这给出各组中带正权的合数伙伴，仍未限定伙伴有几个素因子。
@@ -55,7 +55,7 @@ U(x)=H\sum_{\substack{c\in\mathcal C,\ p\in J\ {\rm prime}\\cp=x}} a_c .
 \left|\sum_{\substack{x\in I'\\x\equiv m\bmod q}}U(x)
 -\frac{\mathbf1_{(q,m)=1}}{\varphi(q)}\sum_{x\in I'}U(x)\right|
 \ll_{A,C,\lambda}mH^{-A}.
-\tag{4}
+\qquad (4)
 ```
 
 这是对每个共同区间的一致估计。以下应用不需要把区间上确界放在模数和的里面。
@@ -85,7 +85,7 @@ U(x)=H\sum_{\substack{c\in\mathcal C,\ p\in J\ {\rm prime}\\cp=x}} a_c .
 \frac{(\log y-2\log d)_+^j}{(\log y)^{j-1}}
 =2j\int_0^{H/2}\mathbf1_{d\le e^t}\mathbf1_{y\ge e^{2t}}
   \left(1-\frac{2t}{\log y}\right)^{j-1}dt .
-\tag{5}
+\qquad (5)
 ```
 
 $`j=1`$ 时最后因子恒取 1。对 $`d>D_*`$ 的尾段，先在同一个 $`y`$ 上将区间内的 $`\mu(d)`$ 相加，再取绝对值。积分范围长至多 $`Lh`$，额外因子至多 1，故尾误差 $`O_{\lambda,L}(mH^{-0.08})`$。
@@ -100,14 +100,14 @@ $`j=1`$ 时最后因子恒取 1。对 $`d>D_*`$ 的尾段，先在同一个 $`y`
 \sum_{a\mid r}\mu(a)
 \sum_{\substack{b\le X/a\\(b,mr)=1}}
 \frac{\mu(b)}{\varphi(b)}\log^j\frac{T}{ab}.
-\tag{6}
+\qquad (6)
 ```
 
 一次情形用 016 式 (5) 第二行，只有 $`r=1`$ 留下主项。二次情形最内层为
 
 ```math
 2\mathfrak S(mr)\log(T/a)+O_K(h^{O(1)}) .
-\tag{7}
+\qquad (7)
 ```
 
 为核对误差，按 016 第 3 节写成 $`\mu(b)/b`$ 与 $`c(l)`$ 的狄利克雷卷积。对基础系数，用莫比乌斯部分和界和分部求和补齐后，零次、一次、二次对数和分别由 $`1/\zeta(1+s)`$ 在 0 处的值和前两阶导数给出。故对 $`l\le\sqrt{X/a}`$，基础二次和为 $`2\log(T/(al))+O(1)`$，更大 $`l`$ 的尾同 016 可省任意对数幂。还需

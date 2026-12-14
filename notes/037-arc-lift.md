@@ -14,7 +14,7 @@
  \boxed{\displaystyle
  \frac{\tau(\overline\xi)}{\varphi(k)}\mu(r)\overline{\xi(r)}
  F_{a,n}(\xi,t).}
- \tag{1}
+ \qquad (1)
 ```
 
 这里 $`\tau(\overline\xi)`$ 是 Gauss 和，整数作参数的 $`\tau(r)`$ 仍表示约数个数。$`F_{a,n}`$ 在下节定义，所有移位共用同一个函数。对单个 $`m`$ 的两侧替换，总误差 $`O(H^{-1/2})`$。非零项要求 $`r`$ 平方自由且 $`(r,d)=1`$。
@@ -23,7 +23,7 @@
 
 ```math
  \log d_{\rm odd}\ge h_*^B
- \tag{2}
+ \qquad (2)
 ```
 
 的特征。对全部移位取带权平均，代价为 $`O_B(h_*^{6-B/2})`$。例如 $`B=2^{26}`$ 时，乘上 [032](032-four-factors.md) 的检验指数后仍趋于零。这个阈值最终小于任意固定正幂的 $`n`$。更具体地，若把 (2) 的右边改为 $`H_*^\gamma`$，$`0<\gamma<1`$ 固定，代价为 $`O_\gamma(h_*^6 H_*^{-\gamma/2})`$。
@@ -53,7 +53,7 @@
  D_{a,k,\chi}(t)=
  \frac{\tau(\overline\xi)}{\varphi(k)}
  \sum_{v\mid r}\mu(r/v)\overline{\xi(r/v)} F_{a,m,v}(\xi,t).
- \tag{3}
+ \qquad (3)
 ```
 
 事实上，对分子 $`c`$ 用 $`\overline{\xi(c)}`$ 后只需再限制 $`(c,r)=1`$。容斥取 $`c=(r/v)b`$，则 $`b`$ 跑模 $`dv`$ 的全部类。在模 $`d`$ 的每类上求和 $`e(bx/(dv))`$ 得到条件 $`v\mid x`$ 和倍数 $`v`$。余下由[本原 Gauss 和定理 9.7](https://personal.science.psu.edu/rcv4/personal/Publications/MNTI/13.0_pp_282_325_Primitive_characters_and_Gauss_sums.pdf#page=6)给出 $`\tau(\overline\xi)\xi(x/v)`$，且 $`|\tau(\overline\xi)|^2=d`$。这里无需假设 $`(d,r)=1`$。
@@ -65,7 +65,7 @@
 ```math
  \sum_{\xi\in\mathcal E_n}\int_{-X_*}^{X_*}
  |F_{a,m,v}(\xi,t)|^2dt \ll h^2\eta_v^2.
- \tag{4}
+ \qquad (4)
 ```
 
 注意即使 $`s`$ 达到 033 的上端，仍有 $`s=o(h)`$。取
@@ -80,7 +80,7 @@
 
 ```math
  |A_{a,m}(vy)|\le \alpha^{-1}\eta_v M_v(y).
- \tag{5}
+ \qquad (5)
 ```
 
 在 $`v>1`$ 时单独用了 $`w_{p_0}\le\eta_v`$。即使 $`p_0\mid y`$ 也只用一次。
@@ -91,7 +91,7 @@
  \sum_{y\in I} M_v(y)\ll Lh/H,\qquad
  \sum_{y\in I} M_v(y)\left|\sum_{\xi\in\mathcal E_n}b_\xi\xi(y)\right|^2
  \ll \frac{Lh}H\sum_\xi |b_\xi|^2.
- \tag{6}
+ \qquad (6)
 ```
 
 给出证明。将 $`M_v`$ 按素数写成 $`\prod(1-(1-w_p)\mathbf1_{p\mid y})`$，展开到不超过 $`100h`$ 的最大偶数阶 $`J`$ 即得非负上界。这是容斥的偶阶上界，也可对各素数以概率 $`1-w_p`$ 独立选入后取期望。所得上界为 $`\sum_{l\mid y}c_l`$，$`l\le z^J\le m^{1/10}`$ 且 $`|c_l|\le1`$。
@@ -157,7 +157,7 @@
 ```math
  \sum_{r\le Q,\ n_r< X}\frac1r
  \le \sum_{g\mid m}\frac1g\sum_{j\le X}\frac1j\ll h^2.
- \tag{7}
+ \qquad (7)
 ```
 
 第一因子由 [003](003-energy.md) 的乘积估计给出。故 $`v=1`$ 的能量至多 $`O(h^5)`$。
@@ -166,7 +166,7 @@
 
 ```math
  F_{a,m}(\xi,t)=F_{a,n}(\xi,t)+O(n^{-1/200}).
- \tag{8}
+ \qquad (8)
 ```
 
 由于 $`|m-n|\le\sqrt n`$，归一化因子相对变化 $`O(n^{-1/2})`$，相位变化 $`O(X_*n^{-1/2})`$。乘积上限改变至多 $`O(\sqrt n)`$ 个整数，每个的重数有界。对 $`p`$ 或 $`u`$ 的每个端点 $`n^\beta`$，改变的整数个数 $`O(1+n^{\beta-1/2})`$，每个整数可配 $`O(n^{1-\beta})`$ 次，且 $`\beta\ge\alpha`$。最后 $`s/H`$ 改为 $`s/H_*`$ 时，$`W(u)`$ 的变化至多
@@ -187,7 +187,7 @@
 ```math
  \ll h_*^3\sum_{\xi\in\mathcal C}
  E_a(\xi)\mathbf1_{d/(d,m)< X}.
- \tag{9}
+ \qquad (9)
 ```
 
 现在取满足 (2) 的一族。若 $`m_1=n+\sigma 2^i`$ 和 $`m_2=n+\sigma 2^j`$ 是同一符号下对同一导子有贡献的两次移位，$`i< j`$，令 $`u=d/(d,m_1)`$、$`v=d/(d,m_2)`$。则 $`u,v\le X_*`$ 且 $`d\mid um_1,\ d\mid vm_2`$。相减得

@@ -18,7 +18,7 @@
  \theta_d(n)=\xi(-1)\mu(m_d)
    \prod_{\substack{p\mid m_d\\p>2}}\frac1{p-2},\qquad
  K_n=\mathfrak S(n)\theta_d(n)e^{-2\lambda}.
- \tag{1}
+ \qquad (1)
 ```
 
 乘积只取素数。若无这样的表项，令 $`K_n=0`$。将 038 式 (2) 中的 $`Z_n`$ 去掉这个自配对，记为 $`Z_n^\circ`$。**保留同一批移位**，特别是 $`Y< d_0\le Y^2`$ 的情形仍按 038 选移位，且该表项仍计入中心。
@@ -31,14 +31,14 @@
  \ll h^4
  \quad\Longrightarrow\quad
  \mathcal B_nD=K_n+o(1).}
- \tag{2}
+ \qquad (2)
 ```
 
 因此在此条件下，冻结积分的实部满足
 
 ```math
  \frac{J(n)}n=\mathfrak S(n)-\frac{M(n)}n+K_n+o(1).
- \tag{3}
+ \qquad (3)
 ```
 
 这里 $`M(n)`$ 为原题中心主弧项，$`D_m`$ 为对数权素数对计数除以 $`m`$ 再减奇异级数，$`\mathcal B_n`$ 取中心减加权移位平均，见 [031 式 (2)](031-parity-transfer.md)。式 (2) 左侧仍包括弧外积分和中心的大导子配对，尚未证明。
@@ -56,7 +56,7 @@
 
 ```math
  \left|\frac{G'}G(w)\right|\ll \log(d(2T+4))\ll H/h.
- \tag{4}
+ \qquad (4)
 ```
 
 在距零点不超过 $`1/\log d`$ 处直接扣去极点，余处用 $`1/|w-\beta|\le\log d`$。记 $`U=2^{23}\log h`$。沿线段积分得
@@ -79,7 +79,7 @@
 ```math
  \sum_{j\le x}b_j=B\frac{x^\beta}{\beta}+O(xH^{-240})
  \qquad(n^\alpha/2\le x\le 2n).
- \tag{5}
+ \qquad (5)
 ```
 
 确实，对一次积分的和 $`\sum_{j\le x}b_j(x-j)`$ 用 038 第 2 节的 Perron 核，截高 $`T`$，从 $`1+1/H`$ 移到 $`1-\eta`$。新竖边和上下横边上到 $`\beta`$ 的距离至少为 $`\eta/2`$，且
@@ -134,7 +134,7 @@
 ```math
  \|F_a+sR(s)e^{-\lambda}l_a I\|_{L^2[-X,X]}
  \ll H^{-1+o(1)} .
- \tag{6}
+ \qquad (6)
 ```
 
 ## 4. 补全分母和弧宽
@@ -180,7 +180,7 @@
 ```math
  \boxed{\displaystyle
   K_n\,s^2 R(s)^2 l_a l_b+O(H^{-1/2}).}
- \tag{7}
+ \qquad (7)
 ```
 
 ## 5. 先减去解析函数，再做插值

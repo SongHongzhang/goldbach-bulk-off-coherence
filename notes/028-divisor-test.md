@@ -38,7 +38,7 @@ U_C(x)V_E(y) B_\kappa(x,y)
 &=C_1 E_1\big(R_I(m)-|I|\mathfrak S(m)\big)\\[3pt]
 &\quad+O_A(m H^{-A}).
 \end{aligned}}
-\tag{1}
+\qquad (1)
 ```
 
 所以换成 $`B`$ 也成立。例如只选左端的符号，右端取常数 1，就得
@@ -47,7 +47,7 @@ U_C(x)V_E(y) B_\kappa(x,y)
 H^2\sum_{1< t\le m^\gamma}
 \left|\sum_{\substack{x+y=m,\ x\in I\\(x,y)=1,\ t\mid x}} B_\kappa(x,y)\right|
 \ll_A m H^{-A}.
-\tag{2}
+\qquad (2)
 ```
 
 这里可以对 $`t`$ 取绝对值。两端一起加权时需要两列分离，尚未证明对任意二维系数成立。
@@ -63,7 +63,7 @@ H^2\sum_{1< t\le m^\gamma}
 ```math
 g=(a,t),\qquad a=g u,\qquad (u,t)=1,\qquad
 j=[k,t/g],\qquad D=[ak,t]=a j.
-\tag{3}
+\qquad (3)
 ```
 
 事实上 $`a`$ 平方自由，故除去 $`g`$ 后 $`u`$ 与 $`t`$ 互素。反过来 $`g\mid t,\ (u,t)=1`$ 保证 $`(gu,t)=g`$。于是 $`t\mid x`$ 与 $`k\mid d`$ 合起来等价于 $`j\mid d`$。不需要 $`k,t`$ 互素。右侧同理得到 $`Q=[bl,s]`$。固定 $`D`$ 时 $`a,k,t`$ 都整除它，合并到 $`D`$ 的重数和系数只损失 $`\tau(D),H`$ 的固定次幂。特别是对任一固定 $`J`$，
@@ -73,7 +73,7 @@ j=[k,t/g],\qquad D=[ak,t]=a j.
 \sum_{[ak,t]=D}\big(\tau(a)\tau(k)\tau(t)\big)^J
 \le\sum_{D\le m}\frac{\tau(D)^{3J+3}}D
 \ll_J H^{O_J(1)}.
-\tag{4}
+\qquad (4)
 ```
 
 取 $`0<\epsilon<1/100`$ 充分小，使 $`\kappa'=\kappa_0-\alpha-\beta-\gamma-\delta-2\epsilon>37/38`$。置 $`U=m^{1/2-\epsilon}`$。
@@ -94,7 +94,7 @@ u\le U/L,\qquad (u,tQm)=1,\qquad \mu(a)=\mu(g)\mu(u).
 
 ```math
 \sum_{g\mid t}\mu(g)\mu(u)(\log x-\log g-\log u)=\mu(u)\Lambda(t).
-\tag{5}
+\qquad (5)
 ```
 
 随后仍可用零次矩。$`s>1`$ 同理。最后 $`t=s=1`$ 的贡献由 024 给出 $`C_1 E_1 |I|\mathfrak S(m)`$，有任意对数精度。
@@ -152,7 +152,7 @@ H^2\sum_{\substack{x+y=m,\ x\in I,\ (x,y)=1\\n\le R,\ p\mid xy\ \Rightarrow\ p>Z
 &\quad+O_{a,A}\left(m H^{-A}+
 \frac{m\mathfrak S(m)}{((R+1)!)^a}\right).
 \end{aligned}}
-\tag{6}
+\qquad (6)
 ```
 
 $`p`$ 只取素数。证明时对所有不超过 $`Z`$ 且整除 $`xy`$ 的不同素数做容斥，只选至多 $`R`$ 个。因 $`(x,y)=1`$，按左右选择的个数 $`i,j`$ 拆开，每项就是 (1) 中的两列。左列取由 $`i`$ 个不同小素数构成的乘积，系数 $`(-1)^i`$，右列同理。范围指数之和 $`(i+j)\xi/R\le\xi`$。为使 (1) 的常数固定，可把两个指数分别向上取到一个固定的有限网格，步长小于余量的一半。至多 $`(R+1)^2`$ 项，增加 (1) 的对数节省次数即可。只有 $`i=j=0`$ 保留主项。

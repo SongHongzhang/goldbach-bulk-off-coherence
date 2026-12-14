@@ -18,14 +18,14 @@ dM_\theta=(1+\theta(-1)^{k+k'})\,d\nu\,d\nu',\qquad -1\le\theta\le1.
 
 ```math
 c+d<\kappa_0-\alpha-\beta
-\tag{1}
+\qquad (1)
 ```
 
 内有支撑，则
 
 ```math
 \boxed{\int K\sum_{S,T}W(v_S,v'_T)\,dM_\theta=0.}
-\tag{2}
+\qquad (2)
 ```
 
 这里 $`v_S`$ 表示所选坐标列，$`S,T`$ 分别遍历两侧的全部子集。这个消失范围覆盖 028 所得的短除数范围，模型甚至允许两侧的检验系数耦合。它只检验由对数坐标表示的主项，不检验具体素数的剩余类或误差的对数节省。
@@ -50,7 +50,7 @@ P_\sigma g
  t_i\left.\frac{\partial}{\partial L}
  D_{L,\sigma}(\Delta_{S\setminus\{i\}}g)\right|_{L=1-c}.
 \end{aligned}
-\tag{3}
+\qquad (3)
 ```
 
 第一行只在 $`c< A`$ 时使用。标记在指定坐标以外时，将它作为单纯形的依赖坐标。它的权消去分母，余下自由坐标总和小于 $`A-c`$。标记在指定坐标以内时，它不再参加差分。此时所有自由坐标的和必须**恰好**为 $`1-c`$。对积分上限求导给出这个积分，最后一个坐标的雅可比为 1。没有自由坐标的层只落在 $`c=1`$ 上，不属于 (1)。
@@ -81,7 +81,7 @@ D_{L,1}g=g(0)-Lg'(0),\qquad D_{L,-1}g=g(L)
 J(t)&=\mathbf1_{t< A}\big(1-F(\alpha+\beta+t)\big)
   +\mathbf1_{t>\alpha}\,t\rho(t+\beta).
 \end{aligned}}
-\tag{4}
+\qquad (4)
 ```
 
 第一项来自标记在指定坐标外，第二项来自兼作标记。两项都非负。第一层的原子 $`t=1`$ 不贡献，因为 $`K`$ 在该层为零。若 $`\kappa_0`$ 是支撑下确界，$`\kappa_0-\alpha-\beta<t< A`$ 时第一项为正，证明了分界的最优性。这里用 $`\kappa_0<1`$ 保证区间非空。
@@ -98,7 +98,7 @@ J(t)&=\mathbf1_{t< A}\big(1-F(\alpha+\beta+t)\big)
 =\theta\int_\alpha^1\int_\beta^1
  \Phi(p,q) F''(p+q)\,dq\,dp .
 }
-\tag{5}
+\qquad (5)
 ```
 
 事实上此时只留 (3) 的第二行，每边一个指定坐标。两侧标记各自消去测度分母。无奇偶符号的部分只读 $`f_{uv}(0,0)=0`$。带奇偶符号的部分给出 $`f_{uv}(1-p,1-q)=F''(p+q)`$。端点原子依旧不贡献。
@@ -111,7 +111,7 @@ J(t)&=\mathbf1_{t< A}\big(1-F(\alpha+\beta+t)\big)
 &\ge |\theta|\int_{\kappa_0}^{\kappa_1}(s-\alpha-\beta)|F''(s)|\,ds\\[3pt]
 &\ge \frac{2|\theta|(\kappa_0-\alpha-\beta)}{\kappa_1-\kappa_0}.
 \end{aligned}
-\tag{6}
+\qquad (6)
 ```
 
 最后一步中，$`F`$ 从 1 降至 0，由中值定理，某处导数为 $`-1/(\kappa_1-\kappa_0)`$。导数在两端都为零，分别在该点左右积分 $`|F''|`$ 即得。以 [026](026-box-average.md) 的示例 $`\alpha=\beta=0.01`$、$`[\kappa_0,\kappa_1]=[0.995,0.999]`$ 为例，$`\theta=-1`$ 时右端为 $`487.5`$，而带符号总和为 $`-1`$。

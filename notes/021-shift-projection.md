@@ -35,7 +35,7 @@ V_Q(D)= Z-\sum_{\substack{q\mid D\\q\le Q}}
 \boxed{\frac D{X^2}\sum_{k\ge1}e^{-kD/X}J(kD)
 = V_Q(D)+\mathcal E(b)-\mathcal E(c)
 +O(hD/X)+o(1).}
-\tag{1}
+\qquad (1)
 ```
 
 最后的 $`o(1)`$ 对上述所有 $`D`$ 一致。因此只要 $`hD/X\to0`$ 就有绝对误差趋零的等式。它覆盖 $`D\le X^{1-\varepsilon}`$，也允许 $`X/D`$ 只有 $`(1+\log\log X)^2`$。在 $`D`$ 与 $`X`$ 同阶时，(1) 的余项还不够小。
@@ -46,7 +46,7 @@ V_Q(D)= Z-\sum_{\substack{q\mid D\\q\le Q}}
 \mathcal E(c)\le
 2Z\sum_{\chi(-1)=-1}\left|
  \frac1X\sum_p\chi(p)(\log p)e^{-p/X}\right|^2 .
-\tag{2}
+\qquad (2)
 ```
 
 故若 $`hD/X\to0`$ 且 (1) 左边沿某列小于 $`-1/1152`$，则 (2) 右边至少为 $`V_Q(D)+1/1152-o(1)`$。这对单独一个失败和数不作断言。
@@ -65,7 +65,7 @@ V_Q(D)= Z-\sum_{\substack{q\mid D\\q\le Q}}
 D\langle r,(1-A)r^\vee\rangle+o(1)
 =\mathcal E(u)+\mathcal E(b)-\mathcal E(c)
  +2D\langle b,(1-A)u\rangle+o(1).
-\tag{3}
+\qquad (3)
 ```
 
 这里 $`A`$ 自伴。两项奇偶混合积正好消去。
@@ -83,7 +83,7 @@ D\langle u,Au\rangle=ZB
 
 ```math
 \sum_a r(a)\mathbf1_U(a+s)=B+O_N(H^{-N}).
-\tag{4}
+\qquad (4)
 ```
 
 去掉 $`p\mid D`$ 和 $`p=2`$ 的例外只需 $`O(H/X)`$。对奇素数，按 $`D`$ 的奇平方自由因子展开互素条件，每个 $`d`$ 给出 $`\mu(d)`$ 乘以模 $`d`$ 的既约类 $`-s`$ 上的素数质量。展开后补回例外至多多付 $`X^{-1+o(1)}`$，因为约数个数为 $`X^{o(1)}`$。
@@ -125,7 +125,7 @@ a_p=\begin{cases}
 \le\sum_{\substack{d\mid D\\P^+(d)>Y}} f(d)
  \left(\frac1{r_d}+\frac1L\right)
 \le\sum_{d>Y}\frac{f(d)}{r_d}+O(h/L).
-\tag{5}
+\qquad (5)
 ```
 
 这里 $`P^+`$ 是最大素因子，两个和都限奇平方自由数。由 [004 第 1 节](004-truncation.md) 首项随 $`Y`$ 趋零，且 $`\sum_{d\mid D}f(d)\ll Z`$ 来自相应局部因子之比为 $`1+O(p^{-2})`$。

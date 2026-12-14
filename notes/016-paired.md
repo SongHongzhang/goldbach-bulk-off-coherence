@@ -22,7 +22,7 @@ E(x)=W(x)-P(x).
 \left|\sum_{\substack{x\in I\\x\equiv m\bmod q}}W(x)
  -\frac{2|I|\mathbf1_{(m,q)=1}}{\varphi(q)}\right|
 \ll_{A,C} m H^{-A}.}
-\tag{1}
+\qquad (1)
 ```
 
 这里 $`|I|`$ 指长度。余类固定为 $`m`$，所有模数使用同一区间。此结论对 $`W`$ 成立，不能据此把素数分布的水平提高到 $`0.52`$。
@@ -32,7 +32,7 @@ E(x)=W(x)-P(x).
 ```math
 (W*W)(m)=4m\mathfrak S(m)+O_A(m H^{-A}),\qquad
 (P*W)(m)=2m\mathfrak S(m)+O(m H^{-0.08}).
-\tag{2}
+\qquad (2)
 ```
 
 特别地，
@@ -42,7 +42,7 @@ E(x)=W(x)-P(x).
 (E*E)(m)&=R+O(m H^{-0.08}),\\[3pt]
 ((E-P)*(E-P))(m)&=4(R-m\mathfrak S(m))+O(m H^{-0.08}).
 \end{aligned}}
-\tag{3}
+\qquad (3)
 ```
 
 第一行的两个卷积支撑完全不同。误差在每个和数上都是绝对误差，不随 $`\mathfrak S(m)`$ 增大。
@@ -56,7 +56,7 @@ E(x)=W(x)-P(x).
 \left(\#\{x\in I:d\mid x,\ q\mid m-x\}
 -\frac{|I|\mathbf1_{(d,q)\mid m}}{[d,q]}\right)
 \ll_C m^{1-1/10000}.
-\tag{4}
+\qquad (4)
 ```
 
 可先用左开右闭区间，在 $`m`$ 处取左极限以排除 $`x=m`$。改动内部整数端点损失 $`m^{o(1)}`$，因为两端都为正整数，且除数函数的固定次幂为 $`m^{o(1)}`$。也可让两端点从区间内或外取极限。
@@ -108,7 +108,7 @@ t_{uv}(T)=\frac{T}{g u v}-\frac{m}{g}\frac{\bar u}{v}.
 \sum_{\substack{b\le X\\(b,k)=1}}\frac{\mu(b)}{\varphi(b)}\log(T/b)
  &=\mathfrak S(k)+O_N(H^{-N}).
 \end{aligned}
-\tag{5}
+\qquad (5)
 ```
 
 这里 $`N`$ 任意固定，奇数 $`k`$ 时定义 $`\mathfrak S(k)=0`$。先看基础系数 $`\mu(b)/b`$，不加互素限制。由[莫比乌斯部分和界](https://arxiv.org/abs/2208.06141)和分部求和，截去 $`b>X`$ 只损失任意对数负幂，$`X\ge m^{1/10}`$ 即可。完整和为 1，因为 $`1/\zeta(1+s)`$ 在零点的值为 0，导数为 1，两个级数均可从 $`s>0`$ 取极限。
@@ -140,7 +140,7 @@ t_{uv}(T)=\frac{T}{g u v}-\frac{m}{g}\frac{\bar u}{v}.
 2\sum_{q} b_q\sum_{r\le H^K}\mu(r)
 \sum_{d\le X}\frac{\mu(d)\mathbf1_{([r^2,d],q)\mid m}}
  {[r^2,d,q]}\log(T/d),\qquad T=\sqrt x,\quad X=\min(D,T).
-\tag{6}
+\qquad (6)
 ```
 
 ### 4.1 哪些小因子可以自由选择

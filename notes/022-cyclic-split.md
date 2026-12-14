@@ -29,7 +29,7 @@ Af(x)=\frac1{2L}\sum_{j=1}^L (f(x-2^j)+f(x+2^j)),\quad
 \boxed{\frac{J(n)}n
 =\mathfrak S(n)-\frac{M(n)}n
  +\mathcal D(F_+)-\mathcal D(F_-)+o(1).}
-\tag{1}
+\qquad (1)
 ```
 
 而且
@@ -40,7 +40,7 @@ Af(x)=\frac1{2L}\sum_{j=1}^L (f(x-2^j)+f(x+2^j)),\quad
 =\tfrac12H+B\log H+O(1),\\[3pt]
 \mathcal D(F_\pm)&=\tfrac14H+O_B(h).
 \end{aligned}
-\tag{2}
+\qquad (2)
 ```
 
 下文还给出一个最小化性质。允许看过素数后，对每个 $`q\le R`$ 选取不同的位移和区间，用这些局部函数逼近 $`P`$。在规定的系数范围内，任何这样的选择比 $`V`$ 至多节省 $`o(1)`$ 的平方误差。
@@ -53,7 +53,7 @@ Af(x)=\frac1{2L}\sum_{j=1}^L (f(x-2^j)+f(x+2^j)),\quad
 \sum_{q\le R}\ \sup_{I,t}
 \left|\frac1n\sum_{x\in I}F(x)v_q(x-t)\right|
 \ll H^{-A_0-C}.
-\tag{3}
+\qquad (3)
 ```
 
 下面给出证明。令 $`w_q(t)=\mu^2(q)c_q(t)/\varphi(q)^2`$。对于素数端，先以 $`|I|w_q(t)`$ 代替 $`\sum_{x\in I}P(x)v_q(x-t)`$，其中 $`|I|`$ 表示整数个数。这个主项来自对模 $`q`$ 的单位类取均值。事实上局部函数 $`v_p`$ 在 0 处为 $`-1`$，其余处为 $`1/(p-1)`$，在单位类上平移后的均值为
@@ -105,7 +105,7 @@ G(x)=\sum_{q\le R}\sum_i a_{qi}\mathbf1_{I_{qi}}(x)v_q(x-t_{qi}),
 
 ```math
 \boxed{\|P-G\|^2=\|F\|^2+\|V-G\|^2+O(H^{-A_0}).}
-\tag{4}
+\qquad (4)
 ```
 
 这同时给出近似最优者的稳定性。任何达到 $`\|F\|^2+o(1)`$ 的权都必须满足 $`\|V-G\|=o(1)`$。
@@ -127,7 +127,7 @@ G(x)=\sum_{q\le R}\sum_i a_{qi}\mathbf1_{I_{qi}}(x)v_q(x-t_{qi}),
 ```math
 \langle V,T_s V\rangle=\sum_{q\le R}w_q(n+s)+o(1)
 =\mathfrak S(n+s)+o(1).
-\tag{5}
+\qquad (5)
 ```
 
 第一步中另一段长至多 $`1+\sqrt n`$，对周期主项只损失 $`O(H/\sqrt n)`$，因为 $`\sum_{q\le R}|w_q(t)|\ll H`$ 对所有整数 $`t`$ 成立。区间计数误差已在第 2 节求和。
@@ -149,7 +149,7 @@ G(x)=\sum_{q\le R}\sum_i a_{qi}\mathbf1_{I_{qi}}(x)v_q(x-t_{qi}),
 ```math
 \langle F,T_s F\rangle
 =R_n(n+s)/n-\mathfrak S(n+s)+o(1).
-\tag{6}
+\qquad (6)
 ```
 
 把 $`s=0`$ 与其余移位的平均相减，左边为 $`\langle F,(1-A)F^\vee\rangle=\mathcal D(F_+)-\mathcal D(F_-)`$。右边用 [004](004-truncation.md) 的移位主弧等式和 [007](007-clip.md) 的小截断估计，得到 (1)。此处始终保留中心截尾。

@@ -19,7 +19,7 @@
 
 ```math
  \left|\sum_{p\in J,\ p\ {\rm prime}}\xi(p)\right| > P H_*^{-170}.
- \tag{1}
+ \qquad (1)
 ```
 
 表长 $`\ll H_*^{343}`$。对任意固定 $`A>0`$，当 $`n`$ 足够大时，表里每个导子都超过 $`H_*^A`$。
@@ -34,7 +34,7 @@
  \frac{d}{(d,m)}\mid n_k,\qquad
  \frac{e}{(e,m)}\mid n_k,\qquad
  \boxed{\displaystyle\frac{de}{(d,e)^2}\mid n_k.}
- \tag{2}
+ \qquad (2)
 ```
 
 因此 $`(d,e)>\max(d,e)/X`$。这些条件仅为必要条件。两项都要按 032 做中心与移位的线性组合。若取代后的检验上界为 $`h^4`$，该文的证明仍适用，因其容许固定倍数的损失。
@@ -58,7 +58,7 @@
  \left(\sum_{k\le Q}\varphi(k)
  \sum_{\chi\in\mathcal R_k}\int_{-X}^{X}|D_{k,\chi}(t)|^2dt\right)^{1/2}
  \ll H^{-40}.
- \tag{3}
+ \qquad (3)
 ```
 
 先固定 034 第 3 节的一对块 $`P',U`$，取 $`y=P'U/m`$。素数区间至多跨两个表中尺度，且 $`p>k`$，故只要 $`|v|\le V=H^{60}`$，分部求和给出
@@ -96,14 +96,14 @@
  \frac1{\varphi(k)}\sum_{u\le Y}W(u)c_k(u)
  =C_k\frac{Y^{1-\delta}}{1-\delta}
  +O_N\left(\frac{\tau(k)^2 Y}{kH^N}\right).
- \tag{4}
+ \qquad (4)
 ```
 
 先记一个统一的莫比乌斯部分和界。对 $`r\le Q`$、$`Z\ge\exp(H^{1/10})`$、任意固定 $`M>0`$，
 
 ```math
  \sum_{l\le Z,\ (l,r)=1}\mu(l)\ll_M Z(\log Z)^{-M}.
- \tag{5}
+ \qquad (5)
 ```
 
 沿 [030 式 (7)](030-exponential.md) 的方法，记 $`b\mid r^\infty`$ 表示 $`b`$ 的每个素因子都整除 $`r`$。有
@@ -135,7 +135,7 @@
 ```math
  HC_k=-s k^\delta\frac{\mu(k)}{\varphi(k)}
          +O(H^{-2/3}/k).
- \tag{6}
+ \qquad (6)
 ```
 
 具体地，当 $`k`$ 平方自由时，提取因子 $`\mu(k)k^{-1+\delta}`$ 后要计算 $`l\le D/k`$、$`(l,k)=1`$ 上的和。因 $`D/k\ge m^{1/600}`$，由 (5) 和分部求和，在 $`\exp(H^{1/10})`$ 以后截断的代价可为任意负对数幂，正指数损失至多 $`e^s=H^{o(1)}`$。零次矩及带 $`\log l`$ 的一次矩可延长至无穷，由
@@ -177,7 +177,7 @@
  L_a(s)L_b(s)\sum'_k
  \frac{\mu(k)^2 c_k(m)}{\varphi(k)^2}J(T_k)+O(H^{-1/2})
  \ll h e^{-(2-a-b)s}+H^{-1/2}.
- \tag{7}
+ \qquad (7)
 ```
 
 最后一步由 033 的绝对收敛乘积界给出。乘上 032 的指数因子，仍在允许误差内。这证明第 1 节的归约。
