@@ -1,6 +1,6 @@
 # 哥德巴赫猜想的次弧余项下界
 
-[English summary](#english-summary) · [官方命题](https://www.goldbach.tech/?lemma=L-goldbach-bulk-off-coherence) · [核验状态](https://www.goldbach.tech/api/v1/tasks/L-goldbach-bulk-off-coherence) · [研究日志](#研究日志)
+[English summary](#english-summary) · [官方命题](https://www.goldbach.tech/?lemma=L-goldbach-bulk-off-coherence) · [核验状态](https://www.goldbach.tech/api/v1/tasks/L-goldbach-bulk-off-coherence) · [证明计划与修订记录](./notes/proof-plan.md) · [研究日志](#研究日志)
 
 **2026-12-14 开题。原命题未证。** 本仓库公开追踪 `L-goldbach-bulk-off-coherence`。目标是对每个充分大的偶数控制一个带符号的积分。欢迎在 [Issues](https://github.com/SongHongzhang/goldbach-bulk-off-coherence/issues) 中提出估计、复核计算或指出反例。
 
