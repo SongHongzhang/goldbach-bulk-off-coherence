@@ -203,6 +203,9 @@ flowchart TD
     HGALE --> HFROST["391 · 循环移位格与逆 Minkowski<br/>约 200/208，纸面"]
     HFROST --> HASH389G
     HFROST --> HSPIRE["392 · 反对称本原投影<br/>可命中区间的上限，纸面"]
+    HSHELL --> HQUILL["393 · 素因子个数与正次数迹<br/>单个二幂圆分域，纸面"]
+    HQUILL --> HQUILLG["待证 · 393 式 (2)<br/>范数达到最近整数门槛"]
+    HQUILLG --> J
     HWGG --> J
     HRSG --> J
     WPF --> WPG
@@ -419,7 +422,7 @@ flowchart TD
     RPJ -.-> X35["㉟ 从配对换权推出投影能量不变<br/>接近平方根的粗分母给出反例"]
     classDef gap fill:#fff1cc,stroke:#b07410,color:#442b00
     classDef ruled fill:#fff3f2,stroke:#b42318,color:#861d16,stroke-dasharray:5 4
-    class D,E,F,S,V,P,LD,OE,ED,SC,RC,MB,SPL,PDG,DLB,JG,SQ,SG,DYB,HB,SPM,AXG,AHD,ASD,JETG,COLG,WFG,WSG,WMG,WPG,WPF,WPC,WMG2,HRG,HJG,HMG,HRSG,HSMG,HWGG,HBNDG,HFIVG,HDYDG,HLABG,HCAYG,HFLXG,HAXG,HFRG,HTOTG,HCIRG,HBRDG,HLOOPG,HPADG,HCUTG,HTWOG,HSHIFTG,HCLEANG,HDUOG,HTINTG,HDIALG,HCARRYG,HCOSETG,HROTORG,HTRACEG,HCROWNG,HCHORDG,HBOWLG,HTIDEG,HMESHG,HFLINTG,HVEILG,HSHELLG,HFORGEG,HDAWNG,HASH389G gap
+    class D,E,F,S,V,P,LD,OE,ED,SC,RC,MB,SPL,PDG,DLB,JG,SQ,SG,DYB,HB,SPM,AXG,AHD,ASD,JETG,COLG,WFG,WSG,WMG,WPG,WPF,WPC,WMG2,HRG,HJG,HMG,HRSG,HSMG,HWGG,HBNDG,HFIVG,HDYDG,HLABG,HCAYG,HFLXG,HAXG,HFRG,HTOTG,HCIRG,HBRDG,HLOOPG,HPADG,HCUTG,HTWOG,HSHIFTG,HCLEANG,HDUOG,HTINTG,HDIALG,HCARRYG,HCOSETG,HROTORG,HTRACEG,HCROWNG,HCHORDG,HBOWLG,HTIDEG,HMESHG,HFLINTG,HVEILG,HSHELLG,HFORGEG,HDAWNG,HASH389G,HQUILLG gap
     ROD -.-> X36["㊱ 非负且只留奇数层<br/>共用短除数系数有固定单端代价"]
     ROD -.-> X37["㊲ 单位均值的非负双短除数表<br/>独立直积上负部有固定下界"]
     DLP -.-> X38["㊳ 放宽至典型大素数模同余<br/>共用少量额外偏移仍会丢失方向"]
@@ -503,7 +506,7 @@ flowchart TD
     HVEIL -.-> X115["115 · 全覆盖足以强迫全部质量<br/>385 · 计数仍差维数对数项"]
     HDAWN -.-> X116["116 · 靠固定次幂内素数在多数样本达标<br/>388 · 首次质量过小，高次罕见"]
     HSPIRE -.-> X117["117 · 逐素数均匀主项延伸到全门槛，投影值数不足"]
-    linkStyle 372,373,374,375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,399,400,401,402,403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,428,429,430,431,432,433,434,435,436,437,438,439,440,441,442,443,444,445,446,447,448,449,450,451,452,453,454,455,456,457,458,459,460,461,462,463,464,465,466,467,468,469,470,471,472,473,474,475,476,477,478,479,480,481,482,483,484,485,486,487,488 stroke:#b42318,stroke-width:2px,stroke-dasharray:5 4
+    linkStyle 375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,399,400,401,402,403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,428,429,430,431,432,433,434,435,436,437,438,439,440,441,442,443,444,445,446,447,448,449,450,451,452,453,454,455,456,457,458,459,460,461,462,463,464,465,466,467,468,469,470,471,472,473,474,475,476,477,478,479,480,481,482,483,484,485,486,487,488,489,490,491 stroke:#b42318,stroke-width:2px,stroke-dasharray:5 4
 ```
 
 ### 图中排除的推断
@@ -780,6 +783,8 @@ flowchart TD
 [391](../notes/391-height-frost.md) 循环移位把所有频率放入同一个格。逆 Minkowski 定理将保证的对数质量提高到约 200/208。
 
 [392](../notes/392-height-spire.md) 即使允许每个素数各自挑选扰动，逐素数可命中的区间也只能达到约 200/208 的对数尺度。稀疏大素数仍可能贡献。
+
+[393](../notes/393-height-quill.md) 含重数的素因子个数产生同一个乘法扭动。保留正次数直到取迹，把整除门槛降到对数的平方量级，并精确恢复取整常数项。
 
 ## 重大路线变更
 
@@ -1516,3 +1521,7 @@ flowchart TD
 ### 2026-12-16 · 第 392 轮 · 原扰动盒能覆盖多少分裂素数
 
 [392](../notes/392-height-spire.md) 反对称本原投影给出与 391 的覆盖长度相合的首项，排除逐素数均匀延伸。仅看频率模长也不能区分符号相反的抽象输入。下一步从实际余因子的素因子个数重建带方向的判据。
+
+### 2026-12-16 · 第 393 轮 · 用素因子个数降阶，从范数恢复一个整数
+
+[393](../notes/393-height-quill.md) 由实际余因子构造指数矩有界的正次数多项式。取迹前保留两端相同的扭动，把所有非恒定项的贡献压到最近整数精度，整除的对数门槛为 O((log h)²)。仍缺符号，下一步只在移位平均上承担折回误差。
