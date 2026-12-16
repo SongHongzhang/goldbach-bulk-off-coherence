@@ -209,6 +209,9 @@ flowchart TD
     HROTATE --> HPHASORG
     HPHASORG --> J
     HROTATE --> HFOAM["404 · 同格同权与互补反射<br/>平方根误差和能量取等，纸面"]
+    HROTATE --> HMINT["405 · 共用预选分裂素数表<br/>两点矩阵的局部损失差，GRH 下纸面"]
+    HMINT --> HMINTG["待证 · 405 式 (3)<br/>逐个大偶数的带符号倒数和非正"]
+    HMINTG --> J
     HWGG --> J
     HRSG --> J
     WPF --> WPG
@@ -409,7 +412,7 @@ flowchart TD
     RPJ -.-> X35["㉟ 从配对换权推出投影能量不变<br/>接近平方根的粗分母给出反例"]
     classDef gap fill:#fff1cc,stroke:#b07410,color:#442b00
     classDef ruled fill:#fff3f2,stroke:#b42318,color:#861d16,stroke-dasharray:5 4
-    class D,E,F,S,V,P,LD,OE,ED,SC,RC,MB,SPL,PDG,DLB,JG,SQ,SG,DYB,HB,SPM,AXG,AHD,ASD,JETG,COLG,WFG,WSG,WMG,WPG,WPF,WPC,WMG2,HRG,HJG,HMG,HRSG,HSMG,HWGG,HBNDG,HFIVG,HDYDG,HLABG,HCAYG,HTOTG,HBRDG,HLOOPG,HPADG,HCUTG,HTWOG,HDUOG,HTINTG,HROTORG,HCHORDG,HMESHG,HSHELLG,HASH389G,HQUILLG,HLARCHG,HREEDG,HWICKG,HPHASORG gap
+    class D,E,F,S,V,P,LD,OE,ED,SC,RC,MB,SPL,PDG,DLB,JG,SQ,SG,DYB,HB,SPM,AXG,AHD,ASD,JETG,COLG,WFG,WSG,WMG,WPG,WPF,WPC,WMG2,HRG,HJG,HMG,HRSG,HSMG,HWGG,HBNDG,HFIVG,HDYDG,HLABG,HCAYG,HTOTG,HBRDG,HLOOPG,HPADG,HCUTG,HTWOG,HDUOG,HTINTG,HROTORG,HCHORDG,HMESHG,HSHELLG,HASH389G,HQUILLG,HLARCHG,HREEDG,HWICKG,HPHASORG,HMINTG gap
     ROD -.-> X36["㊱ 非负且只留奇数层<br/>共用短除数系数有固定单端代价"]
     ROD -.-> X37["㊲ 单位均值的非负双短除数表<br/>独立直积上负部有固定下界"]
     DLP -.-> X38["㊳ 放宽至典型大素数模同余<br/>共用少量额外偏移仍会丢失方向"]
@@ -502,7 +505,7 @@ flowchart TD
     HREED -.-> X124["124 · 相位阶低时非二次剩余类保留一个高次幂"]
     HWICK -.-> X125["125 · 点数不足时某个偶余类上的均值绝对值无界"]
     HFOAM -.-> X126["126 · 非目标配对和单端测试不足以判向"]
-    linkStyle 362,363,364,365,366,367,368,369,370,371,372,373,374,375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,399,400,401,402,403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,428,429,430,431,432,433,434,435,436,437,438,439,440,441,442,443,444,445,446,447,448,449,450,451,452,453,454,455,456,457,458,459,460,461,462,463,464,465,466,467,468,469,470,471,472,473,474,475,476,477,478,479,480,481,482,483,484,485,486,487 stroke:#b42318,stroke-width:2px,stroke-dasharray:5 4
+    linkStyle 365,366,367,368,369,370,371,372,373,374,375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,399,400,401,402,403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,428,429,430,431,432,433,434,435,436,437,438,439,440,441,442,443,444,445,446,447,448,449,450,451,452,453,454,455,456,457,458,459,460,461,462,463,464,465,466,467,468,469,470,471,472,473,474,475,476,477,478,479,480,481,482,483,484,485,486,487,488,489,490 stroke:#b42318,stroke-width:2px,stroke-dasharray:5 4
 ```
 
 ### 图中排除的推断
@@ -821,6 +824,8 @@ flowchart TD
 [403](../notes/403-height-phasor.md) 所有乘法相位共用一个例外集，个数上界的指数可取任意大于 3/8 的常数。若有无界违反列，每条旋转轨道都必须有负偏差。
 
 [404](../notes/404-height-foam.md) 逐格多重集相同，两份改权的所有相位方向相反。互补支撑内两种排列同时达到最小能量代价。
+
+[405](../notes/405-height-mint.md) 将两表读数放入一个二阶整数矩阵。两类分裂素数各降一秩，只有局部损失的差保留方向。
 
 ## 重大路线变更
 
@@ -1605,3 +1610,7 @@ flowchart TD
 ### 2026-12-16 · 第 404 轮 · 同一批权重的两种排列让所有相位一起变号
 
 [404](../notes/404-height-foam.md) 用每组平衡的符号同时实现正负两端的最小能量。排除只靠这些单端和非中心配对估计控制旋转圆周的尝试。下一步转向真实高斯整数范数上保留的有限处信息。
+
+### 2026-12-16 · 第 405 轮 · 一个二阶矩阵与两个分裂素数余类
+
+[405](../notes/405-height-mint.md) 先按两份实坐标分别选素数，整个区间共用表。两点张量在尺度 1 的局部损失之差等价于带符号素数倒数和，单看局部降秩次数不够。下一步检验同一矩阵上尺度变化是否保留方向。
