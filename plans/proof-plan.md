@@ -203,6 +203,11 @@ flowchart TD
     HWICK --> HWICKG["待证 · 401 高侧<br/>同一批正整数的对数下界"]
     HWICKG --> J
     HWICK --> HWAVE["402 · 双拉回与混合均方<br/>Main 和 Zhou 等，纸面"]
+    HWAVE --> HPHASOR["403 · 混合均方控制所有相位<br/>每个和数用自身的奇异级数，纸面"]
+    HWICK --> HROTATE["403 · 不用均方的逐点旋转<br/>每条轨道取回常数项差，纸面"]
+    HPHASOR --> HPHASORG["待证 · 403 第 3 节<br/>例外集内也有一条负偏差占比小于 1/r 的圆周"]
+    HROTATE --> HPHASORG
+    HPHASORG --> J
     HWGG --> J
     HRSG --> J
     WPF --> WPG
@@ -403,7 +408,7 @@ flowchart TD
     RPJ -.-> X35["㉟ 从配对换权推出投影能量不变<br/>接近平方根的粗分母给出反例"]
     classDef gap fill:#fff1cc,stroke:#b07410,color:#442b00
     classDef ruled fill:#fff3f2,stroke:#b42318,color:#861d16,stroke-dasharray:5 4
-    class D,E,F,S,V,P,LD,OE,ED,SC,RC,MB,SPL,PDG,DLB,JG,SQ,SG,DYB,HB,SPM,AXG,AHD,ASD,JETG,COLG,WFG,WSG,WMG,WPG,WPF,WPC,WMG2,HRG,HJG,HMG,HRSG,HSMG,HWGG,HBNDG,HFIVG,HDYDG,HLABG,HCAYG,HTOTG,HBRDG,HLOOPG,HPADG,HCUTG,HTWOG,HDUOG,HTINTG,HROTORG,HCHORDG,HMESHG,HSHELLG,HASH389G,HQUILLG,HLARCHG,HREEDG,HWICKG gap
+    class D,E,F,S,V,P,LD,OE,ED,SC,RC,MB,SPL,PDG,DLB,JG,SQ,SG,DYB,HB,SPM,AXG,AHD,ASD,JETG,COLG,WFG,WSG,WMG,WPG,WPF,WPC,WMG2,HRG,HJG,HMG,HRSG,HSMG,HWGG,HBNDG,HFIVG,HDYDG,HLABG,HCAYG,HTOTG,HBRDG,HLOOPG,HPADG,HCUTG,HTWOG,HDUOG,HTINTG,HROTORG,HCHORDG,HMESHG,HSHELLG,HASH389G,HQUILLG,HLARCHG,HREEDG,HWICKG,HPHASORG gap
     ROD -.-> X36["㊱ 非负且只留奇数层<br/>共用短除数系数有固定单端代价"]
     ROD -.-> X37["㊲ 单位均值的非负双短除数表<br/>独立直积上负部有固定下界"]
     DLP -.-> X38["㊳ 放宽至典型大素数模同余<br/>共用少量额外偏移仍会丢失方向"]
@@ -495,7 +500,7 @@ flowchart TD
     HLARCH -.-> X123["123 · 低次数的符号平均仍留下平方余因子"]
     HREED -.-> X124["124 · 相位阶低时非二次剩余类保留一个高次幂"]
     HWICK -.-> X125["125 · 点数不足时某个偶余类上的均值绝对值无界"]
-    linkStyle 356,357,358,359,360,361,362,363,364,365,366,367,368,369,370,371,372,373,374,375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,399,400,401,402,403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,428,429,430,431,432,433,434,435,436,437,438,439,440,441,442,443,444,445,446,447,448,449,450,451,452,453,454,455,456,457,458,459,460,461,462,463,464,465,466,467,468,469,470,471,472,473,474,475,476,477,478,479,480 stroke:#b42318,stroke-width:2px,stroke-dasharray:5 4
+    linkStyle 361,362,363,364,365,366,367,368,369,370,371,372,373,374,375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,399,400,401,402,403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,428,429,430,431,432,433,434,435,436,437,438,439,440,441,442,443,444,445,446,447,448,449,450,451,452,453,454,455,456,457,458,459,460,461,462,463,464,465,466,467,468,469,470,471,472,473,474,475,476,477,478,479,480,481,482,483,484,485 stroke:#b42318,stroke-width:2px,stroke-dasharray:5 4
 ```
 
 ### 图中排除的推断
@@ -808,6 +813,8 @@ flowchart TD
 [401](../notes/401-height-wick.md) 共用相位、全区间固定点和权，双向逼近至少需要约 t/(2 log t) 个点。用真实配对的余类均值提取低次矩。
 
 [402](../notes/402-height-wave.md) 借助 Zhou 等的单系数均方和 Dirichlet GRH，将 19/8 指数转到两端不同的互素小系数，保留完整奇异级数。
+
+[403](../notes/403-height-phasor.md) 所有乘法相位共用一个例外集，个数上界的指数可取任意大于 3/8 的常数。若有无界违反列，每条旋转轨道都必须有负偏差。
 
 ## 重大路线变更
 
@@ -1584,3 +1591,7 @@ flowchart TD
 ### 2026-12-16 · 第 402 轮 · 两个不同的系数共用一次主弧分解
 
 [402](../notes/402-height-wave.md) 按各端系数选择指数衰减，再对混合卷积共用一组弧。余类平均可以改作各和数的参照。下一步合并相位并找出可能同一例外上的损失。
+
+### 2026-12-16 · 第 403 轮 · 同一个例外必须影响多少相位
+
+[403](../notes/403-height-phasor.md) 把余类密度参照换成每个和数的局部乘积，在两份高斯整数上相减。异常若存在，必在所有旋转圆周出现。下一步检验单端信息和非常数系数对某个固定中心的约束。
