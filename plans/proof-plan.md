@@ -195,6 +195,9 @@ flowchart TD
     HFORGE --> HDAWN["388 · 谱值取整和剩余度平均<br/>多项式高度下去小素数，纸面"]
     HDAWN --> HDAWNG["待证 · 388 式 (3) 大素数部分<br/>正比例模数各有一个达标扰动"]
     HDAWNG --> J
+    HDAWN --> HASH389["389 · 大素数部分平方自由<br/>判别式、频率分离与理想计数，纸面"]
+    HASH389 --> HASH389G["待证 · 389 第 5 节<br/>不同公共根素数的乘积达标"]
+    HASH389G --> J
     HWGG --> J
     HRSG --> J
     WPF --> WPG
@@ -411,7 +414,7 @@ flowchart TD
     RPJ -.-> X35["㉟ 从配对换权推出投影能量不变<br/>接近平方根的粗分母给出反例"]
     classDef gap fill:#fff1cc,stroke:#b07410,color:#442b00
     classDef ruled fill:#fff3f2,stroke:#b42318,color:#861d16,stroke-dasharray:5 4
-    class D,E,F,S,V,P,LD,OE,ED,SC,RC,MB,SPL,PDG,DLB,JG,SQ,SG,DYB,HB,SPM,AXG,AHD,ASD,JETG,COLG,WFG,WSG,WMG,WPG,WPF,WPC,WMG2,HRG,HJG,HMG,HRSG,HSMG,HWGG,HBNDG,HFIVG,HDYDG,HLABG,HCAYG,HFLXG,HAXG,HFRG,HTOTG,HCIRG,HBRDG,HLOOPG,HPADG,HCUTG,HTWOG,HSHIFTG,HCLEANG,HDUOG,HTINTG,HDIALG,HCARRYG,HCOSETG,HROTORG,HTRACEG,HCROWNG,HCHORDG,HBOWLG,HTIDEG,HMESHG,HFLINTG,HVEILG,HSHELLG,HFORGEG,HDAWNG gap
+    class D,E,F,S,V,P,LD,OE,ED,SC,RC,MB,SPL,PDG,DLB,JG,SQ,SG,DYB,HB,SPM,AXG,AHD,ASD,JETG,COLG,WFG,WSG,WMG,WPG,WPF,WPC,WMG2,HRG,HJG,HMG,HRSG,HSMG,HWGG,HBNDG,HFIVG,HDYDG,HLABG,HCAYG,HFLXG,HAXG,HFRG,HTOTG,HCIRG,HBRDG,HLOOPG,HPADG,HCUTG,HTWOG,HSHIFTG,HCLEANG,HDUOG,HTINTG,HDIALG,HCARRYG,HCOSETG,HROTORG,HTRACEG,HCROWNG,HCHORDG,HBOWLG,HTIDEG,HMESHG,HFLINTG,HVEILG,HSHELLG,HFORGEG,HDAWNG,HASH389G gap
     ROD -.-> X36["㊱ 非负且只留奇数层<br/>共用短除数系数有固定单端代价"]
     ROD -.-> X37["㊲ 单位均值的非负双短除数表<br/>独立直积上负部有固定下界"]
     DLP -.-> X38["㊳ 放宽至典型大素数模同余<br/>共用少量额外偏移仍会丢失方向"]
@@ -494,7 +497,7 @@ flowchart TD
     HMESH -.-> X114["114 · 仅靠小素数对多数扰动达标<br/>382 · 首次质量不足且高次罕见"]
     HVEIL -.-> X115["115 · 全覆盖足以强迫全部质量<br/>385 · 计数仍差维数对数项"]
     HDAWN -.-> X116["116 · 靠固定次幂内素数在多数样本达标<br/>388 · 首次质量过小，高次罕见"]
-    linkStyle 364,365,366,367,368,369,370,371,372,373,374,375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,399,400,401,402,403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,428,429,430,431,432,433,434,435,436,437,438,439,440,441,442,443,444,445,446,447,448,449,450,451,452,453,454,455,456,457,458,459,460,461,462,463,464,465,466,467,468,469,470,471,472,473,474,475,476,477,478,479 stroke:#b42318,stroke-width:2px,stroke-dasharray:5 4
+    linkStyle 367,368,369,370,371,372,373,374,375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,399,400,401,402,403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,428,429,430,431,432,433,434,435,436,437,438,439,440,441,442,443,444,445,446,447,448,449,450,451,452,453,454,455,456,457,458,459,460,461,462,463,464,465,466,467,468,469,470,471,472,473,474,475,476,477,478,479,480,481,482 stroke:#b42318,stroke-width:2px,stroke-dasharray:5 4
 ```
 
 ### 图中排除的推断
@@ -761,6 +764,8 @@ flowchart TD
 [387](../notes/387-height-forge.md) 把非实特征按互逆成对，每对保留一次。通过整数路径矩阵去掉群阶的素因子，在无重根的剩余代数中逐项核算。
 
 [388](../notes/388-height-dawn.md) 先对谱值取指数再取整，按候选素模平均剩余度。对多数模数和扰动，可在多项式高度下去掉任意固定次幂以内的小素数。
+
+[389](../notes/389-height-ash.md) 对每个候选素模，多数扰动的大素数部分平方自由，每个命中都来自唯一的一次因子。所需下界可改用一批不同的公共根素数。
 
 ## 重大路线变更
 
@@ -1481,3 +1486,7 @@ flowchart TD
 ### 2026-12-16 · 第 388 轮 · 多项式高度下移去任意固定次幂以内的素数
 
 [388](../notes/388-height-dawn.md) 指数化避免二次误差，保留小矩阵及双向判别。先按路径特征多项式的剩余度求和，再对模数平均。下一步检查在较大素数上能否保留指定整除并减少扰动自由度。
+
+### 2026-12-16 · 第 389 轮 · 大素数部分几乎总是平方自由的
+
+[389](../notes/389-height-ash.md) 判别式控制不同根同时命中，按单位根阶数分域，分别用频率分离和主理想计数控制同根高次整除。只需足够多不同的公共根素数。下一步查怎样把逐素数条件合并到同一扰动。
