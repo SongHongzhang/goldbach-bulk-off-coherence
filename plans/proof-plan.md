@@ -178,6 +178,11 @@ flowchart TD
     HTIDE --> HMESH["382 · 实圆分域的小扰动<br/>模投影与大素数部分，纸面"]
     HMESH --> HMESHG["待证 · 382 第 4 节的大素数质量<br/>逐大偶数至少一种扰动达标"]
     HMESHG --> J
+    HMESH --> HLOOM["383 · 迹配对与奇理想<br/>联合投影与条件误差，纸面"]
+    HLOOM --> HFLINT["384 · 实子域一次式<br/>单侧对数与小素数，纸面"]
+    HCHORD --> HFLINT
+    HFLINT --> HFLINTG["待证 · 384 式 (1) 整除下界<br/>一次式的质量达到 m log T"]
+    HFLINTG --> J
     HWGG --> J
     HRSG --> J
     WPF --> WPG
@@ -394,7 +399,7 @@ flowchart TD
     RPJ -.-> X35["㉟ 从配对换权推出投影能量不变<br/>接近平方根的粗分母给出反例"]
     classDef gap fill:#fff1cc,stroke:#b07410,color:#442b00
     classDef ruled fill:#fff3f2,stroke:#b42318,color:#861d16,stroke-dasharray:5 4
-    class D,E,F,S,V,P,LD,OE,ED,SC,RC,MB,SPL,PDG,DLB,JG,SQ,SG,DYB,HB,SPM,AXG,AHD,ASD,JETG,COLG,WFG,WSG,WMG,WPG,WPF,WPC,WMG2,HRG,HJG,HMG,HRSG,HSMG,HWGG,HBNDG,HFIVG,HDYDG,HLABG,HCAYG,HFLXG,HAXG,HFRG,HTOTG,HCIRG,HBRDG,HLOOPG,HPADG,HCUTG,HTWOG,HSHIFTG,HCLEANG,HDUOG,HTINTG,HDIALG,HCARRYG,HCOSETG,HROTORG,HTRACEG,HCROWNG,HCHORDG,HBOWLG,HTIDEG,HMESHG gap
+    class D,E,F,S,V,P,LD,OE,ED,SC,RC,MB,SPL,PDG,DLB,JG,SQ,SG,DYB,HB,SPM,AXG,AHD,ASD,JETG,COLG,WFG,WSG,WMG,WPG,WPF,WPC,WMG2,HRG,HJG,HMG,HRSG,HSMG,HWGG,HBNDG,HFIVG,HDYDG,HLABG,HCAYG,HFLXG,HAXG,HFRG,HTOTG,HCIRG,HBRDG,HLOOPG,HPADG,HCUTG,HTWOG,HSHIFTG,HCLEANG,HDUOG,HTINTG,HDIALG,HCARRYG,HCOSETG,HROTORG,HTRACEG,HCROWNG,HCHORDG,HBOWLG,HTIDEG,HMESHG,HFLINTG gap
     ROD -.-> X36["㊱ 非负且只留奇数层<br/>共用短除数系数有固定单端代价"]
     ROD -.-> X37["㊲ 单位均值的非负双短除数表<br/>独立直积上负部有固定下界"]
     DLP -.-> X38["㊳ 放宽至典型大素数模同余<br/>共用少量额外偏移仍会丢失方向"]
@@ -475,7 +480,7 @@ flowchart TD
     HTRACE -.-> X112["112 · 去掉预筛后单个共轭仍逼近<br/>377 · 中心的共同素因子项"]
     HTIDE -.-> X113["113 · 两个延拓仍能任取根<br/>381 · 共同素因子产生双向偏差"]
     HMESH -.-> X114["114 · 仅靠小素数对多数扰动达标<br/>382 · 首次质量不足且高次罕见"]
-    linkStyle 347,348,349,350,351,352,353,354,355,356,357,358,359,360,361,362,363,364,365,366,367,368,369,370,371,372,373,374,375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,399,400,401,402,403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,428,429,430,431,432,433,434,435,436,437,438,439,440,441,442,443,444,445,446,447,448,449,450,451,452,453,454,455,456,457,458,459,460 stroke:#b42318,stroke-width:2px,stroke-dasharray:5 4
+    linkStyle 352,353,354,355,356,357,358,359,360,361,362,363,364,365,366,367,368,369,370,371,372,373,374,375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,399,400,401,402,403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,428,429,430,431,432,433,434,435,436,437,438,439,440,441,442,443,444,445,446,447,448,449,450,451,452,453,454,455,456,457,458,459,460,461,462,463,464,465 stroke:#b42318,stroke-width:2px,stroke-dasharray:5 4
 ```
 
 ### 图中排除的推断
@@ -728,6 +733,8 @@ flowchart TD
 ## 核验范围
 
 [移位恒等式](../lean/Shift.lean) 与 [截平估计](../lean/Clip.lean) 有 Lean 依据。各笔记末尾说明另有哪些有限步骤已核验。文中的筛估计、均方、换窗、零点表示和渐近比较均按各篇标出的假设作为纸面论证。借用外部定理的部分仍需逐项核对依赖与形式化。数值样本和替代权模型只检验推理，不能作为反驳。最终须对完整声明、允许的依赖和公理做严格 Lean 核验，再以官方裁决确认结果。
+
+[384](../notes/384-height-flint.md) 实子域的一次式给出单侧判据。用联合投影和频率间距控制非分裂处，指定部分整除后仍可移去小素数。
 
 ## 重大路线变更
 
@@ -1428,3 +1435,7 @@ flowchart TD
 ### 2026-12-16 · 第 382 轮 · 不改变判向精度，移去一整段素数
 
 [382](../notes/382-height-mesh.md) 利用模投影给出实端非零频率的下界。对大多数小扰动，小素数贡献不足。保留特殊扰动和超大素数路线，下一步检验能否同时控制多个素理想。
+
+### 2026-12-16 · 第 384 轮 · 一次式足够，如何计入未分裂的素数
+
+[384](../notes/384-height-flint.md) [383](../notes/383-height-loom.md) 的迹配对与频率间距控制任意奇理想。只需单侧对数上界，因而可去掉二次项和扩域。对同一尺度，所需对数质量不到原先的八分之一。未得到足量整除，下一步比较联合投影的覆盖范围与门槛。
