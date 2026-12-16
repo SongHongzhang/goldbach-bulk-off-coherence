@@ -169,6 +169,9 @@ flowchart TD
     HCROWN --> HCHORD["379 · 同一本原根的一次因子<br/>每个根均可，或降低尺度，纸面"]
     HCHORD --> HCHORDG["待证 · 379 式 (4) 非负<br/>逐大偶数按尺度取足够的根"]
     HCHORDG --> J
+    HCHORD --> HBOWL["380 · 二次式与根的全部延拓<br/>单份范数和二幂，纸面"]
+    HBOWL --> HBOWLG["待证 · 380 式 (2) 整除质量<br/>逐大偶数有一组参数达标"]
+    HBOWLG --> J
     HWGG --> J
     HRSG --> J
     WPF --> WPG
@@ -385,7 +388,7 @@ flowchart TD
     RPJ -.-> X35["㉟ 从配对换权推出投影能量不变<br/>接近平方根的粗分母给出反例"]
     classDef gap fill:#fff1cc,stroke:#b07410,color:#442b00
     classDef ruled fill:#fff3f2,stroke:#b42318,color:#861d16,stroke-dasharray:5 4
-    class D,E,F,S,V,P,LD,OE,ED,SC,RC,MB,SPL,PDG,DLB,JG,SQ,SG,DYB,HB,SPM,AXG,AHD,ASD,JETG,COLG,WFG,WSG,WMG,WPG,WPF,WPC,WMG2,HRG,HJG,HMG,HRSG,HSMG,HWGG,HBNDG,HFIVG,HDYDG,HLABG,HCAYG,HFLXG,HAXG,HFRG,HTOTG,HCIRG,HBRDG,HLOOPG,HPADG,HCUTG,HTWOG,HSHIFTG,HCLEANG,HDUOG,HTINTG,HDIALG,HCARRYG,HCOSETG,HROTORG,HTRACEG,HCROWNG,HCHORDG gap
+    class D,E,F,S,V,P,LD,OE,ED,SC,RC,MB,SPL,PDG,DLB,JG,SQ,SG,DYB,HB,SPM,AXG,AHD,ASD,JETG,COLG,WFG,WSG,WMG,WPG,WPF,WPC,WMG2,HRG,HJG,HMG,HRSG,HSMG,HWGG,HBNDG,HFIVG,HDYDG,HLABG,HCAYG,HFLXG,HAXG,HFRG,HTOTG,HCIRG,HBRDG,HLOOPG,HPADG,HCUTG,HTWOG,HSHIFTG,HCLEANG,HDUOG,HTINTG,HDIALG,HCARRYG,HCOSETG,HROTORG,HTRACEG,HCROWNG,HCHORDG,HBOWLG gap
     ROD -.-> X36["㊱ 非负且只留奇数层<br/>共用短除数系数有固定单端代价"]
     ROD -.-> X37["㊲ 单位均值的非负双短除数表<br/>独立直积上负部有固定下界"]
     DLP -.-> X38["㊳ 放宽至典型大素数模同余<br/>共用少量额外偏移仍会丢失方向"]
@@ -464,7 +467,7 @@ flowchart TD
     HSPAN -.-> X110["110 · 靠中间不作答降低总维数量级<br/>374 · 低重量张成空间限制相等次数"]
     HCOSET -.-> X111["111 · 仅凭组质量再降逐格读取数<br/>375 · 同回答的两种非负质量表"]
     HTRACE -.-> X112["112 · 去掉预筛后单个共轭仍逼近<br/>377 · 中心的共同素因子项"]
-    linkStyle 338,339,340,341,342,343,344,345,346,347,348,349,350,351,352,353,354,355,356,357,358,359,360,361,362,363,364,365,366,367,368,369,370,371,372,373,374,375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,399,400,401,402,403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,428,429,430,431,432,433,434,435,436,437,438,439,440,441,442,443,444,445,446,447,448,449 stroke:#b42318,stroke-width:2px,stroke-dasharray:5 4
+    linkStyle 341,342,343,344,345,346,347,348,349,350,351,352,353,354,355,356,357,358,359,360,361,362,363,364,365,366,367,368,369,370,371,372,373,374,375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,399,400,401,402,403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,428,429,430,431,432,433,434,435,436,437,438,439,440,441,442,443,444,445,446,447,448,449,450,451,452 stroke:#b42318,stroke-width:2px,stroke-dasharray:5 4
 ```
 
 ### 图中排除的推断
@@ -591,6 +594,8 @@ flowchart TD
 112. [377](../notes/377-height-trace.md) 在固定奇素数的倍数上，平方组在中心多出两端同含该素数的项。正下密度的偶数上实部误差以正概率超过固定常数。只排除无预筛单个随机共轭的多数逼近。
 
 ### 怎样合并到原命题
+
+[380](../notes/380-height-bowl.md) 只比较一份绝对范数与一个已知二幂。按素理想累计部分已核实的整除阶即可给出下界。
 
 [379](../notes/379-height-chord.md) 两份幂和各取一个对应的一次因子就够了。两组素理想不交，比较绝对范数仍需算术方向。
 
@@ -1397,3 +1402,7 @@ flowchart TD
 ### 2026-12-16 · 第 379 轮 · 每个本原根的一次因子都保留方向
 
 [379](../notes/379-height-chord.md) 直接计算模平方，近 1 的根由二阶矩处理。可大幅缩小偏移分母，放大两个范数的对数间隔。下一步检查单侧素理想质量。
+
+### 2026-12-16 · 第 380 轮 · 一份绝对范数与一个已知二幂
+
+[380](../notes/380-height-bowl.md) 二次式在全实轴远离零，先固定低阶根的嵌入后合并高阶根。保留完全分裂条件，缺式 (2) 的整除质量。下一步检验最小扩域时的偏差。
