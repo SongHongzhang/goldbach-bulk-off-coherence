@@ -213,6 +213,9 @@ flowchart TD
     HCEDAR --> HCAIRN["398 · 共用与中心互素的条件<br/>临界首项 t/log t，纸面"]
     HCAIRN --> HCAIRNG["待证 · 398 高侧<br/>有向整除下界"]
     HCAIRNG --> J
+    HCAIRN --> HLARCH["399 · 共用乘法符号<br/>平均判据临界次数再降，纸面"]
+    HLARCH --> HLARCHG["待证 · 399 高侧<br/>行列式正实根的平均下界"]
+    HLARCHG --> J
     HWGG --> J
     HRSG --> J
     WPF --> WPG
@@ -413,7 +416,7 @@ flowchart TD
     RPJ -.-> X35["㉟ 从配对换权推出投影能量不变<br/>接近平方根的粗分母给出反例"]
     classDef gap fill:#fff1cc,stroke:#b07410,color:#442b00
     classDef ruled fill:#fff3f2,stroke:#b42318,color:#861d16,stroke-dasharray:5 4
-    class D,E,F,S,V,P,LD,OE,ED,SC,RC,MB,SPL,PDG,DLB,JG,SQ,SG,DYB,HB,SPM,AXG,AHD,ASD,JETG,COLG,WFG,WSG,WMG,WPG,WPF,WPC,WMG2,HRG,HJG,HMG,HRSG,HSMG,HWGG,HBNDG,HFIVG,HDYDG,HLABG,HCAYG,HFLXG,HAXG,HFRG,HTOTG,HCIRG,HBRDG,HLOOPG,HPADG,HCUTG,HTWOG,HSHIFTG,HCLEANG,HDUOG,HTINTG,HDIALG,HCARRYG,HCOSETG,HROTORG,HTRACEG,HCROWNG,HCHORDG,HBOWLG,HTIDEG,HMESHG,HFLINTG,HVEILG,HSHELLG,HFORGEG,HDAWNG,HASH389G,HQUILLG,HBRIARG,HCEDARG,HCAIRNG gap
+    class D,E,F,S,V,P,LD,OE,ED,SC,RC,MB,SPL,PDG,DLB,JG,SQ,SG,DYB,HB,SPM,AXG,AHD,ASD,JETG,COLG,WFG,WSG,WMG,WPG,WPF,WPC,WMG2,HRG,HJG,HMG,HRSG,HSMG,HWGG,HBNDG,HFIVG,HDYDG,HLABG,HCAYG,HFLXG,HAXG,HFRG,HTOTG,HCIRG,HBRDG,HLOOPG,HPADG,HCUTG,HTWOG,HSHIFTG,HCLEANG,HDUOG,HTINTG,HDIALG,HCARRYG,HCOSETG,HROTORG,HTRACEG,HCROWNG,HCHORDG,HBOWLG,HTIDEG,HMESHG,HFLINTG,HVEILG,HSHELLG,HFORGEG,HDAWNG,HASH389G,HQUILLG,HBRIARG,HCEDARG,HCAIRNG,HLARCHG gap
     ROD -.-> X36["㊱ 非负且只留奇数层<br/>共用短除数系数有固定单端代价"]
     ROD -.-> X37["㊲ 单位均值的非负双短除数表<br/>独立直积上负部有固定下界"]
     DLP -.-> X38["㊳ 放宽至典型大素数模同余<br/>共用少量额外偏移仍会丢失方向"]
@@ -444,7 +447,7 @@ flowchart TD
     AUN -.-> X63["63 · 只剩二进损失即可直接用总高度<br/>282 · 仍有固定对数余量"]
     AHF -.-> X64["64 · 预筛与同模足以确定方向<br/>286 · 反射一个因子后符号可反转"]
     STAIR -.-> X65["65 · 分层后用总高度直接给下界<br/>289 · 即使奇处整可逆也仅得次线性界"]
-    class X1,X2,X3,X4,X5,X6,X7,X8,X9,X10,X11,X12,X13,X14,X15,X16,X17,X18,X19,X20,X21,X22,X23,X24,X25,X26,X27,X28,X29,X30,X31,X32,X33,X34,X35,X36,X37,X38,X39,X40,X41,X42,X43,X44,X45,X46,X47,X48,X49,X50,X51,X52,X53,X54,X55,X56,X57,X58,X59,X60,X61,X62,X63,X64,X65,X66,X67,X68,X69,X70,X71,X72,X73,X74,X75,X76,X77,X78,X79,X80,X81,X82,X83,X84,X85,X86,X87,X88,X89,X90,X91,X92,X93,X94,X95,X96,X97,X98,X99,X100,X101,X102,X103,X104,X105,X106,X107,X108,X109,X110,X111,X112,X113,X114,X115,X116,X117,X118,X119,X120,X121,X122 ruled
+    class X1,X2,X3,X4,X5,X6,X7,X8,X9,X10,X11,X12,X13,X14,X15,X16,X17,X18,X19,X20,X21,X22,X23,X24,X25,X26,X27,X28,X29,X30,X31,X32,X33,X34,X35,X36,X37,X38,X39,X40,X41,X42,X43,X44,X45,X46,X47,X48,X49,X50,X51,X52,X53,X54,X55,X56,X57,X58,X59,X60,X61,X62,X63,X64,X65,X66,X67,X68,X69,X70,X71,X72,X73,X74,X75,X76,X77,X78,X79,X80,X81,X82,X83,X84,X85,X86,X87,X88,X89,X90,X91,X92,X93,X94,X95,X96,X97,X98,X99,X100,X101,X102,X103,X104,X105,X106,X107,X108,X109,X110,X111,X112,X113,X114,X115,X116,X117,X118,X119,X120,X121,X122,X123 ruled
     DUAL -.-> X66["66 · 公共左核为零就能控制缺秩<br/>291 · 各参数处仍可缺一半秩"]
     LFT -.-> X67["67 · 用中间放置检测非零带宽<br/>295 · 带宽 1 与全宽同值"]
     PRT -.-> X68["68 · 逐组估计有限极点<br/>297 · 任一非空真组都满值"]
@@ -502,7 +505,8 @@ flowchart TD
     HBRIAR -.-> X120["120 · 次数低于分界，首次折回在公倍数上占优"]
     HCEDAR -.-> X121["121 · 提高预筛固定幂仍有众多公因子首次折回"]
     HCAIRN -.-> X122["122 · 两端互素仍有无重复积分配造成的低侧失败"]
-    linkStyle 366,367,368,369,370,371,372,373,374,375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,399,400,401,402,403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,428,429,430,431,432,433,434,435,436,437,438,439,440,441,442,443,444,445,446,447,448,449,450,451,452,453,454,455,456,457,458,459,460,461,462,463,464,465,466,467,468,469,470,471,472,473,474,475,476,477,478,479,480,481,482,483,484,485,486,487 stroke:#b42318,stroke-width:2px,stroke-dasharray:5 4
+    HLARCH -.-> X123["123 · 低次数的符号平均仍留下平方余因子"]
+    linkStyle 369,370,371,372,373,374,375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,399,400,401,402,403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,428,429,430,431,432,433,434,435,436,437,438,439,440,441,442,443,444,445,446,447,448,449,450,451,452,453,454,455,456,457,458,459,460,461,462,463,464,465,466,467,468,469,470,471,472,473,474,475,476,477,478,479,480,481,482,483,484,485,486,487,488,489,490,491 stroke:#b42318,stroke-width:2px,stroke-dasharray:5 4
 ```
 
 ### 图中排除的推断
@@ -645,6 +649,8 @@ flowchart TD
 121. [397](../notes/397-height-cedar.md) 397 的预筛线为 t 的固定实数次幂，指数至少 1。即使最小未筛素数幂已很小，无重复积的总贡献仍使低侧判据失败。未涵盖依赖和数的预筛。
 
 122. [398](../notes/398-height-cairn.md) 398 的和数相关预筛只排除了中心公因子。删去模数中的一段素因子后，互素余因子的所有分配仍能同时产生负的首次折回。结论限于指定的正次数权和次数窗口。
+
+123. [399](../notes/399-height-larch.md) 399 低侧的平方标签产生净负偏差，足以否定逐偶数的平均判据。没有证明多数样本都失败，也不排除改变符号的分布。
 
 ### 怎样合并到原命题
 
@@ -801,6 +807,8 @@ flowchart TD
 [397](../notes/397-height-cedar.md) 预筛到 t 的任意固定正整数次幂，临界首项为 2t/log t。删去例外导子的一个素因子，低侧也无需 GRH。
 
 [398](../notes/398-height-cairn.md) 中心与全部移位共用依赖 n 的互素条件，临界首项降为 t/log t。两端分配的重数决定次项。
+
+[399](../notes/399-height-larch.md) 在同一组乘法符号上平均行列式的正实根。预筛至 t 的 a 次幂时，临界首项为 2t/((a+1)log t)。
 
 ## 重大路线变更
 
@@ -1561,3 +1569,7 @@ flowchart TD
 ### 2026-12-16 · 第 398 轮 · 同一端点权消去中心公因子，临界次数减半
 
 [398](../notes/398-height-cairn.md) 在中心按端点与 n 的最大公因数筛去公共因子，真实素数对至多损失两项。移位的低阶指数矩足够控制全根判据。下一步加入共用的乘法符号，检验临界次数能否再降。
+
+### 2026-12-16 · 第 399 轮 · 共用乘法符号的平均判据与平方余因子
+
+[399](../notes/399-height-larch.md) 用同一组符号的偶次矩控制取整后的高次迹，低侧留下的平方贡献给出匹配的首项。下一步查更高阶根的有向平均。
