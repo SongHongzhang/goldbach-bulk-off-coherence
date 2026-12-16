@@ -5,8 +5,10 @@
 在 [516](516-height-puffbird.md) 中，其他和数只比较第一列。现在要求它们也通过 [515](515-height-manakin.md) 的短除数行测试。设 $`H=\log n,\ h=1+\log H`$，取
 
 ```math
- z=\exp(h\log h),\qquad Q_*=\sqrt n\exp(-h^2).
+ z=\exp(h(\log h)^{1/4}),\qquad Q_*=\sqrt n\exp(-h^2).
 ```
+
+**2026-12-17 勘误。** 原取 $`\log z=h\log h`$ 时，第 2 节的 $`\log E\sim h^2\sqrt{\log h}`$ 会超过允许值。用上面的较小截点后，$`\log E\le h^2/(\log h)^{1/4}=o(h^2)`$，而 $`\log\log z=O(\log h)`$ 仍保证阶乘余项的节省。以下短行范围不变。
 
 左端小筛改为筛至 $`z`$，仍超过任意固定对数幂。则 516 的两套改权可以同时满足以下条件。
 
