@@ -35,7 +35,7 @@ def check(path):
         assert (path.parent / link.split("#")[0]).is_file(), link
     body = {"text": md, "mode": "gfm", "context": REPO}
     html = subprocess.run(["gh", "api", "markdown", "--input", "-"],
-                          input=json.dumps(body).encode(), stdout=subprocess.PIPE,
+                          input=json.dumps(body, ensure_ascii=False).encode("utf-8"), stdout=subprocess.PIPE,
                           check=True).stdout.decode()
     raw = RENDERED.findall(html)
     actual = [clean(unescape(unescape(x.strip().strip("$")))) for x in raw]
