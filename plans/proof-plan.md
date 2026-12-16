@@ -186,6 +186,9 @@ flowchart TD
     HFLINT --> HVEIL["385 · 强迫任意余类<br/>整基取整与计数，纸面"]
     HVEIL --> HVEILG["待证 · 385 第 4 节<br/>商的范数达到剩余门槛"]
     HVEILG --> J
+    HTRACE --> HSHELL["386 · 降权与小素模分组<br/>整数循环行列式，纸面"]
+    HSHELL --> HSHELLG["待证 · 386 式 (4)<br/>足够多素模的行列式达到门槛"]
+    HSHELLG --> J
     HWGG --> J
     HRSG --> J
     WPF --> WPG
@@ -402,7 +405,7 @@ flowchart TD
     RPJ -.-> X35["㉟ 从配对换权推出投影能量不变<br/>接近平方根的粗分母给出反例"]
     classDef gap fill:#fff1cc,stroke:#b07410,color:#442b00
     classDef ruled fill:#fff3f2,stroke:#b42318,color:#861d16,stroke-dasharray:5 4
-    class D,E,F,S,V,P,LD,OE,ED,SC,RC,MB,SPL,PDG,DLB,JG,SQ,SG,DYB,HB,SPM,AXG,AHD,ASD,JETG,COLG,WFG,WSG,WMG,WPG,WPF,WPC,WMG2,HRG,HJG,HMG,HRSG,HSMG,HWGG,HBNDG,HFIVG,HDYDG,HLABG,HCAYG,HFLXG,HAXG,HFRG,HTOTG,HCIRG,HBRDG,HLOOPG,HPADG,HCUTG,HTWOG,HSHIFTG,HCLEANG,HDUOG,HTINTG,HDIALG,HCARRYG,HCOSETG,HROTORG,HTRACEG,HCROWNG,HCHORDG,HBOWLG,HTIDEG,HMESHG,HFLINTG,HVEILG gap
+    class D,E,F,S,V,P,LD,OE,ED,SC,RC,MB,SPL,PDG,DLB,JG,SQ,SG,DYB,HB,SPM,AXG,AHD,ASD,JETG,COLG,WFG,WSG,WMG,WPG,WPF,WPC,WMG2,HRG,HJG,HMG,HRSG,HSMG,HWGG,HBNDG,HFIVG,HDYDG,HLABG,HCAYG,HFLXG,HAXG,HFRG,HTOTG,HCIRG,HBRDG,HLOOPG,HPADG,HCUTG,HTWOG,HSHIFTG,HCLEANG,HDUOG,HTINTG,HDIALG,HCARRYG,HCOSETG,HROTORG,HTRACEG,HCROWNG,HCHORDG,HBOWLG,HTIDEG,HMESHG,HFLINTG,HVEILG,HSHELLG gap
     ROD -.-> X36["㊱ 非负且只留奇数层<br/>共用短除数系数有固定单端代价"]
     ROD -.-> X37["㊲ 单位均值的非负双短除数表<br/>独立直积上负部有固定下界"]
     DLP -.-> X38["㊳ 放宽至典型大素数模同余<br/>共用少量额外偏移仍会丢失方向"]
@@ -484,7 +487,7 @@ flowchart TD
     HTIDE -.-> X113["113 · 两个延拓仍能任取根<br/>381 · 共同素因子产生双向偏差"]
     HMESH -.-> X114["114 · 仅靠小素数对多数扰动达标<br/>382 · 首次质量不足且高次罕见"]
     HVEIL -.-> X115["115 · 全覆盖足以强迫全部质量<br/>385 · 计数仍差维数对数项"]
-    linkStyle 355,356,357,358,359,360,361,362,363,364,365,366,367,368,369,370,371,372,373,374,375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,399,400,401,402,403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,428,429,430,431,432,433,434,435,436,437,438,439,440,441,442,443,444,445,446,447,448,449,450,451,452,453,454,455,456,457,458,459,460,461,462,463,464,465,466,467,468,469 stroke:#b42318,stroke-width:2px,stroke-dasharray:5 4
+    linkStyle 358,359,360,361,362,363,364,365,366,367,368,369,370,371,372,373,374,375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,399,400,401,402,403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,428,429,430,431,432,433,434,435,436,437,438,439,440,441,442,443,444,445,446,447,448,449,450,451,452,453,454,455,456,457,458,459,460,461,462,463,464,465,466,467,468,469,470,471,472 stroke:#b42318,stroke-width:2px,stroke-dasharray:5 4
 ```
 
 ### 图中排除的推断
@@ -743,6 +746,8 @@ flowchart TD
 [384](../notes/384-height-flint.md) 实子域的一次式给出单侧判据。用联合投影和频率间距控制非分裂处，指定部分整除后仍可移去小素数。
 
 [385](../notes/385-height-veil.md) 在迹和均方误差限制下，覆盖所有余类所能保证的最优对数质量确定到维数的常数倍。真实输入只需一个余类。
+
+[386](../notes/386-height-shell.md) 全部余因子按负指数幂降权。利用固定余量时，整数循环矩阵的阶数只需双对数级。
 
 ## 重大路线变更
 
@@ -1451,3 +1456,7 @@ flowchart TD
 ### 2026-12-16 · 第 385 轮 · 任意指定余类能保证多少整除
 
 [385](../notes/385-height-veil.md) 用整基的无偏取整控制任意奇理想。允许选理想时，整数生成的理想已达全覆盖的计数尺度。下一步改用实际输入，保留其系数衰减。
+
+### 2026-12-16 · 第 386 轮 · 余因子缓慢降权，小素模上的循环行列式
+
+[386](../notes/386-height-shell.md) 从全覆盖转回实际端点。把带权大积尾与小积的筛界合并，按小素模平均，省去大圆分域的维数。下一步查循环矩阵在不同素数处的因子与判向余量。
