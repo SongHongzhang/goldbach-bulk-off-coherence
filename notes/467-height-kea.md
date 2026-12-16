@@ -13,9 +13,7 @@ $`U_v`$ 在 [466 式 (2)](466-height-pitta.md) 只用固定尺度一，缩进端
 
 ```math
  \boxed{\begin{aligned}
- U_v&=R_v+o(n/H^2),\\
- 4n-m-\exp P_{1,2}(Y_v)&=R_v/2,\\
- 2h_\infty(Y_v)&=\log(4n)+R_v/(2n)+o(H^{-2}).
+ U_v&=R_v+o(n/H^2),\\  4n-m-\exp P_{1,2}(Y_v)&=R_v/2,\\  2h_\infty(Y_v)&=\log(4n)+R_v/(2n)+o(H^{-2}).
  \end{aligned}} \qquad (1)
 ```
 
@@ -56,8 +54,7 @@ $`U_v`$ 在 [466 式 (2)](466-height-pitta.md) 只用固定尺度一，缩进端
 ```math
  \begin{aligned}
  \sum_{w\in J_v}\left|\mathbb E_\sigma\sigma(z_y/z_w)\right|
- &\ll \frac h d\sum_{l\mid d}l\,2^{\omega(l)}(n/l+1)\\
- &\le h(n/d+1)3^{\omega(d)}
+ &\ll \frac h d\sum_{l\mid d}l\,2^{\omega(l)}(n/l+1)\\  &\le h(n/d+1)3^{\omega(d)}
  \ll h(n/\sqrt d+\sqrt d).
  \end{aligned}
 ```
