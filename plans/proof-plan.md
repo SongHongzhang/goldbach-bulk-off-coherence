@@ -157,6 +157,9 @@ flowchart TD
     HCARRY --> HCOSET
     HCOSET --> HCOSETG["待证 · 375 式 (2) 选定行和非负<br/>或相应的 2 处判据，逐大偶数"]
     HCOSETG --> J
+    HBND --> HROTOR["376 · 两端余因子相乘<br/>固定模数的逐类界，纸面"]
+    HROTOR --> HROTORG["待证 · 376 式 (2) 非负<br/>逐大偶数有固定正比例的特征"]
+    HROTORG --> J
     HWGG --> J
     HRSG --> J
     WPF --> WPG
@@ -373,7 +376,7 @@ flowchart TD
     RPJ -.-> X35["㉟ 从配对换权推出投影能量不变<br/>接近平方根的粗分母给出反例"]
     classDef gap fill:#fff1cc,stroke:#b07410,color:#442b00
     classDef ruled fill:#fff3f2,stroke:#b42318,color:#861d16,stroke-dasharray:5 4
-    class D,E,F,S,V,P,LD,OE,ED,SC,RC,MB,SPL,PDG,DLB,JG,SQ,SG,DYB,HB,SPM,AXG,AHD,ASD,JETG,COLG,WFG,WSG,WMG,WPG,WPF,WPC,WMG2,HRG,HJG,HMG,HRSG,HSMG,HWGG,HBNDG,HFIVG,HDYDG,HLABG,HCAYG,HFLXG,HAXG,HFRG,HTOTG,HCIRG,HBRDG,HLOOPG,HPADG,HCUTG,HTWOG,HSHIFTG,HCLEANG,HDUOG,HTINTG,HDIALG,HCARRYG,HCOSETG gap
+    class D,E,F,S,V,P,LD,OE,ED,SC,RC,MB,SPL,PDG,DLB,JG,SQ,SG,DYB,HB,SPM,AXG,AHD,ASD,JETG,COLG,WFG,WSG,WMG,WPG,WPF,WPC,WMG2,HRG,HJG,HMG,HRSG,HSMG,HWGG,HBNDG,HFIVG,HDYDG,HLABG,HCAYG,HFLXG,HAXG,HFRG,HTOTG,HCIRG,HBRDG,HLOOPG,HPADG,HCUTG,HTWOG,HSHIFTG,HCLEANG,HDUOG,HTINTG,HDIALG,HCARRYG,HCOSETG,HROTORG gap
     ROD -.-> X36["㊱ 非负且只留奇数层<br/>共用短除数系数有固定单端代价"]
     ROD -.-> X37["㊲ 单位均值的非负双短除数表<br/>独立直积上负部有固定下界"]
     DLP -.-> X38["㊳ 放宽至典型大素数模同余<br/>共用少量额外偏移仍会丢失方向"]
@@ -451,7 +454,7 @@ flowchart TD
     HCARRY -.-> X109["109 · 只改位序降低总维数量级<br/>373 · 每层都有线性多个高秩切口"]
     HSPAN -.-> X110["110 · 靠中间不作答降低总维数量级<br/>374 · 低重量张成空间限制相等次数"]
     HCOSET -.-> X111["111 · 仅凭组质量再降逐格读取数<br/>375 · 同回答的两种非负质量表"]
-    linkStyle 326,327,328,329,330,331,332,333,334,335,336,337,338,339,340,341,342,343,344,345,346,347,348,349,350,351,352,353,354,355,356,357,358,359,360,361,362,363,364,365,366,367,368,369,370,371,372,373,374,375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,399,400,401,402,403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,428,429,430,431,432,433,434,435,436 stroke:#b42318,stroke-width:2px,stroke-dasharray:5 4
+    linkStyle 329,330,331,332,333,334,335,336,337,338,339,340,341,342,343,344,345,346,347,348,349,350,351,352,353,354,355,356,357,358,359,360,361,362,363,364,365,366,367,368,369,370,371,372,373,374,375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,399,400,401,402,403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,428,429,430,431,432,433,434,435,436,437,438,439 stroke:#b42318,stroke-width:2px,stroke-dasharray:5 4
 ```
 
 ### 图中排除的推断
@@ -577,6 +580,8 @@ flowchart TD
 111. [375](../notes/375-height-coset.md) 模型同时保持总质量、每组单端质量与已查的非零字符读数，却能让双无标记质量下降 1/3000。只排除保证正确的确定性逐格方法，不涉及先合并权重或真实整除结构。
 
 ### 怎样合并到原命题
+
+[376](../notes/376-height-rotor.md) 固定素数模或二幂模，两端用同一完全乘法权。由加法等式限制每个余类的质量，预筛后多数特征同时恢复中心与移位。
 
 [375](../notes/375-height-coset.md) 由单端质量选出一行的一个陪集，平均误差至多 1/65536。只读 O(1+log log n) 格，也可先合并权重。仍缺该行的算术下界。
 
@@ -1359,3 +1364,7 @@ flowchart TD
 ### 2026-12-16 · 第 375 轮 · 一行 Walsh 读数就够了
 
 [375](../notes/375-height-coset.md) 全表的下界未利用双标记列质量。利用 Walsh 陪集消去后，进位矩阵阶数可降至 O(h² log h)，但仅凭组质量不能继续压低最坏情形的逐格询问数量级。下一步转向实际的加法与整除约束。
+
+### 2026-12-16 · 第 376 轮 · 两端用同一乘法特征，固定模数也能恢复配对
+
+[376](../notes/376-height-rotor.md) 改由两端余因子的积记录整除。无需随机选模数，也无需限制每端只有一枚标签。还缺式 (2) 的算术下界。下一步用二幂模的共轭平均去掉预筛。
