@@ -6,7 +6,7 @@
 
 ## 当前证明路线图
 
-实线表示这条充分路线需要合并的结果。黄色标出待证处。红色虚线指向已排除的具体推断，编号与图下说明对应。
+实线表示这条充分路线需要合并的结果。黄色标出待证处。合并的黄色框中，各来源按轮次对应一条独立的充分条件。红色虚线指向已排除的具体推断，编号与图下说明对应。
 
 ```mermaid
 flowchart TD
@@ -83,24 +83,20 @@ flowchart TD
     HLAB --> HMUL["345 · 平移多份表示<br/>修正概率的条件高次矩，纸面"]
     HMUL --> HLABG
     HMUL --> HCAY["346 · 相位反射与有向三角和<br/>二进分母统一，纸面"]
-    HCAY --> HCAYG["待证 · 346 式 (1)<br/>逐大偶数控制整数上界"]
+    HCAY --> HCAYG["各项独立，任一项足够<br/>待证 · 346 式 (1)<br/>逐大偶数控制整数上界<br/>待证 · 347 式 (1) 的上界<br/>保留虚轴参照的有向比较<br/>待证 · 348 式 (1)<br/>逐大偶数范数平方至少 0.027<br/>待证 · 349 式 (1)<br/>奇数绝对值至少为分母的 1/64"]
     HCAYG --> J
     HCAY --> HFLX["347 · 轨道矩的整数分解<br/>除去必然的二进因子，纸面"]
-    HFLX --> HFLXG["待证 · 347 式 (1) 的上界<br/>保留虚轴参照的有向比较"]
-    HFLXG --> J
+    HFLX --> HCAYG
     HFLX --> HAX["348 · 伴随幂与固定虚轴<br/>整列的实部恒定，纸面"]
-    HAX --> HAXG["待证 · 348 式 (1)<br/>逐大偶数范数平方至少 0.027"]
-    HAXG --> J
+    HAX --> HCAYG
     HAX --> HFR["349 · 零和列同点换基<br/>将方向写成奇数，纸面"]
-    HFR --> HFRG["待证 · 349 式 (1)<br/>奇数绝对值至少为分母的 1/64"]
-    HFRG --> J
+    HFR --> HCAYG
     HFR --> HPEN["350 · 任意辅助列与仿射子式<br/>各阶共用一个模数，纸面"]
     HPEN --> HTOT["351 · 固定行列式的单列变动<br/>两尺度反序识别余数，纸面<br/>↓<br/>352 · 单尺度合并局部损失<br/>反选行号，容许单位块，纸面"]
-    HTOT --> HTOTG["待证 · 352 式 (4)<br/>归一化后距整数至少 1/256"]
+    HTOT --> HTOTG["各项独立，任一项足够<br/>待证 · 352 式 (4)<br/>归一化后距整数至少 1/256<br/>待证 · 353 式 (1)<br/>从输入位控制总损失的周期位置"]
     HTOTG --> J
     HTOT --> HCIR["353 · 零与正负一的矩阵<br/>由输入位实现递推，纸面"]
-    HCIR --> HCIRG["待证 · 353 式 (1)<br/>从输入位控制总损失的周期位置"]
-    HCIRG --> J
+    HCIR --> HTOTG
     HCIR --> HSTAR["354 · 单侧拆到任意多点<br/>局部三角化与联合词频，纸面"]
     HSTAR --> HBRD["355 · 两侧同时拆分<br/>原划分幺模，交叉处可嵌入方阵"]
     HCIR --> HBRD
@@ -125,71 +121,58 @@ flowchart TD
     HCUTS --> HCUTG["待证 · 对实际表构造逐点像<br/>仍缺相对顶点的注入"]
     HCUTG --> HLOOPG
     HCUTS --> HTWO["365 · 七个割各自分配源块<br/>同乘固定张量后两项最优，纸面"]
-    HTWO --> HTWOG["待证 · 365 式 (3) 的中间条件<br/>真实标签在指定幂次的两个像"]
+    HTWO --> HTWOG["各项独立，任一项足够<br/>待证 · 365 式 (3) 的中间条件<br/>真实标签在指定幂次的两个像<br/>待证 · 366 式 (1)<br/>实际表的半数词有共同平移<br/>待证 · 367 式 (1)<br/>合格条件下成功概率至少三分之二"]
     HTWOG --> J
     HLOOP --> HSHIFT["366 · 一条边共同平移与重编号<br/>半数覆盖推出均值至少为负五，纸面"]
-    HSHIFT --> HSHIFTG["待证 · 366 式 (1)<br/>实际表的半数词有共同平移"]
-    HSHIFTG --> J
+    HSHIFT --> HTWOG
     HSHIFT --> HCLEAN["367 · 互异素数与全体交叉计数<br/>几乎所有两表合格，纸面"]
-    HCLEAN --> HCLEANG["待证 · 367 式 (1)<br/>合格条件下成功概率至少三分之二"]
-    HCLEANG --> J
+    HCLEAN --> HTWOG
     HCLEAN --> HGAIN["368 · 固定列对的四项差<br/>逐组交换的极值，纸面"]
     HGAIN --> HDUO["369 · 有序标签与逐行等差平移<br/>双列极值由方差决定，纸面"]
     HDUO --> HDUOG["待证 · 等差抽法下的均值加增益<br/>逐大偶数超过−2.5并留余量"]
     HDUOG --> J
     HLAB --> HTINT["370 · 两端反色与分组行和<br/>部分字符的整数矩阵，纸面"]
-    HTINT --> HTINTG["待证 · 370 式 (3) 的方向<br/>逐大偶数有一组行列式非负"]
+    HTINT --> HTINTG["各项独立，任一项足够<br/>待证 · 370 式 (3) 的方向<br/>逐大偶数有一组行列式非负<br/>待证 · 371 式 (2) 右端或式 (5) 的 T 非负<br/>逐大偶数至少一组<br/>待证 · 373 式 (2) 的 2 处读数<br/>逐大偶数达到门槛<br/>待证 · 375 式 (2) 选定行和非负<br/>或相应的 2 处判据，逐大偶数"]
     HTINTG --> J
     HTINT --> HDIAL["371 · 奇分母余数或两组秩一改动<br/>两点公式与总损失误差，纸面"]
-    HDIAL --> HDIALG["待证 · 371 式 (2) 右端或式 (5) 的 T 非负<br/>逐大偶数至少一组"]
-    HDIALG --> J
+    HDIAL --> HTINTG
     HDIAL --> HBIAS["372 · 逐块非单位因子与奇数阶<br/>检验尺度依赖，纸面"]
     HTINT --> HCARRY["373 · 全 1 方向与逐位进位<br/>行列式固定为 4，纸面"]
-    HCARRY --> HCARRYG["待证 · 373 式 (2) 的 2 处读数<br/>逐大偶数达到门槛"]
-    HCARRYG --> J
+    HCARRY --> HTINTG
     HCARRY --> HSPAN["374 · 前缀子空间的严格增长<br/>任意域的有间隔下界，纸面"]
     HTINT --> HCOSET["375 · 先对一行的陪集求和<br/>单端质量控制误差，纸面"]
     HCARRY --> HCOSET
-    HCOSET --> HCOSETG["待证 · 375 式 (2) 选定行和非负<br/>或相应的 2 处判据，逐大偶数"]
-    HCOSETG --> J
+    HCOSET --> HTINTG
     HBND --> HROTOR["376 · 两端余因子相乘<br/>固定模数的逐类界，纸面"]
-    HROTOR --> HROTORG["待证 · 376 式 (2) 非负<br/>逐大偶数有固定正比例的特征"]
+    HROTOR --> HROTORG["各项独立，任一项足够<br/>待证 · 376 式 (2) 非负<br/>逐大偶数有固定正比例的特征<br/>待证 · 377 式 (1) 非负<br/>逐大偶数的有向比较<br/>待证 · 378 式 (2) 损失差非负<br/>逐大偶数有一组参数"]
     HROTORG --> J
     HROTOR --> HTRACE["377 · 二幂模四个余类<br/>去掉预筛后的共轭平均，纸面"]
-    HTRACE --> HTRACEG["待证 · 377 式 (1) 非负<br/>逐大偶数的有向比较"]
-    HTRACEG --> J
+    HTRACE --> HROTORG
     HTRACE --> HCROWN["378 · 两个相反偏移的幂和<br/>只留完全分裂素数，纸面"]
-    HCROWN --> HCROWNG["待证 · 378 式 (2) 损失差非负<br/>逐大偶数有一组参数"]
-    HCROWNG --> J
+    HCROWN --> HROTORG
     HCROWN --> HCHORD["379 · 同一本原根的一次因子<br/>每个根均可，或降低尺度，纸面"]
-    HCHORD --> HCHORDG["待证 · 379 式 (4) 非负<br/>逐大偶数按尺度取足够的根"]
+    HCHORD --> HCHORDG["各项独立，任一项足够<br/>待证 · 379 式 (4) 非负<br/>逐大偶数按尺度取足够的根<br/>待证 · 380 式 (2) 整除质量<br/>逐大偶数有一组参数达标<br/>待证 · 381 式 (2) 左侧非负<br/>逐大偶数的单侧范数下界"]
     HCHORDG --> J
     HCHORD --> HBOWL["380 · 二次式与根的全部延拓<br/>单份范数和二幂，纸面"]
-    HBOWL --> HBOWLG["待证 · 380 式 (2) 整除质量<br/>逐大偶数有一组参数达标"]
-    HBOWLG --> J
+    HBOWL --> HCHORDG
     HBOWL --> HTIDE["381 · 两个延拓与明确选根<br/>过滤小积的同余，纸面"]
-    HTIDE --> HTIDEG["待证 · 381 式 (2) 左侧非负<br/>逐大偶数的单侧范数下界"]
-    HTIDEG --> J
+    HTIDE --> HCHORDG
     HTIDE --> HMESH["382 · 实圆分域的小扰动<br/>模投影与大素数部分，纸面"]
-    HMESH --> HMESHG["待证 · 382 第 4 节的大素数质量<br/>逐大偶数至少一种扰动达标"]
+    HMESH --> HMESHG["各项独立，任一项足够<br/>待证 · 382 第 4 节的大素数质量<br/>逐大偶数至少一种扰动达标<br/>待证 · 384 式 (1) 整除下界<br/>一次式的质量达到 m log T<br/>待证 · 385 第 4 节<br/>商的范数达到剩余门槛"]
     HMESHG --> J
     HMESH --> HLOOM["383 · 迹配对与奇理想<br/>联合投影与条件误差，纸面"]
     HLOOM --> HFLINT["384 · 实子域一次式<br/>单侧对数与小素数，纸面"]
     HCHORD --> HFLINT
-    HFLINT --> HFLINTG["待证 · 384 式 (1) 整除下界<br/>一次式的质量达到 m log T"]
-    HFLINTG --> J
+    HFLINT --> HMESHG
     HFLINT --> HVEIL["385 · 强迫任意余类<br/>整基取整与计数，纸面"]
-    HVEIL --> HVEILG["待证 · 385 第 4 节<br/>商的范数达到剩余门槛"]
-    HVEILG --> J
+    HVEIL --> HMESHG
     HTRACE --> HSHELL["386 · 降权与小素模分组<br/>整数循环行列式，纸面"]
-    HSHELL --> HSHELLG["待证 · 386 式 (4)<br/>足够多素模的行列式达到门槛"]
+    HSHELL --> HSHELLG["各项独立，任一项足够<br/>待证 · 386 式 (4)<br/>足够多素模的行列式达到门槛<br/>待证 · 387 式 (2) 的总质量<br/>足够多素模达到新门槛<br/>待证 · 388 式 (3) 大素数部分<br/>正比例模数各有一个达标扰动"]
     HSHELLG --> J
     HSHELL --> HFORGE["387 · 路径矩阵和互逆对<br/>剩余因子逐幂提升，纸面"]
-    HFORGE --> HFORGEG["待证 · 387 式 (2) 的总质量<br/>足够多素模达到新门槛"]
-    HFORGEG --> J
+    HFORGE --> HSHELLG
     HFORGE --> HDAWN["388 · 谱值取整和剩余度平均<br/>多项式高度下去小素数，纸面"]
-    HDAWN --> HDAWNG["待证 · 388 式 (3) 大素数部分<br/>正比例模数各有一个达标扰动"]
-    HDAWNG --> J
+    HDAWN --> HSHELLG
     HDAWN --> HASH389["389 · 大素数部分平方自由<br/>判别式、频率分离与理想计数，纸面"]
     HASH389 --> HASH389G["待证 · 389 第 5 节<br/>不同公共根素数的乘积达标"]
     HASH389G --> J
@@ -199,20 +182,17 @@ flowchart TD
     HFROST --> HASH389G
     HFROST --> HSPIRE["392 · 反对称本原投影<br/>可命中区间的上限，纸面"]
     HSHELL --> HQUILL["393 · 素因子个数与正次数迹<br/>单个二幂圆分域，纸面"]
-    HQUILL --> HQUILLG["待证 · 393 式 (2)<br/>范数达到最近整数门槛"]
+    HQUILL --> HQUILLG["各项独立，任一项足够<br/>待证 · 393 式 (2)<br/>范数达到最近整数门槛<br/>待证 · 396 上侧<br/>逐偶数行列式达到门槛<br/>待证 · 397 高侧<br/>逐偶数行列式下界<br/>待证 · 398 高侧<br/>有向整除下界"]
     HQUILLG --> J
     HQUILL --> HBRASS["394 · 固定次数的标记权<br/>移位污染可控，纸面"]
     HBRASS --> HRILL["395 · 任意偶余类上的均值<br/>配对密度与主弧抵消，纸面"]
     HQUILL --> HBRIAR["396 · 临界次数首项 2 log h / log 2<br/>上侧恢复，下侧用 Main，纸面"]
     HRILL --> HBRIAR
-    HBRIAR --> HBRIARG["待证 · 396 上侧<br/>逐偶数行列式达到门槛"]
-    HBRIARG --> J
+    HBRIAR --> HQUILLG
     HBRIAR --> HCEDAR["397 · 预筛固定幂，临界首项 2t/log t<br/>两侧无条件，纸面"]
-    HCEDAR --> HCEDARG["待证 · 397 高侧<br/>逐偶数行列式下界"]
-    HCEDARG --> J
+    HCEDAR --> HQUILLG
     HCEDAR --> HCAIRN["398 · 共用与中心互素的条件<br/>临界首项 t/log t，纸面"]
-    HCAIRN --> HCAIRNG["待证 · 398 高侧<br/>有向整除下界"]
-    HCAIRNG --> J
+    HCAIRN --> HQUILLG
     HCAIRN --> HLARCH["399 · 共用乘法符号<br/>平均判据临界次数再降，纸面"]
     HLARCH --> HLARCHG["待证 · 399 高侧<br/>行列式正实根的平均下界"]
     HLARCHG --> J
@@ -222,6 +202,7 @@ flowchart TD
     HREED --> HWICK["401 · 共用相位的最少点数<br/>余类均值读回低次矩，纸面"]
     HWICK --> HWICKG["待证 · 401 高侧<br/>同一批正整数的对数下界"]
     HWICKG --> J
+    HWICK --> HWAVE["402 · 双拉回与混合均方<br/>Main 和 Zhou 等，纸面"]
     HWGG --> J
     HRSG --> J
     WPF --> WPG
@@ -422,7 +403,7 @@ flowchart TD
     RPJ -.-> X35["㉟ 从配对换权推出投影能量不变<br/>接近平方根的粗分母给出反例"]
     classDef gap fill:#fff1cc,stroke:#b07410,color:#442b00
     classDef ruled fill:#fff3f2,stroke:#b42318,color:#861d16,stroke-dasharray:5 4
-    class D,E,F,S,V,P,LD,OE,ED,SC,RC,MB,SPL,PDG,DLB,JG,SQ,SG,DYB,HB,SPM,AXG,AHD,ASD,JETG,COLG,WFG,WSG,WMG,WPG,WPF,WPC,WMG2,HRG,HJG,HMG,HRSG,HSMG,HWGG,HBNDG,HFIVG,HDYDG,HLABG,HCAYG,HFLXG,HAXG,HFRG,HTOTG,HCIRG,HBRDG,HLOOPG,HPADG,HCUTG,HTWOG,HSHIFTG,HCLEANG,HDUOG,HTINTG,HDIALG,HCARRYG,HCOSETG,HROTORG,HTRACEG,HCROWNG,HCHORDG,HBOWLG,HTIDEG,HMESHG,HFLINTG,HVEILG,HSHELLG,HFORGEG,HDAWNG,HASH389G,HQUILLG,HBRIARG,HCEDARG,HCAIRNG,HLARCHG,HREEDG,HWICKG gap
+    class D,E,F,S,V,P,LD,OE,ED,SC,RC,MB,SPL,PDG,DLB,JG,SQ,SG,DYB,HB,SPM,AXG,AHD,ASD,JETG,COLG,WFG,WSG,WMG,WPG,WPF,WPC,WMG2,HRG,HJG,HMG,HRSG,HSMG,HWGG,HBNDG,HFIVG,HDYDG,HLABG,HCAYG,HTOTG,HBRDG,HLOOPG,HPADG,HCUTG,HTWOG,HDUOG,HTINTG,HROTORG,HCHORDG,HMESHG,HSHELLG,HASH389G,HQUILLG,HLARCHG,HREEDG,HWICKG gap
     ROD -.-> X36["㊱ 非负且只留奇数层<br/>共用短除数系数有固定单端代价"]
     ROD -.-> X37["㊲ 单位均值的非负双短除数表<br/>独立直积上负部有固定下界"]
     DLP -.-> X38["㊳ 放宽至典型大素数模同余<br/>共用少量额外偏移仍会丢失方向"]
@@ -514,7 +495,7 @@ flowchart TD
     HLARCH -.-> X123["123 · 低次数的符号平均仍留下平方余因子"]
     HREED -.-> X124["124 · 相位阶低时非二次剩余类保留一个高次幂"]
     HWICK -.-> X125["125 · 点数不足时某个偶余类上的均值绝对值无界"]
-    linkStyle 375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,399,400,401,402,403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,428,429,430,431,432,433,434,435,436,437,438,439,440,441,442,443,444,445,446,447,448,449,450,451,452,453,454,455,456,457,458,459,460,461,462,463,464,465,466,467,468,469,470,471,472,473,474,475,476,477,478,479,480,481,482,483,484,485,486,487,488,489,490,491,492,493,494,495,496,497,498,499 stroke:#b42318,stroke-width:2px,stroke-dasharray:5 4
+    linkStyle 356,357,358,359,360,361,362,363,364,365,366,367,368,369,370,371,372,373,374,375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,399,400,401,402,403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,428,429,430,431,432,433,434,435,436,437,438,439,440,441,442,443,444,445,446,447,448,449,450,451,452,453,454,455,456,457,458,459,460,461,462,463,464,465,466,467,468,469,470,471,472,473,474,475,476,477,478,479,480 stroke:#b42318,stroke-width:2px,stroke-dasharray:5 4
 ```
 
 ### 图中排除的推断
@@ -825,6 +806,8 @@ flowchart TD
 [400](../notes/400-height-reed.md) 独立 m 次相位配合高斯整数对数，临界条件为 t/m=a log t+o(1)。每次只读一个正整数，平均仍需大量相位。
 
 [401](../notes/401-height-wick.md) 共用相位、全区间固定点和权，双向逼近至少需要约 t/(2 log t) 个点。用真实配对的余类均值提取低次矩。
+
+[402](../notes/402-height-wave.md) 借助 Zhou 等的单系数均方和 Dirichlet GRH，将 19/8 指数转到两端不同的互素小系数，保留完整奇异级数。
 
 ## 重大路线变更
 
@@ -1597,3 +1580,7 @@ flowchart TD
 ### 2026-12-16 · 第 401 轮 · 共用相位至少要取多少个点
 
 [401](../notes/401-height-wick.md) 由非二次剩余类选择各局部因子，将真实均值除以密度再插值，强制低次矩小。相位点数与上侧的首项及对数修正相符。下一步试用余类均值作为有向比较的参照。
+
+### 2026-12-16 · 第 402 轮 · 两个不同的系数共用一次主弧分解
+
+[402](../notes/402-height-wave.md) 按各端系数选择指数衰减，再对混合卷积共用一组弧。余类平均可以改作各和数的参照。下一步合并相位并找出可能同一例外上的损失。
