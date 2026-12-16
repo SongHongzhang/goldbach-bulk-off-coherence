@@ -219,6 +219,9 @@ flowchart TD
     HLARCH --> HREED["400 · 全和数共同互素筛<br/>高斯整数与相位平均，纸面"]
     HREED --> HREEDG["待证 · 400 式 (1)<br/>逐偶数平均对数下界"]
     HREEDG --> J
+    HREED --> HWICK["401 · 共用相位的最少点数<br/>余类均值读回低次矩，纸面"]
+    HWICK --> HWICKG["待证 · 401 高侧<br/>同一批正整数的对数下界"]
+    HWICKG --> J
     HWGG --> J
     HRSG --> J
     WPF --> WPG
@@ -419,7 +422,7 @@ flowchart TD
     RPJ -.-> X35["㉟ 从配对换权推出投影能量不变<br/>接近平方根的粗分母给出反例"]
     classDef gap fill:#fff1cc,stroke:#b07410,color:#442b00
     classDef ruled fill:#fff3f2,stroke:#b42318,color:#861d16,stroke-dasharray:5 4
-    class D,E,F,S,V,P,LD,OE,ED,SC,RC,MB,SPL,PDG,DLB,JG,SQ,SG,DYB,HB,SPM,AXG,AHD,ASD,JETG,COLG,WFG,WSG,WMG,WPG,WPF,WPC,WMG2,HRG,HJG,HMG,HRSG,HSMG,HWGG,HBNDG,HFIVG,HDYDG,HLABG,HCAYG,HFLXG,HAXG,HFRG,HTOTG,HCIRG,HBRDG,HLOOPG,HPADG,HCUTG,HTWOG,HSHIFTG,HCLEANG,HDUOG,HTINTG,HDIALG,HCARRYG,HCOSETG,HROTORG,HTRACEG,HCROWNG,HCHORDG,HBOWLG,HTIDEG,HMESHG,HFLINTG,HVEILG,HSHELLG,HFORGEG,HDAWNG,HASH389G,HQUILLG,HBRIARG,HCEDARG,HCAIRNG,HLARCHG,HREEDG gap
+    class D,E,F,S,V,P,LD,OE,ED,SC,RC,MB,SPL,PDG,DLB,JG,SQ,SG,DYB,HB,SPM,AXG,AHD,ASD,JETG,COLG,WFG,WSG,WMG,WPG,WPF,WPC,WMG2,HRG,HJG,HMG,HRSG,HSMG,HWGG,HBNDG,HFIVG,HDYDG,HLABG,HCAYG,HFLXG,HAXG,HFRG,HTOTG,HCIRG,HBRDG,HLOOPG,HPADG,HCUTG,HTWOG,HSHIFTG,HCLEANG,HDUOG,HTINTG,HDIALG,HCARRYG,HCOSETG,HROTORG,HTRACEG,HCROWNG,HCHORDG,HBOWLG,HTIDEG,HMESHG,HFLINTG,HVEILG,HSHELLG,HFORGEG,HDAWNG,HASH389G,HQUILLG,HBRIARG,HCEDARG,HCAIRNG,HLARCHG,HREEDG,HWICKG gap
     ROD -.-> X36["㊱ 非负且只留奇数层<br/>共用短除数系数有固定单端代价"]
     ROD -.-> X37["㊲ 单位均值的非负双短除数表<br/>独立直积上负部有固定下界"]
     DLP -.-> X38["㊳ 放宽至典型大素数模同余<br/>共用少量额外偏移仍会丢失方向"]
@@ -450,7 +453,7 @@ flowchart TD
     AUN -.-> X63["63 · 只剩二进损失即可直接用总高度<br/>282 · 仍有固定对数余量"]
     AHF -.-> X64["64 · 预筛与同模足以确定方向<br/>286 · 反射一个因子后符号可反转"]
     STAIR -.-> X65["65 · 分层后用总高度直接给下界<br/>289 · 即使奇处整可逆也仅得次线性界"]
-    class X1,X2,X3,X4,X5,X6,X7,X8,X9,X10,X11,X12,X13,X14,X15,X16,X17,X18,X19,X20,X21,X22,X23,X24,X25,X26,X27,X28,X29,X30,X31,X32,X33,X34,X35,X36,X37,X38,X39,X40,X41,X42,X43,X44,X45,X46,X47,X48,X49,X50,X51,X52,X53,X54,X55,X56,X57,X58,X59,X60,X61,X62,X63,X64,X65,X66,X67,X68,X69,X70,X71,X72,X73,X74,X75,X76,X77,X78,X79,X80,X81,X82,X83,X84,X85,X86,X87,X88,X89,X90,X91,X92,X93,X94,X95,X96,X97,X98,X99,X100,X101,X102,X103,X104,X105,X106,X107,X108,X109,X110,X111,X112,X113,X114,X115,X116,X117,X118,X119,X120,X121,X122,X123,X124 ruled
+    class X1,X2,X3,X4,X5,X6,X7,X8,X9,X10,X11,X12,X13,X14,X15,X16,X17,X18,X19,X20,X21,X22,X23,X24,X25,X26,X27,X28,X29,X30,X31,X32,X33,X34,X35,X36,X37,X38,X39,X40,X41,X42,X43,X44,X45,X46,X47,X48,X49,X50,X51,X52,X53,X54,X55,X56,X57,X58,X59,X60,X61,X62,X63,X64,X65,X66,X67,X68,X69,X70,X71,X72,X73,X74,X75,X76,X77,X78,X79,X80,X81,X82,X83,X84,X85,X86,X87,X88,X89,X90,X91,X92,X93,X94,X95,X96,X97,X98,X99,X100,X101,X102,X103,X104,X105,X106,X107,X108,X109,X110,X111,X112,X113,X114,X115,X116,X117,X118,X119,X120,X121,X122,X123,X124,X125 ruled
     DUAL -.-> X66["66 · 公共左核为零就能控制缺秩<br/>291 · 各参数处仍可缺一半秩"]
     LFT -.-> X67["67 · 用中间放置检测非零带宽<br/>295 · 带宽 1 与全宽同值"]
     PRT -.-> X68["68 · 逐组估计有限极点<br/>297 · 任一非空真组都满值"]
@@ -510,7 +513,8 @@ flowchart TD
     HCAIRN -.-> X122["122 · 两端互素仍有无重复积分配造成的低侧失败"]
     HLARCH -.-> X123["123 · 低次数的符号平均仍留下平方余因子"]
     HREED -.-> X124["124 · 相位阶低时非二次剩余类保留一个高次幂"]
-    linkStyle 372,373,374,375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,399,400,401,402,403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,428,429,430,431,432,433,434,435,436,437,438,439,440,441,442,443,444,445,446,447,448,449,450,451,452,453,454,455,456,457,458,459,460,461,462,463,464,465,466,467,468,469,470,471,472,473,474,475,476,477,478,479,480,481,482,483,484,485,486,487,488,489,490,491,492,493,494,495 stroke:#b42318,stroke-width:2px,stroke-dasharray:5 4
+    HWICK -.-> X125["125 · 点数不足时某个偶余类上的均值绝对值无界"]
+    linkStyle 375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,399,400,401,402,403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,428,429,430,431,432,433,434,435,436,437,438,439,440,441,442,443,444,445,446,447,448,449,450,451,452,453,454,455,456,457,458,459,460,461,462,463,464,465,466,467,468,469,470,471,472,473,474,475,476,477,478,479,480,481,482,483,484,485,486,487,488,489,490,491,492,493,494,495,496,497,498,499 stroke:#b42318,stroke-width:2px,stroke-dasharray:5 4
 ```
 
 ### 图中排除的推断
@@ -657,6 +661,8 @@ flowchart TD
 123. [399](../notes/399-height-larch.md) 399 低侧的平方标签产生净负偏差，足以否定逐偶数的平均判据。没有证明多数样本都失败，也不排除改变符号的分布。
 
 124. [400](../notes/400-height-reed.md) 400 将预筛扩大到和数之积仍不能排除一个素数的 m 次幂。反例在指定的有向平均中成立，不断言逐样本的方向。
+
+125. [401](../notes/401-height-wick.md) 401 排除指定尺度下共用相位、区间固定、点数低于分界的概率测度同时满足两道单侧约束。未排除逐个 n 改动相位或改变读数。
 
 ### 怎样合并到原命题
 
@@ -817,6 +823,8 @@ flowchart TD
 [399](../notes/399-height-larch.md) 在同一组乘法符号上平均行列式的正实根。预筛至 t 的 a 次幂时，临界首项为 2t/((a+1)log t)。
 
 [400](../notes/400-height-reed.md) 独立 m 次相位配合高斯整数对数，临界条件为 t/m=a log t+o(1)。每次只读一个正整数，平均仍需大量相位。
+
+[401](../notes/401-height-wick.md) 共用相位、全区间固定点和权，双向逼近至少需要约 t/(2 log t) 个点。用真实配对的余类均值提取低次矩。
 
 ## 重大路线变更
 
@@ -1585,3 +1593,7 @@ flowchart TD
 ### 2026-12-16 · 第 400 轮 · 独立相位与高斯整数的对数平均
 
 [400](../notes/400-height-reed.md) 先展开复对数再取实部，消去所有不是 m 次幂的乘积。检验只需高斯整数范数的平均对数，下一步试减少独立相位的代价。
+
+### 2026-12-16 · 第 401 轮 · 共用相位至少要取多少个点
+
+[401](../notes/401-height-wick.md) 由非二次剩余类选择各局部因子，将真实均值除以密度再插值，强制低次矩小。相位点数与上侧的首项及对数修正相符。下一步试用余类均值作为有向比较的参照。
