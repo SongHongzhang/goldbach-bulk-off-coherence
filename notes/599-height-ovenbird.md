@@ -45,7 +45,7 @@
 
 ## 2. 主块上的实处与整除误差
 
-按 [594](594-height-skimmer.md) 与 597，$`S,L=o(N)`$。列翻转后参照为单位阵，任取一个负乘积小块，阶 $`a_-\asymp N`$，实误差除以 $`\sqrt{a_-}`$ 为 $`\epsilon=o(1)`$。这是 [OpenAI 12 月 11 日稿的共享指标秩定理](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/build/main.tex#L457-L519) 的单个恒等矩阵情形。该块的秩至少为
+按 [594](594-height-skimmer.md) 与 597，$`S,L=o(N)`$。列翻转后参照为单位阵，任取一个负乘积小块，阶 $`a_-\asymp N`$，实误差除以 $`\sqrt{a_-}`$ 为 $`\epsilon=o(1)`$。这是 [OpenAI 12 月 11 日稿的共享指标秩定理](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L457-L519) 的单个恒等矩阵情形。该块的秩至少为
 
 ```math
  (1-\epsilon^2)a_-\frac{q-\log_2(1+\epsilon/\sqrt{1-\epsilon^2})}{q+b}
