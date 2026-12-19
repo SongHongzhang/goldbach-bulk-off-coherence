@@ -33,10 +33,19 @@ def check(path):
         if link.startswith(("https://", "#")):
             continue
         assert (path.parent / link.split("#")[0]).is_file(), link
-    body = {"text": md, "mode": "gfm", "context": REPO}
-    html = subprocess.run(["gh", "api", "markdown", "--input", "-"],
-                          input=json.dumps(body, ensure_ascii=False).encode("utf-8"), stdout=subprocess.PIPE,
-                          check=True).stdout.decode()
+    # GitHub limits the preview request to 400 KiB, including JSON escapes.
+    # Keep the complete diagram and all fenced blocks within their sections.
+    def preview(text):
+        body = {"text": text, "mode": "gfm", "context": REPO}
+        payload = json.dumps(body, ensure_ascii=False).encode("utf-8")
+        if len(payload) > 400 * 1024 and path.name == "proof-plan.md":
+            left, heading, right = text.partition("\n## 重大路线变更\n")
+            if left and heading and left.count(FENCE) % 2 == 0:
+                return preview(left + "\n") + "\n" + preview(heading.lstrip() + right)
+        return subprocess.run(["gh", "api", "markdown", "--input", "-"],
+                              input=payload, stdout=subprocess.PIPE, check=True).stdout.decode()
+
+    html = preview(md)
     raw = RENDERED.findall(html)
     actual = [clean(unescape(unescape(x.strip().strip("$")))) for x in raw]
     if expected != actual:
